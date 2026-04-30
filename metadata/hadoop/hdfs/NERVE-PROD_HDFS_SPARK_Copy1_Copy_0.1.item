@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TalendHDFS:HDFSConnection xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendHDFS="http://www.talend.org/hdfs" xmi:id="_q2oWAPI8Ee6F9ri4idG33w" name="NERVE-PROD_HDFS" id="_vHow4FTiEe2iLfFRunJSAA" label="NERVE-PROD_HDFS" relativeHadoopClusterId="_qyW6API8Ee6F9ri4idG33w" userName="" rowSeparator="&quot;\n&quot;" fieldSeparator="&quot;;&quot;"/>

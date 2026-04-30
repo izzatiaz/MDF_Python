@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:version="2.0">
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Default" xmi:id="_6OeZwJRnEfCFRL-5aA6H4A">
+    <contextParameter comment="" name="spark_default_parallelism" prompt="spark_default_parallelism?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="200" xmi:id="_6PwzMJRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_hive_exec_max_dynamic_partitions" prompt="spark_hive_exec_max_dynamic_partitions?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="6000" xmi:id="_6PwzMZRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_hive_exec_max_dynamic_partitions_pernode" prompt="spark_hive_exec_max_dynamic_partitions_pernode?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="1001" xmi:id="_6PwzMpRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_log_level" prompt="spark_log_level?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ERROR" xmi:id="_6PwzM5RnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="sparkSQL_broadcastTimeout" prompt="sparkSQL_broadcastTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="1800" xmi:id="_6PwzNJRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="sparkSQL_shuffle_partitions" prompt="sparkSQL_shuffle_partitions?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="200" xmi:id="_6PwzNZRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_yarn_queue" prompt="spark_yarn_queue?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="root.developers" xmi:id="_6PwzNpRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Driver_Cores" prompt="spark_Driver_Cores?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3" xmi:id="_7Whm8JRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Driver_Memory" prompt="spark_Driver_Memory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="40g" xmi:id="_7Whm8ZRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Executor_Cores" prompt="spark_Executor_Cores?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="4" xmi:id="_7Whm8pRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Executor_Memory" prompt="spark_Executor_Memory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="40g" xmi:id="_7Whm85RnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Num_Executor" prompt="spark_Num_Executor?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="25" xmi:id="_7Whm9JRnEfCFRL-5aA6H4A"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="PROD" xmi:id="_6OeZwZRnEfCFRL-5aA6H4A">
+    <contextParameter comment="" name="spark_default_parallelism" prompt="spark_default_parallelism?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="200" xmi:id="_6PwzN5RnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_hive_exec_max_dynamic_partitions" prompt="spark_hive_exec_max_dynamic_partitions?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="6000" xmi:id="_6PwzOJRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_hive_exec_max_dynamic_partitions_pernode" prompt="spark_hive_exec_max_dynamic_partitions_pernode?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="1001" xmi:id="_6PwzOZRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_log_level" prompt="spark_log_level?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ERROR" xmi:id="_6PwzOpRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="sparkSQL_broadcastTimeout" prompt="sparkSQL_broadcastTimeout?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="1800" xmi:id="_6PwzO5RnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="sparkSQL_shuffle_partitions" prompt="sparkSQL_shuffle_partitions?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="200" xmi:id="_6PwzPJRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_yarn_queue" prompt="spark_yarn_queue?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="root.default" xmi:id="_6PwzPZRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Driver_Cores" prompt="spark_Driver_Cores?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3" xmi:id="_7Whm9ZRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Driver_Memory" prompt="spark_Driver_Memory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="40g" xmi:id="_7Whm9pRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Executor_Cores" prompt="spark_Executor_Cores?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="4" xmi:id="_7Whm95RnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Executor_Memory" prompt="spark_Executor_Memory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="40g" xmi:id="_7Whm-JRnEfCFRL-5aA6H4A"/>
+    <contextParameter comment="" name="spark_Num_Executor" prompt="spark_Num_Executor?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="25" xmi:id="_7Whm-ZRnEfCFRL-5aA6H4A"/>
+  </talendfile:ContextType>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_761464df-6d93-4e89-8517-bc8b824253ff"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>jKDksJK6fgUtNF+XJBNzNJCM71gfJlf5xVJ2UxrtGhmXLf0NAYcAyuLy3MlkXxrq/TBTR1oLdjdX&#13;
+BjrWT0mhbw==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_f7d98149-278a-46d8-b8ce-be1242a7cafe"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>kfhtWkMk3w747ooBT+7ijn8KKwkGVOOfYtCqp6L6Z7d6tqDqxNzE5dyamhsJ8xKti92lhXwAv2SW&#13;
+sEYCPWqr1Q==</DigestValue></Reference></SignedInfo><SignatureValue>eESduxYvwVXn4OUeDm5EPy2xDqhvV0HEkmCc0EACQ+aoxtjqzmnq2FN2210jcrPKecqkXmXeB9ic&#13;
+E4MiuY05MA6mWVp9BwTv9Yi5b9y2Jt6DRUHOk9f7hQv7RRHq24PPR31DiOL1LWM14Pnjx8kG6+Kh&#13;
+xaTALpPruW+VSGY2vcj5BmYuV7JHEpe5PxUcB8R5CWjKNR/nQ8j6wZ3aVSM5M1zZlYU0QVEXhOTX&#13;
+/fulASl00LVYZ9XKZM26zmVz6Yfe2sbwvcoTZ0Lsb4HuiC3ycWBLpp3GWXYXzCHvpdtwRZvYc7yy&#13;
+/3W8hHQTzrapjHM2sNa6wsd7PJ17GT6xp7vh+w==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_f7d98149-278a-46d8-b8ce-be1242a7cafe" Target="#_761464df-6d93-4e89-8517-bc8b824253ff"><Timestamp>2025-09-18 09:54:43</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

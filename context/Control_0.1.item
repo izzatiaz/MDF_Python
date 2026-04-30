@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_JLfOkPhyEe6d6eFEeVc4rw" confirmationNeeded="false" hide="false" name="Default">
+  <contextParameter xmi:id="_JL7TcPhyEe6d6eFEeVc4rw" comment="" name="Dependency_Table" prompt="Dependency_Table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TcfhyEe6d6eFEeVc4rw" comment="" name="Source" prompt="Source?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TcvhyEe6d6eFEeVc4rw" comment="" name="Source_Database" prompt="Source_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7Tc_hyEe6d6eFEeVc4rw" comment="" name="Source_Schema" prompt="Source_Schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TdPhyEe6d6eFEeVc4rw" comment="" name="Target_Source" prompt="Target_Source?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TdfhyEe6d6eFEeVc4rw" comment="" name="Target_Database" prompt="Target_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TdvhyEe6d6eFEeVc4rw" comment="" name="Target_Schema" prompt="Target_Schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7Td_hyEe6d6eFEeVc4rw" comment="" name="Target_Table_Name" prompt="Target_Table_Name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TePhyEe6d6eFEeVc4rw" comment="" name="Delta" prompt="Delta?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TefhyEe6d6eFEeVc4rw" comment="" name="Incremental" prompt="Incremental?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TevhyEe6d6eFEeVc4rw" comment="" name="Merge_Key" prompt="Merge_Key?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;&quot;"/>
+  <contextParameter xmi:id="_JL7Te_hyEe6d6eFEeVc4rw" comment="" name="Process_Name" prompt="Process_Name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TfPhyEe6d6eFEeVc4rw" comment="" name="Interface_Type" prompt="Interface_Type?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TffhyEe6d6eFEeVc4rw" comment="" name="Source_Database_Type" prompt="Source_Database_Type?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TfvhyEe6d6eFEeVc4rw" comment="" name="Frequency" prompt="Frequency?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7Tf_hyEe6d6eFEeVc4rw" comment="" name="File_Name" prompt="File_Name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TgPhyEe6d6eFEeVc4rw" comment="" name="File_Path" prompt="File_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TgfhyEe6d6eFEeVc4rw" comment="" name="Target_Database_Type" prompt="Target_Database_Type?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7TgvhyEe6d6eFEeVc4rw" comment="" name="Program_Path" prompt="Program_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_JL7Tg_hyEe6d6eFEeVc4rw" comment="" name="Source_Table" prompt="Source_Table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_OwPpSEe6d6eFEeVc4rw" comment="" name="Source_Host" prompt="Source_Host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_OwfpSEe6d6eFEeVc4rw" comment="" name="Source_Port" prompt="Source_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_OwvpSEe6d6eFEeVc4rw" comment="" name="Source_User" prompt="Source_User?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_Ow_pSEe6d6eFEeVc4rw" comment="" name="Source_Password" prompt="Source_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_OxPpSEe6d6eFEeVc4rw" comment="" name="Target_Host" prompt="Target_Host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_OxfpSEe6d6eFEeVc4rw" comment="" name="Target_Port" prompt="Target_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_OxvpSEe6d6eFEeVc4rw" comment="" name="Target_User" prompt="Target_User?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_Vb_Ox_pSEe6d6eFEeVc4rw" comment="" name="Target_Password" prompt="Target_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_QtBPkP7DEe6RQNe8q5NGlw" comment="" name="Last_Update_Date" prompt="Last_Update_Date?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_QtBPkf7DEe6RQNe8q5NGlw" comment="" name="Day_Of_Retention" prompt="Day_Of_Retention?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_QtBPkv7DEe6RQNe8q5NGlw" comment="" name="Where_Clause_Column" prompt="Where_Clause_Column?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_mZ4AwP7HEe6RQNe8q5NGlw" comment="" name="Email" prompt="Email?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_ba_rAAF9Ee-cJrDRKz2oqQ" comment="" name="Thres_Value" prompt="Thres_Value?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_5P8ZgA4KEe-hMuyQXqr0uw" comment="" name="Staging_Outbox" prompt="Staging_Outbox?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_5P8ZgQ4KEe-hMuyQXqr0uw" comment="" name="File_Format" prompt="File_Format?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_5P8Zgg4KEe-hMuyQXqr0uw" comment="" name="File_Separator" prompt="File_Separator?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_5P8Zgw4KEe-hMuyQXqr0uw" comment="" name="EdgeNode_Inbox" prompt="EdgeNode_Inbox?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_5P8ZhA4KEe-hMuyQXqr0uw" comment="" name="EdgeNode_Outbox" prompt="EdgeNode_Outbox?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_5P8ZhQ4KEe-hMuyQXqr0uw" comment="" name="HDFS_Path" prompt="HDFS_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_5P8Zhg4KEe-hMuyQXqr0uw" comment="" name="HDFS_File_Path" prompt="HDFS_File_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  <contextParameter xmi:id="_fEEHgBaGEe-Uvt2Q0T8yxg" comment="" name="Status" prompt="Status?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+</talendfile:ContextType>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_iKXTkLfGEe2yuLJM_6UEIQ" name="NERVE-PROD_HBASE_SPARK" id="_iKLGULfGEe2yuLJM_6UEIQ" label="NERVE-PROD_HBASE_SPARK" dataPackage="_vH86F1TiEe2iLfFRunJSAA" DatabaseType="HBase" URL="127.0.0.1" Port="2181" Username="" Password="" ServerName="pbcpnermasap003.prod.nerve.tm.com.my,pbcpnermasap002.prod.nerve.tm.com.my,pbcpnermasap001.prod.nerve.tm.com.my" SID="HBase" SqlSynthax="" StringQuote="" NullChar="" DbmsId="mysql_id" ProductId="HBASE" StandardSQL="true" SQLMode="false" supportNLS="false">
+    <taggedValue xmi:id="_YS4zILf9Ee2w4sU0FP836A" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_ZMO18Lf9Ee2w4sU0FP836A" tag="Status" value=""/>
+    <taggedValue xmi:id="_ZMO18bf9Ee2w4sU0FP836A" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_ZMO18rf9Ee2w4sU0FP836A" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_ZMO187f9Ee2w4sU0FP836A" tag="Description" value=""/>
+    <taggedValue xmi:id="_ZMO19Lf9Ee2w4sU0FP836A" tag="Author" value=""/>
+    <taggedValue xmi:id="_ZMO19bf9Ee2w4sU0FP836A" tag="otherParameter"/>
+    <parameters xmi:id="_vH858VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_PORT" value="2181"/>
+    <parameters xmi:id="_vH858lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_YARN" value="true"/>
+    <parameters xmi:id="_vH8581TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_RESOURCEMANAGER_SCHEDULER_ADDRESS" value="pbcpnermasap001.prod.nerve.tm.com.my:8030"/>
+    <parameters xmi:id="_vH859FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USEKEYTAB" value="false"/>
+    <parameters xmi:id="_vH859VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_CUSTOM_CONFS" value="true"/>
+    <parameters xmi:id="_vH859lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_AUTHENTICATION_REGIONSERVERPRINCIPAL" value="hbase/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vH8591TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_NAME_NODE_URL" value="hdfs://nerveprdha:8020"/>
+    <parameters xmi:id="_vH85-FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USERNAME" value=""/>
+    <parameters xmi:id="_vH85-VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HADOOP_CLUSTER_ID" value="_iJHWYLfGEe2yuLJM_6UEIQ"/>
+    <parameters xmi:id="_vH85-lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_HISTORY_PRINCIPAL" value="mapred/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vH85-1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vH85_FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_TRACKER_URL" value="pbcpnermasap001.prod.nerve.tm.com.my:8032"/>
+    <parameters xmi:id="_vH85_VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOBHISTORY_ADDRESS" value="pbcpnermasap003.prod.nerve.tm.com.my:10020"/>
+    <parameters xmi:id="_vH85_lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vH85_1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_ZNODE_PARENT" value="/hbase"/>
+    <parameters xmi:id="_vH86AFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_DATANODE_HOSTNAME" value="true"/>
+    <parameters xmi:id="_vH86AVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_SERVER" value="nerveprdha"/>
+    <parameters xmi:id="_vH86AlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_PROJECT_ID"/>
+    <parameters xmi:id="_vH86A1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_CLUSTER_ID"/>
+    <parameters xmi:id="_vH86BFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_TYPE" value="HBase"/>
+    <parameters xmi:id="_vH86BVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vH86BlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_PATH_TO_GOOGLE_CREDENTIALS"/>
+    <parameters xmi:id="_vH86B1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_TRACKER_PRINCIPAL" value="yarn/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vH86CFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_DEFINE_PATH_TO_GOOGLE_CREDENTIALS"/>
+    <parameters xmi:id="_vH86CVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vH86ClTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vH86C1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vH86DFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_REGION"/>
+    <parameters xmi:id="_vH86DVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_AUTHENTICATION_MASTERPRINCIPAL" value="hbase/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vH86DlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_KRB" value="true"/>
+    <parameters xmi:id="_vH86D1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vH86EFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_STAGING_DIRECTORY" value="/user"/>
+    <parameters xmi:id="_vH86EVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_NAME_NODE_PRINCIPAL" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vH86ElTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_PRODUCT" value="HBASE"/>
+    <parameters xmi:id="_vH86E1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vH86FFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_SET_ZNODE_PARENT" value="true"/>
+    <parameters xmi:id="_vH86FVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_JARS_BUCKET"/>
+    <parameters xmi:id="_vH86FlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_xLzucFTqEe2jEcUNygmKjw" key="CONN_PARA_KEY_KEYTAB_PRINCIPLA" value="hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_xLzucVTqEe2jEcUNygmKjw" key="CONN_PARA_KEY_KEYTAB" value="/etc/keytab/hiveprod.keytab"/>
+    <parameters xmi:id="_xLzuclTqEe2jEcUNygmKjw" key="CONN_PARA_KEY_HADOOP_CUSTOM_JARS"/>
+    <parameters xmi:id="_YR24YLf9Ee2w4sU0FP836A" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+    <parameters xmi:id="_rJQp8EQ2EfGs_qNYQ_a0HQ" key="CONN_PARA_KEY_HBASE_API_VERSION" value="HBASE_2"/>
+    <parameters xmi:id="_rJRRAEQ2EfGs_qNYQ_a0HQ" key="CONN_PARA_KEY_HBASE_HADOOP_VERSION" value="HADOOP3"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog xmi:id="_vH86F1TiEe2iLfFRunJSAA" name="HBase" dataManager="_iKXTkLfGEe2yuLJM_6UEIQ"/>
+</xmi:XMI>

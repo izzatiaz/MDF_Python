@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_jxUZQDXIEe6JMvYhPmqwSw" confirmationNeeded="false" name="Default">
+    <contextParameter xmi:id="_jzbSEDXIEe6JMvYhPmqwSw" comment="" name="nerve_schema" prompt="nerve_schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_n2_1MDXIEe6JMvYhPmqwSw" comment="" name="edge_directory" prompt="edge_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_tXdNEDXIEe6JMvYhPmqwSw" comment="" name="edge2_dir" prompt="edge2_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/sifu/dossier_dev/scripts/&quot;"/>
+    <contextParameter xmi:id="_uy4CMDXIEe6JMvYhPmqwSw" comment="" name="nfs_dir" prompt="nfs_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/rnd_dev/nerve/development/sqlfiles/dossier/&quot;"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_jxUZQTXIEe6JMvYhPmqwSw" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_jzbSETXIEe6JMvYhPmqwSw" comment="" name="nerve_schema" prompt="nerve_schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="market_center"/>
+    <contextParameter xmi:id="_n2_1MTXIEe6JMvYhPmqwSw" comment="" name="edge_directory" prompt="edge_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/sifu/dossier"/>
+    <contextParameter xmi:id="_tXdNETXIEe6JMvYhPmqwSw" comment="" name="edge2_dir" prompt="edge2_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/sifu/dossier/scripts/&quot;"/>
+    <contextParameter xmi:id="_uy4CMTXIEe6JMvYhPmqwSw" comment="" name="nfs_dir" prompt="nfs_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/rnd_dev/nerve/sqlfiles/dossier/&quot;"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_jxUZQjXIEe6JMvYhPmqwSw" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_jzbSEjXIEe6JMvYhPmqwSw" comment="" name="nerve_schema" prompt="nerve_schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="market_center"/>
+    <contextParameter xmi:id="_n2_1MjXIEe6JMvYhPmqwSw" comment="" name="edge_directory" prompt="edge_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/sifu/dossier"/>
+    <contextParameter xmi:id="_tXdNEjXIEe6JMvYhPmqwSw" comment="" name="edge2_dir" prompt="edge2_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/sifu/dossier/scripts/&quot;"/>
+    <contextParameter xmi:id="_uy4CMjXIEe6JMvYhPmqwSw" comment="" name="nfs_dir" prompt="nfs_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/rnd_prod/nerve/sqlfiles/dossier/&quot;"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_jxUZQzXIEe6JMvYhPmqwSw" confirmationNeeded="false" name="Testing">
+    <contextParameter xmi:id="_jzbSEzXIEe6JMvYhPmqwSw" comment="" name="nerve_schema" prompt="nerve_schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="market_center_dev"/>
+    <contextParameter xmi:id="_n2_1MzXIEe6JMvYhPmqwSw" comment="" name="edge_directory" prompt="edge_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/sifu/dossier_dev"/>
+    <contextParameter xmi:id="_tXdNEzXIEe6JMvYhPmqwSw" comment="" name="edge2_dir" prompt="edge2_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/sifu/dossier_dev/scripts/&quot;"/>
+    <contextParameter xmi:id="_uy4CMzXIEe6JMvYhPmqwSw" comment="" name="nfs_dir" prompt="nfs_dir?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/rnd_dev/nerve/development/sqlfiles/dossier/&quot;"/>
+  </talendfile:ContextType>
+</xmi:XMI>

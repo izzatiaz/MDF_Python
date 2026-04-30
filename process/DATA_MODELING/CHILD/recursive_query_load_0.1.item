@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
+  <context confirmationNeeded="false" hide="false" name="Default"/>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:xv38YvObKJh2diriDvcqOOVX9PQZ03a/ZybP3JSH" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/Users/Jegan/Desktop/TM PILOT/TM-WORKSPACE-8/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="JDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:UK5mf6Do0cjuJEs6WoSiR2js74W3eTK8zI+bZfxC" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_Qk5oBs6NEe-x1p2MalKRHQ" name="DQTechnical"/>
+    <routinesParameter id="_QjsuIM6NEe-x1p2MalKRHQ" name="DataMasking"/>
+    <routinesParameter id="_y7cXMM6JEe-KzpHyOpVadQ" name="DataOperation"/>
+    <routinesParameter id="_QkTLEM6NEe-x1p2MalKRHQ" name="DataQualityDependencies"/>
+    <routinesParameter id="_QkAQIM6NEe-x1p2MalKRHQ" name="DataQuality"/>
+    <routinesParameter id="_QkrlkM6NEe-x1p2MalKRHQ" name="DqStringHandling"/>
+    <routinesParameter id="_QjGRMM6NEe-x1p2MalKRHQ" name="MDM"/>
+    <routinesParameter id="_y71_0M6JEe-KzpHyOpVadQ" name="Mathematical"/>
+    <routinesParameter id="_y8FQYM6JEe-KzpHyOpVadQ" name="Numeric"/>
+    <routinesParameter id="_y8ZZcM6JEe-KzpHyOpVadQ" name="Relational"/>
+    <routinesParameter id="_y6NoIs6JEe-KzpHyOpVadQ" name="SQLike"/>
+    <routinesParameter id="_y8s7cM6JEe-KzpHyOpVadQ" name="StringHandling"/>
+    <routinesParameter id="_y9AdcM6JEe-KzpHyOpVadQ" name="TalendDataGenerator"/>
+    <routinesParameter id="_y9V0oM6JEe-KzpHyOpVadQ" name="TalendDate"/>
+    <routinesParameter id="_y-N-YM6JEe-KzpHyOpVadQ" name="TalendStringUtil"/>
+    <routinesParameter id="_y9toEM6JEe-KzpHyOpVadQ" name="TalendString"/>
+  </parameters>
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="256" posY="32">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="LocalDate startDate = LocalDate.of(2025, 02, 2);&#xA;LocalDate currentDate = LocalDate.of(2025, 02, 28);&#xA;        DateTimeFormatter formatter = DateTimeFormatter.ofPattern(&quot;yyyy-MM-dd&quot;);&#xA;&#xA;// ArrayList to store the dates&#xA;        List&lt;String> dateList = new ArrayList&lt;>();&#xA;&#xA;        // Iterate from startDate to currentDate&#xA;        while (!startDate.isAfter(currentDate)) {&#xA;            dateList.add(startDate.format(formatter)); // Add formatted date to list&#xA;            startDate = startDate.plusDays(1); // Increment date by 1 day&#xA;        }&#xA;&#xA;        // Print the ArrayList&#xA;       // System.out.println(&quot;Generated Date List: &quot; + dateList);&#xA;        &#xA;        globalMap.put(&quot;dateList&quot;, dateList);"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="import java.time.LocalDate;&#xA;import java.time.format.DateTimeFormatter;&#xA;import java.util.ArrayList;&#xA;import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJava_2"/>
+  </node>
+  <node componentName="tLoop" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="256" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLoop_2" show="false"/>
+    <elementParameter field="RADIO" name="FORLOOP" value="true"/>
+    <elementParameter field="RADIO" name="WHILELOOP" value="false"/>
+    <elementParameter field="TEXT" name="FROM" value="0"/>
+    <elementParameter field="TEXT" name="TO" value="((ArrayList&lt;String>) globalMap.get(&quot;dateList&quot;)).size()-1"/>
+    <elementParameter field="TEXT" name="STEP" value="1"/>
+    <elementParameter field="CHECK" name="INCREASE" value="true"/>
+    <elementParameter field="TEXT" name="DECLARATION" value="int i=0" show="false"/>
+    <elementParameter field="TEXT" name="CONDITION" value="i&lt;10" show="false"/>
+    <elementParameter field="TEXT" name="ITERATION" value="i++" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tLoop" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="448" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLoop_1" show="false"/>
+    <elementParameter field="RADIO" name="FORLOOP" value="true"/>
+    <elementParameter field="RADIO" name="WHILELOOP" value="false"/>
+    <elementParameter field="TEXT" name="FROM" value="00"/>
+    <elementParameter field="TEXT" name="TO" value="00"/>
+    <elementParameter field="TEXT" name="STEP" value="1"/>
+    <elementParameter field="CHECK" name="INCREASE" value="true"/>
+    <elementParameter field="TEXT" name="DECLARATION" value="int i=0" show="false"/>
+    <elementParameter field="TEXT" name="CONDITION" value="i&lt;10" show="false"/>
+    <elementParameter field="TEXT" name="ITERATION" value="i++" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="672" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="String DATE = ((ArrayList&lt;String>) globalMap.get(&quot;dateList&quot;)).get((Integer) globalMap.get(&quot;tLoop_2_CURRENT_VALUE&quot;));&#xA;int HOUR = ((Integer)globalMap.get(&quot;tLoop_1_CURRENT_VALUE&quot;));&#xA;&#xA;String query = &quot;CREATE EXTERNAL TABLE IF NOT EXISTS work_mdv.dns_radius_domain_access_base ( radius_dt TIMESTAMP, login_id STRING, user_ip STRING, pby_yr INT, pby_mth INT, pby_day INT ) STORED AS PARQUET LOCATION '/warehouse/tablespace/external/hive/work_mdv.db/dns_radius_domain_access_base' TBLPROPERTIES ('parquet.compress' = 'SNAPPY'); DROP TABLE IF EXISTS work_mdv.cur_dns_col_str_pp; CREATE EXTERNAL TABLE IF NOT EXISTS work_mdv.cur_dns_col_str_pp ( hash_id STRING, frame_time STRING, ip_src STRING, ip_dst STRING, ipv6_src STRING, ipv6_dst STRING, udp_dstport STRING, tcp_dst_port STRING, dns_qry_name STRING, dns_qry_type STRING, col_source STRING, file_date STRING, file_name STRING, extraction_day INT, extraction_month INT, loading_date TIMESTAMP ) STORED AS PARQUET LOCATION '/warehouse/tablespace/external/hive/work_mdv.db/cur_dns_col_str_pp' TBLPROPERTIES ('parquet.compress' = 'SNAPPY'); INSERT OVERWRITE TABLE work_mdv.cur_dns_col_str_pp SELECT hash_id, CAST( from_unixtime( unix_timestamp( replace(replace(substr(frame_time, 0,21), '  ',' '), 'MMM d, yyyy HH:mm:ss' ) ,'yyyy-MM-dd HH:mm:ss' ) AS TIMESTAMP ) frame_time, ip_src, ip_dst, ipv6_src, ipv6_dst, udp_dstport, tcp_dst_port, dns_qry_name, dns_qry_type, CASE WHEN ip_src = '' THEN ipv6_src ELSE ip_src END AS col_source, file_date, file_name, YEAR(TO_DATE(file_date)) * 100 + MONTH(TO_DATE(file_date)) As extraction_day, YEAR(TO_DATE(file_date)) * 100 AS extraction_month, current_timestamp() AS loading_date FROM ede_cur_daa_network_ne_ems.cur_hist_dns_col_str_pp WHERE loading_date = '&quot; + DATE + &quot;'; WITH raw_spanms_radius_session_30min_hist_p_filtered AS( SELECT CAST( CONCAT( SUBSTR(SUBSTR(file_name, INSTR(file_name, '-') + 1, 14), 1, 4), '-', SUBSTR(SUBSTR(file_name, INSTR(file_name, '-') + 1, 14), 5, 2), '-', SUBSTR(SUBSTR(file_name, INSTR(file_name, '-') + 1, 14), 7, 2), ' ', SUBSTR(SUBSTR(file_name, INSTR(file_name, '-') + 1, 14), 9, 2), ':', SUBSTR(SUBSTR(file_name, INSTR(file_name, '-') + 1, 14), 11, 2), ':', SUBSTR(SUBSTR(file_name, INSTR(file_name, '-') + 1, 14), 13, 2) ) AS TIMESTAMP ) AS radius_dt, login_id, ip_address_v4, ip_address_v6_full, ip_address_v6_short FROM ede_cur_raw_spanms.cur_hist_raw_spanms_radius_session_30min_hist_p WHERE loading_date = '&quot; + DATE + &quot;' ) INSERT OVERWRITE TABLE work_mdv.dns_radius_domain_access_base SELECT DISTINCT base.radius_dt, base.login_id, base.dns_query_ip AS user_ip, YEAR(base.radius_dt) AS pby_yr, MONTH(base.radius_dt) AS pby_mth, DAY(base.radius_dt) AS pby_day FROM( SELECT a.radius_dt, a.login_id, b.col_source AS dns_query_ip FROM raw_spanms_radius_session_30min_hist_p_filtered a LEFT JOIN work_mdv.cur_dns_col_str_pp b ON a.ip_address_v4 = b.col_source AND b.col_source IS NOT NULL UNION SELECT a.radius_dt, a.login_id, b.col_source AS dns_query_ip FROM raw_spanms_radius_session_30min_hist_p_filtered a LEFT JOIN work_mdv.cur_dns_col_str_pp b ON a.ip_address_v6_full = b.col_source AND b.col_source IS NOT NULL UNION SELECT a.radius_dt, a.login_id, b.col_source AS dns_query_ip FROM raw_spanms_radius_session_30min_hist_p_filtered a LEFT JOIN work_mdv.cur_dns_col_str_pp b ON a.ip_address_v6_short = b.col_source AND b.col_source IS NOT NULL ) base; CREATE EXTERNAL TABLE IF NOT EXISTS work_mdv.dns_user_query_base ( query_dt TIMESTAMP, login_id STRING, user_ip STRING, dns_qry_name STRING, hash_id STRING, file_date STRING ) PARTITIONED BY ( pby_yr INT, pby_mth INT, pby_day INT ) STORED AS PARQUET LOCATION '/warehouse/tablespace/external/hive/work_mdv.db/dns_user_query_base' TBLPROPERTIES ('parquet.compress' = 'SNAPPY'); INSERT INTO work_mdv.dns_user_query_base SELECT DISTINCT base.query_dt, base.login_id, base.user_ip, base.dns_qry_name, MD5(  CONCAT_WS( CAST(base.query_dt AS STRING), base.login_id, base.user_ip, base.dns_qry_name ) ) AS hash_id, file_date, YEAR(base.query_dt) AS pby_yr, MONTH(base.query_dt) AS pby_mth, DAY(base.query_dt) AS pby_day FROM ( SELECT a.frame_time AS query_dt, FIRST_VALUE(b.login_id) OVER ( PARTITION BY a.col_source, a.frame_time, a.dns_qry_name ORDER BY ABS(UNIX_TIMESTAMP(a.frame_time) - UNIX_TIMESTAMP(b.radius_dt)) ) AS login_id, b.user_ip, a.dns_qry_name, a.file_date FROM work_mdv.cur_dns_col_str_pp a JOIN ( SELECT radius_dt, login_id, user_ip FROM work_mdv.dns_radius_domain_access_base ) b ON a.col_source = b.user_ip WHERE LENGTH(TRIM(a.dns_qry_name)) > 0 ) base;CREATE EXTERNAL TABLE IF NOT EXISTS final_mdv.sat_dns_service_usage_user_query_base ( hk_service_usage_id STRING, login_id STRING, user_ip STRING, dns_query_name STRING, query_date TIMESTAMP, pby_day INT, pby_month INT, pby_year INT, hash_diff STRING, load_date STRING, record_source STRING ) STORED AS PARQUET LOCATION '/warehouse/tablespace/external/hive/final_mdv.db/sat_dns_service_usage_user_query_base' TBLPROPERTIES ('parquet.compress' = 'SNAPPY'); INSERT INTO final_mdv.sat_dns_service_usage_user_query_base SELECT MD5(CONCAT(CAST(hash_id AS STRING), '||', 'dns_user_query_base')) AS hk_service_usage_id, login_id AS login_id, user_ip AS user_ip, dns_qry_name AS dns_query_name, query_dt AS query_date, pby_day AS pby_day, pby_mth AS pby_month, pby_yr AS pby_year, hash_id as hash_diff, CAST(date_format(FROM_UNIXTIME(UNIX_TIMESTAMP() + 8 * 3600), 'yyyy-MM-dd HH:mm:ss') AS STRING) AS load_date, 'dns' AS record_source FROM work_mdv.dns_user_query_base WHERE pby_yr=&quot; + DATE.substring(0,4) + &quot; AND pby_mth = &quot; + DATE.substring(5,7) + &quot; AND pby_day = &quot; + DATE.substring(8,9).replace(&quot;0&quot;,&quot;&quot;) + DATE.substring(9,10) + &quot;;&quot;;&#xA;&#xA;System.out.println(query);&#xA;&#xA;globalMap.put(&quot;query&quot;, query);"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJava_1"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1056" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
+    <elementParameter field="CHECK" name="ACTIVATE" value="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="SPARK_Comp"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="Default"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="QAW_LOCAL_TEST:_mYrLANPrEe-S7fdFhAfnUg"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="true"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="true"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="false"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS">
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="query"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;query&quot;))"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="LOAD_CONTEXT_FROM_FILE" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <elementParameter field="CHECK" name="USE_BASE64" value="false"/>
+    <metadata connector="FLOW" name="tRunJob_1"/>
+  </node>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tJava_2" offsetLabelX="0" offsetLabelY="0" source="tJava_2" target="tLoop_2">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk1" show="false"/>
+  </connection>
+  <connection connectorName="ITERATE" label="Iterate" lineStyle="7" metaname="tLoop_2" offsetLabelX="0" offsetLabelY="0" source="tLoop_2" target="tLoop_1">
+    <elementParameter field="CHECK" name="ENABLE_PARALLEL" value="false"/>
+    <elementParameter field="TEXT" name="NUMBER_PARALLEL" value="2" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="iterate2" show="false"/>
+  </connection>
+  <connection connectorName="ITERATE" label="Iterate" lineStyle="7" metaname="tLoop_1" offsetLabelX="0" offsetLabelY="0" source="tLoop_1" target="tJava_1">
+    <elementParameter field="CHECK" name="ENABLE_PARALLEL" value="false"/>
+    <elementParameter field="TEXT" name="NUMBER_PARALLEL" value="2" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="iterate1" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tJava_1" offsetLabelX="0" offsetLabelY="0" source="tJava_1" target="tRunJob_1">
+    <elementParameter field="CHECK" name="ACTIVATE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk1" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_2" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLoop_2" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

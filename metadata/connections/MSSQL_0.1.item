@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TalendMetadata:TacokitDatabaseConnection xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmi:id="_G2NOUEi4Ee-RkeXHXgsXjQ" name="MSSQL" properties="configuration.jdbcDriver&#xA;&#xA;[{configuration.jdbcDriver[].name=null, configuration.jdbcDriver[].path=&quot;mvn:com.microsoft.sqlserver/mssql-jdbc/actual/jar&quot;}]&#xA;&#xA;configuration.userId&#xA;&#xA;dwhuser1&#xA;&#xA;configuration.dbMapping&#xA;&#xA;id_MSSQL&#xA;&#xA;configuration.password&#xA;&#xA;enc:system.encryption.key.v1:uf4mo5sLHxDOCHl9J5lEhKomiEw+vcfQ481W0bPTI5CsvvP+ff4=&#xA;&#xA;configuration.host&#xA;&#xA;&#xA;&#xA;configuration.jdbcUrl&#xA;&#xA;jdbc:sqlserver://10.68.132.146:1433;databaseName=zsmart_cdr;user=dwhuser1;password=dwhuser123&#xA;&#xA;__TACOKIT_CONFIG_ID&#xA;&#xA;bmV3amRiYyNKREJDI2RhdGFzdG9yZSNKREJDRGF0YVN0b3Jl&#xA;&#xA;configuration.jdbcClass&#xA;&#xA;com.microsoft.sqlserver.jdbc.SQLServerDriver&#xA;&#xA;__TACOKIT_CONFIG_PARENT_ID&#xA;&#xA;bmV3amRiYyNKREJD&#xA;&#xA;configuration.enableDBType&#xA;&#xA;false&#xA;&#xA;" id="_rcaLoEi3Ee-RkeXHXgsXjQ" label="MSSQL" DatabaseType="JDBC" SID="" SqlSynthax="" StringQuote="" NullChar="" ProductId="JDBC" StandardSQL="true" SQLMode="false" supportNLS="false">
+  <taggedValue xmi:id="_G2NOUUi4Ee-RkeXHXgsXjQ" tag="Is Conn Need Reload" value="false"/>
+  <taggedValue xmi:id="_G4BzQEi4Ee-RkeXHXgsXjQ" tag="Status" value=""/>
+  <taggedValue xmi:id="_G4BzQUi4Ee-RkeXHXgsXjQ" tag="Version" value="0.1"/>
+  <taggedValue xmi:id="_G4BzQki4Ee-RkeXHXgsXjQ" tag="Purpose" value=""/>
+  <taggedValue xmi:id="_G4BzQ0i4Ee-RkeXHXgsXjQ" tag="Description" value=""/>
+  <taggedValue xmi:id="_G4BzREi4Ee-RkeXHXgsXjQ" tag="Author" value=""/>
+  <taggedValue xmi:id="_G4BzRUi4Ee-RkeXHXgsXjQ" tag="otherParameter"/>
+  <parameters xmi:id="_G2NOUki4Ee-RkeXHXgsXjQ" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+</TalendMetadata:TacokitDatabaseConnection>

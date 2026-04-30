@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmi:version="2.0">
+  <TalendMetadata:DatabaseConnection AdditionalParams="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" DatabaseType="MySQL" DatasourceName="" DbmsId="mysql_id" DriverClass="org.mariadb.jdbc.Driver" FileFieldName="" NullChar="" Password="enc:system.encryption.key.v1:2lK1TvxOalZVUJFnKDKC9M+G5QPymx1LG4lUxpTXO+oxhS8arQ==" Port="3306" ProductId="MYSQL" SID="dmq_prd" SQLMode="false" ServerName="172.21.131.208" SqlSynthax="" StandardSQL="true" StringQuote="" URL="jdbc:mariadb://172.21.131.208:3306/dmq_prd?noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" UiSchema="" Username="S53570_ZUL" dataPackage="_LC_qcFPSEe-OEvD0BBzAbw" dbVersionString="MARIADB" id="_6nln8FPREe-OEvD0BBzAbw" label="NERVE-PROD-MARIADB-DMQ" name="NERVE-PROD-MARIADB-DMQ" supportNLS="false" xmi:id="_LBDwwFPSEe-OEvD0BBzAbw">
+    <taggedValue tag="Is Conn Need Reload" value="false" xmi:id="_LBDwwVPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="package filter" value="" xmi:id="_LBtRAFPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="Status" value="" xmi:id="_LBzXoFPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="Version" value="0.1" xmi:id="_LBzXoVPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="Purpose" value="" xmi:id="_LBzXolPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="Description" value="" xmi:id="_LBzXo1PSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="Author" value="" xmi:id="_LBzXpFPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="otherParameter" xmi:id="_LBzXpVPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="DB ProductName" value="MariaDB" xmi:id="_LCG5oFPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="DB ProductVersion" value="10.3.29-MariaDB-log" xmi:id="_LCG5oVPSEe-OEvD0BBzAbw"/>
+    <taggedValue tag="DB IdentifierQuoteString" value="`" xmi:id="_LCG5olPSEe-OEvD0BBzAbw"/>
+    <parameters key="CONN_PARA_KEY_USERNAME" value="S53570_ZUL" xmi:id="_LBDwwlPSEe-OEvD0BBzAbw"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Catalog dataManager="_LBDwwFPSEe-OEvD0BBzAbw" name="dmq_prd" xmi:id="_LC_qcFPSEe-OEvD0BBzAbw"/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_73254faa-335b-4beb-8f5a-97a9fc8e4c1e"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>wUrx1SLat6rB9WwjpmeVKhd/ez0YjCE6J++UlAQioLyHLBMcyuzFuCcRZxlvkgDFCnXGBP0hdKkk&#13;
+zTCIWTU1gA==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_28c914e0-c572-4ed6-be8f-e8492f10eb6e"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>z+8209l4FnWtAcrRamQkkhq7tjrluEAWb2JaUSxnnFByZioyg6Qyv/roj2WdEtn7gKyDjGWkprOS&#13;
+ffEQI2z5tQ==</DigestValue></Reference></SignedInfo><SignatureValue>Mps9eyfLfFh23HInnHE1hA5Iw+JPLmwsradsH7sXWd+6X+dfiMhPHx9VDlm1OWFRwxOB+HmzF4CP&#13;
+di9LxxjeObFnSiPck8JwjFKy7/Cgtll4Bqq7LgemIzkZZXSQgmY2CpLEf8ZHPkhlKwDBq2J655vh&#13;
+nAUpRZPOZsqNONVQuD5QJCsFH0XsSUdNFw4EP7Y9/YtJ2H50ihftVz0hplWYtb7nRbgvQsLEQ2Hh&#13;
+3i1OamE8DQIfD7pAvZNGWlH3/ogodJ2BbO/96aMmCWCecOXXYVMCvhRZxwlLF3tMOZ6VGBktvvj4&#13;
+XsO0eEViaC2D39sGM4J7R/g9Mj44tTmAaqS0wQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_28c914e0-c572-4ed6-be8f-e8492f10eb6e" Target="#_73254faa-335b-4beb-8f5a-97a9fc8e4c1e"><Timestamp>2025-05-16 06:19:55</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

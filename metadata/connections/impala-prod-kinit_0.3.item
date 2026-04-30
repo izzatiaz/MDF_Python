@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TalendMetadata:DatabaseConnection xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmi:id="_M1ay4BFMEe2UMoqnS1z6zg" name="impala-prod-kinit" id="_1cu1MBFLEe2UMoqnS1z6zg" label="impala-prod-kinit" DatabaseType="Impala" DriverClass="org.apache.hive.jdbc.HiveDriver" URL="jdbc:hive2://pbcpnermasap002.prod.nerve.tm.com.my:21050/default;principal=impala/_HOST@PROD.NERVE.TM.COM.MY;ssl=true;sslTrustStore=/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks;trustStorePassword=ZGfHwS9Hm5nDv7doJ5A1yOkSUPXAQTQlvb1vHqtELw0;" dbVersionString="Cloudera_CDP7_1_1_0_565" Port="21050" Username="" Password="" ServerName="pbcpnermasap002.prod.nerve.tm.com.my" DatasourceName="" FileFieldName="" SID="default" SqlSynthax="" StringQuote="" NullChar="" DbmsId="impala_id" ProductId="IMPALA" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="default" supportNLS="false">
+  <taggedValue xmi:id="_M1bZ8BFMEe2UMoqnS1z6zg" tag="Is Conn Need Reload" value="true"/>
+  <taggedValue xmi:id="_M1z0cBFMEe2UMoqnS1z6zg" tag="package filter" value=""/>
+  <taggedValue xmi:id="_M2BP0BFMEe2UMoqnS1z6zg" tag="Status" value=""/>
+  <taggedValue xmi:id="_M2BP0RFMEe2UMoqnS1z6zg" tag="Version" value="0.1"/>
+  <taggedValue xmi:id="_M2BP0hFMEe2UMoqnS1z6zg" tag="Purpose" value=""/>
+  <taggedValue xmi:id="_M2BP0xFMEe2UMoqnS1z6zg" tag="Description" value=""/>
+  <taggedValue xmi:id="_M2BP1BFMEe2UMoqnS1z6zg" tag="Author" value=""/>
+  <taggedValue xmi:id="_M2BP1RFMEe2UMoqnS1z6zg" tag="otherParameter"/>
+  <parameters xmi:id="_M1bZ8RFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_USERNAME" value=""/>
+  <parameters xmi:id="_M1bZ8hFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_IMPALA_DISTRIBUTION" value="CLOUDERA"/>
+  <parameters xmi:id="_M1bZ8xFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_IMPALA_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+  <parameters xmi:id="_M1bZ9BFMEe2UMoqnS1z6zg" key="IMPALA_DRIVER" value="HIVE2"/>
+  <parameters xmi:id="_M1bZ9RFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_HIVE_ADDITIONAL_JDBC_SETTINGS" value="ssl=true;sslTrustStore=/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks;trustStorePassword=ZGfHwS9Hm5nDv7doJ5A1yOkSUPXAQTQlvb1vHqtELw0;"/>
+  <parameters xmi:id="_M1bZ9hFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_USE_SSL" value="false"/>
+  <parameters xmi:id="_M1bZ9xFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_NEED_CLIENT_AUTH" value="false"/>
+  <parameters xmi:id="_M1bZ-BFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_DISABLE_CBC_PROTECTION" value="false"/>
+  <parameters xmi:id="_M1bZ_RFMEe2UMoqnS1z6zg" key="CONN_PARA_KEY_USE_KRB" value="true"/>
+  <parameters xmi:id="_M1bZ_hFMEe2UMoqnS1z6zg" key="IMPALA_AUTHENTICATION_PRINCIPLA" value="impala/_HOST@PROD.NERVE.TM.COM.MY"/>
+  <parameters xmi:id="_upnJcBI5Ee2P0L3GBG4qrQ" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+  <parameters xmi:id="_32R20CQgEe2JEv9PGxMoEg" key="CONN_PARA_KEY_USEKEYTAB" value="false"/>
+  <parameters xmi:id="_9RdtICQgEe2JEv9PGxMoEg" key="CONN_PARA_KEY_KEYTAB" value="/home/daa/daa.keytab"/>
+  <parameters xmi:id="__EdUwCQgEe2JEv9PGxMoEg" key="CONN_PARA_KEY_KEYTAB_PRINCIPLA" value="daa@PROD.NERVE.TM.COM.MY"/>
+  <parameters xmi:id="_LRZCcNBiEe61OttsBmH2lA" key="CONN_PARA_KEY_SSL_TRUST_STORE_PATH" value=""/>
+  <parameters xmi:id="_LRZpgNBiEe61OttsBmH2lA" key="CONN_PARA_KEY_SSL_TRUST_STORE_PASSWORD" value=""/>
+  <parameters xmi:id="_LSB7oNBiEe61OttsBmH2lA" key="CONN_PARA_KEY_SSL_KEY_STORE_PATH" value=""/>
+  <parameters xmi:id="_LSB7odBiEe61OttsBmH2lA" key="CONN_PARA_KEY_SSL_KEY_STORE_PASSWORD" value=""/>
+</TalendMetadata:DatabaseConnection>

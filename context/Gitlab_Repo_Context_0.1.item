@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:version="2.0">
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Default" xmi:id="_oRT7wNLnEe-tgKiwJwW2VA">
+    <contextParameter comment="" name="Gitlab_Token" prompt="Gitlab_Token?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="xoHQDrkrJsuqpzcpZGoo" xmi:id="_oRT7wdLnEe-tgKiwJwW2VA"/>
+    <contextParameter comment="" name="Gitlab_Temp_Repo_Path" prompt="Gitlab_Temp_Repo_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/TM_EDE/DM_Scripts_DEV" xmi:id="_wMEL0NLnEe-tgKiwJwW2VA"/>
+    <contextParameter comment="" name="Gitlab_Repo_URL" prompt="Gitlab_Repo_URL?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;http://172.21.132.59:8081/quandatics/ede&quot;" xmi:id="_wMEL0dLnEe-tgKiwJwW2VA"/>
+    <contextParameter comment="" name="branch" prompt="branch?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="development" xmi:id="_N08PoGedEfCCD99s_N2NtA"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="PROD" xmi:id="_mU0e4GedEfCCD99s_N2NtA">
+    <contextParameter comment="" name="Gitlab_Token" prompt="Gitlab_Token?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="xoHQDrkrJsuqpzcpZGoo" xmi:id="_mU0e4WedEfCCD99s_N2NtA"/>
+    <contextParameter comment="" name="Gitlab_Temp_Repo_Path" prompt="Gitlab_Temp_Repo_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/TM_EDE/DM_Scripts" xmi:id="_mU0e4medEfCCD99s_N2NtA"/>
+    <contextParameter comment="" name="Gitlab_Repo_URL" prompt="Gitlab_Repo_URL?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;http://172.21.132.59:8081/quandatics/ede&quot;" xmi:id="_mU0e42edEfCCD99s_N2NtA"/>
+    <contextParameter comment="" name="branch" prompt="branch?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="production" xmi:id="_mU0e5GedEfCCD99s_N2NtA"/>
+  </talendfile:ContextType>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_288889bc-36f3-4880-8174-77d7a541f0d9"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>VJYDSvsZEU2TlUbmgCaaR8c83gTdKmUtsba5jTxs6bKesrjjlyAJZsUpq9+S/ZtsqnBNAKvM1s2F&#13;
+J1+hz+aEKQ==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_f773803d-e26b-4e6f-853d-32aa4d6c72e2"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>E8LXp14rPTw9bmWZL4SbAoj5F2NVATRhDOtbmU/dtDqD2Uu/n5aSetrhdBeLGqb1j5XxEMjAoeV8&#13;
+Y2UoerC9ug==</DigestValue></Reference></SignedInfo><SignatureValue>phqpdbigghXa9SKJN+4/zPmt7K+PJTYPTnhxsP1JqIV7+xsmgp5Ka9lXSBIP6RVZZP1jKtaY/2iD&#13;
+765wcBAwq9jqM+KSt4uhmrIYls+5lvSsVh9p6tsJlc3p2iJlxeMbcjcRKSLaTk5nGr8oMskwvidA&#13;
+60wwMG+8rQB4yXWaFExj0EiFAzMucAjTXWidSrVgOEsoUpHz670kaDj+28QKattfS8nVIvDjAizl&#13;
+7d4UUj52qclqqPKbzr+imaAAsyNzlWjtck+9AYmFk02QXHjlM9KIsYHtAh9d+4Wnc1bGodvqe+zZ&#13;
+dazS/0QhIo3oR2JLSXQ8OEJBUkWikms+RXULBw==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_f773803d-e26b-4e6f-853d-32aa4d6c72e2" Target="#_288889bc-36f3-4880-8174-77d7a541f0d9"><Timestamp>2025-12-04 08:13:47</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

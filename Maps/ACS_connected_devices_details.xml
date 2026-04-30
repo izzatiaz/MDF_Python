@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root t='190' id='1' V190='11' inStruct='Structures/ACS_connected_devices_details_JSON.xml' outStruct='Structures/ACS_connected_devices_details_CSV.xml' inputRep='177' outputRep='183' nextMap='' inputStructUserName='ACS_connected_devices_details_JSON' outputStructUserName='ACS_connected_devices_details_CSV' V1='4' name='ACS_connected_devices_details' incarnation='1288'>
+  <inputMapElem t='200' id='4' V200='8' input='true' structElemExists='true' usedCount='13' V283='2' occurMaxTimes='-1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='ACS_connected_devices_details'>
+    <mapNode t='190' idref='1'/>
+    <child t='200' id='5' V200='8' input='true' structElemExists='true' usedCount='3' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='cpe.metadata.last_export_ts'>
+      <mapNode t='190' idref='1'/>
+    </child>
+    <child t='200' id='6' V200='8' input='true' structElemExists='true' usedCount='9' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='props'>
+      <mapNode t='190' idref='1'/>
+      <child t='200' id='7' V200='8' input='true' structElemExists='true' usedCount='9' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence'>
+        <mapNode t='190' idref='1'/>
+        <child t='200' id='8' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='wan'>
+          <mapNode t='190' idref='1'/>
+          <child t='200' id='9' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesReceived'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='10' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsSent'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='11' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsReceived'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='12' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesSent'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='13' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Username'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='14' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Enable'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='15' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AuthenticationProtocol'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='16' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PPPLCPEcho'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='17' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='IdleDisconnectTime'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='18' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='LastConnectionError'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='19' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='sbvmmode'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='20' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='MACAddress'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='21' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSOverrideAllowed'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='22' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSEnabled'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='23' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PhysicalLinkStatus'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='24' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSServers'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='25' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PTMstatus'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='26' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ExternalIPAddress'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='27' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PPPAuthenticationProtocol'>
+            <mapNode t='190' idref='1'/>
+          </child>
+        </child>
+        <child t='200' id='28' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='gpon'>
+          <mapNode t='190' idref='1'/>
+          <child t='200' id='29' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence'>
+            <mapNode t='190' idref='1'/>
+            <child t='200' id='30' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesReceived'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='31' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='32' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='33' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SupplyVoltage'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='34' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='35' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='36' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BiasCurrent'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='37' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='38' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='39' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TransceiverTemperature'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='40' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='41' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='42' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsReceived'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='43' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='44' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='45' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TXPower'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='46' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='47' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='48' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DropPackets'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='49' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='50' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='51' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesSent'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='52' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='53' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='54' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='FECError'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='55' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='56' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='57' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsSent'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='58' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='59' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='60' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RXPower'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='61' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='62' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='63' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HECError'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='64' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='65' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='66' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HECErrors'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='67' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SpausePackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='68' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='FECErrors'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='69' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RpausePackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='70' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RUnicastPackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='71' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Status'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='72' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SBroadcastPackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='73' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SMulticastPackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='74' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SUnicastPackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='75' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RBroadcastPackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='76' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RMulticastPackets'>
+              <mapNode t='190' idref='1'/>
+            </child>
+          </child>
+          <child t='200' id='77' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_1'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='78' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_2'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='79' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_3'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='80' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_4'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='81' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_5'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='82' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_6'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='83' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_7'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='84' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_8'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='85' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_9'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='86' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_10'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='87' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_11'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='88' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_12'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='89' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_13'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='90' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_14'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='91' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_15'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='92' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_16'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='93' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_17'>
+            <mapNode t='190' idref='1'/>
+          </child>
+        </child>
+        <child t='200' id='94' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='service'>
+          <mapNode t='190' idref='1'/>
+          <child t='200' id='95' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='9999' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_1'>
+            <mapNode t='190' idref='1'/>
+            <child t='200' id='96' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DirectoryNumber1'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='97' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AuthUserName1'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='98' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DirectoryNumber2'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='99' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AuthUserName2'>
+              <mapNode t='190' idref='1'/>
+            </child>
+          </child>
+        </child>
+        <child t='200' id='100' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DI'>
+          <mapNode t='190' idref='1'/>
+          <child t='200' id='101' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpTime'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='102' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Description'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='103' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='CPEID'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='104' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ProvisioningCode'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='105' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SoftwareVersion'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='106' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ProductClass'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='107' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AdditionalHardwareVersion'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='108' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HardwareVersion'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='109' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ModemFirmwareVersion'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='110' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SpecVersion'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='111' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='CPEMode'>
+            <mapNode t='190' idref='1'/>
+          </child>
+        </child>
+        <child t='200' id='112' V200='8' input='true' structElemExists='true' usedCount='6' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='lan'>
+          <mapNode t='190' idref='1'/>
+          <child t='200' id='113' V200='8' input='true' structElemExists='true' usedCount='6' V283='2' occurMaxTimes='9999' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='hosts'>
+            <mapNode t='190' idref='1'/>
+            <child t='200' id='114' V200='8' input='true' structElemExists='true' usedCount='5' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='115' V200='8' input='true' structElemExists='true' usedCount='5' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' externalName='3' V281='13' V1='4' name='_3'>
+                <mapNode t='190' idref='1'/>
+                <child t='200' id='116' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='MACAddress'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+                <child t='200' id='117' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='LeaseTimeRemaining'>
+                  <mapNode t='190' idref='1'/>
+                  <child t='200' id='118' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                    <mapNode t='190' idref='1'/>
+                  </child>
+                  <child t='200' id='119' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                    <mapNode t='190' idref='1'/>
+                  </child>
+                </child>
+                <child t='200' id='120' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AddressSource'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+                <child t='200' id='121' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HostName'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+                <child t='200' id='122' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Active'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+                <child t='200' id='123' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Layer1Interface'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+                <child t='200' id='124' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PhysAddress'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+                <child t='200' id='125' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='IPAddress'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+                <child t='200' id='126' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='InterfaceType'>
+                  <mapNode t='190' idref='1'/>
+                </child>
+              </child>
+            </child>
+          </child>
+          <child t='200' id='127' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='hostnumber'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='128' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DHCPDNSServer'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='129' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSServer'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='130' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSServers'>
+            <mapNode t='190' idref='1'/>
+          </child>
+        </child>
+        <child t='200' id='131' V200='8' input='true' structElemExists='true' usedCount='3' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='wifi'>
+          <mapNode t='190' idref='1'/>
+          <child t='200' id='132' V200='8' input='true' structElemExists='true' usedCount='3' V283='2' occurMaxTimes='9999' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' externalName='1' V281='13' V1='4' name='_1'>
+            <mapNode t='190' idref='1'/>
+            <child t='200' id='133' V200='8' input='true' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Status'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='134' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesReceived'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='135' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SSID'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='136' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsReceived'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='137' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesSent'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='138' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsSent'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='139' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Channel'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='140' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='141' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='142' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='X_TP_Band'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='143' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='MultiSSID'>
+              <mapNode t='190' idref='1'/>
+              <child t='200' id='144' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Status'>
+                <mapNode t='190' idref='1'/>
+              </child>
+              <child t='200' id='145' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SSID'>
+                <mapNode t='190' idref='1'/>
+              </child>
+            </child>
+            <child t='200' id='146' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TransmitPower'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='147' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AutoChannelEnable'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='148' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TransmitPowerSupported'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='149' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PossibleChannels'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='150' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BasicDataTransmitRates'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='151' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ChannelsInUse'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='152' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='OperationalDataTransmitRates'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='153' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Associations'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='154' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PossibleDataTransmitRates'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='155' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PSKFailures'>
+              <mapNode t='190' idref='1'/>
+            </child>
+            <child t='200' id='156' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='IntegrityFailures'>
+              <mapNode t='190' idref='1'/>
+            </child>
+          </child>
+        </child>
+        <child t='200' id='157' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='dsl'>
+          <mapNode t='190' idref='1'/>
+          <child t='200' id='158' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamNoiseMargin'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='159' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamAttenuation'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='160' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamPower'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='161' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamNoiseMargin'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='162' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamPower'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='163' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamCurrRate'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='164' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamCurrRate'>
+            <mapNode t='190' idref='1'/>
+          </child>
+          <child t='200' id='165' V200='8' input='true' structElemExists='true' usedCount='1' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamAttenuation'>
+            <mapNode t='190' idref='1'/>
+          </child>
+        </child>
+      </child>
+    </child>
+  </inputMapElem>
+  <outputMapElem t='200' id='166' V200='8' structElemExists='true' usedCount='19' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_loop='true' V1='4' name='root'>
+    <mapNode t='190' idref='1'/>
+    <loop>SimpleLoop([autoAdded="true"],in$/ACS_connected_devices_details,{Filter},{Sort Keys},{Contexts})</loop>
+    <child t='200' id='167' V200='8' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_value='true' V1='4' name='extraction_dt'>
+      <mapNode t='190' idref='1'/>
+      <value>in$/ACS_connected_devices_details/cpe.metadata.last_export_ts</value>
+    </child>
+    <child t='200' id='168' V200='8' structElemExists='true' usedCount='3' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_value='true' V1='4' name='login_id'>
+      <mapNode t='190' idref='1'/>
+      <value>in$/ACS_connected_devices_details/props/sequence/wan/Username</value>
+    </child>
+    <child t='200' id='169' V200='8' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_value='true' V1='4' name='leasetimeremaining'>
+      <mapNode t='190' idref='1'/>
+      <value>AgConcat(in$/ACS_connected_devices_details/props/sequence/lan/hosts/sequence/_3/LeaseTimeRemaining/integer(SimpleLoop(in$/ACS_connected_devices_details/props/sequence/lan/hosts,{Filter},{Sort Keys},{Contexts})))</value>
+    </child>
+    <child t='200' id='170' V200='8' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_value='true' V1='4' name='addresssource'>
+      <mapNode t='190' idref='1'/>
+      <value>AgConcat(in$/ACS_connected_devices_details/props/sequence/lan/hosts/sequence/_3/AddressSource(SimpleLoop(in$/ACS_connected_devices_details/props/sequence/lan/hosts,{Filter},{Sort Keys},{Contexts})))</value>
+    </child>
+    <child t='200' id='171' V200='8' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_value='true' V1='4' name='hostname'>
+      <mapNode t='190' idref='1'/>
+      <value>AgConcat(in$/ACS_connected_devices_details/props/sequence/lan/hosts/sequence/_3/HostName(SimpleLoop(in$/ACS_connected_devices_details/props/sequence/lan/hosts,{Filter},{Sort Keys},{Contexts})))</value>
+    </child>
+    <child t='200' id='172' V200='8' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_value='true' V1='4' name='macaddress'>
+      <mapNode t='190' idref='1'/>
+      <value>AgConcat(in$/ACS_connected_devices_details/props/sequence/lan/hosts/sequence/_3/MACAddress(SimpleLoop(in$/ACS_connected_devices_details/props/sequence/lan/hosts,{Filter},{Sort Keys},{Contexts})))</value>
+    </child>
+    <child t='200' id='173' V200='8' structElemExists='true' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='manufacturer'>
+      <mapNode t='190' idref='1'/>
+    </child>
+    <child t='200' id='174' V200='8' structElemExists='true' usedCount='2' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' modifiedFromParent_value='true' V1='4' name='connection_status'>
+      <mapNode t='190' idref='1'/>
+      <value>AgConcat(in$/ACS_connected_devices_details/props/sequence/wifi/_1/Status(SimpleLoop(in$/ACS_connected_devices_details/props/sequence/wifi/_1,{Filter},{Sort Keys},{Contexts})))</value>
+    </child>
+    <child t='200' id='175' V200='8' structElemExists='true' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='device_category'>
+      <mapNode t='190' idref='1'/>
+    </child>
+  </outputMapElem>
+  <inputRepRuntime t='697' id='176' V697='1' V690='1' padOutput='true' encoding='UTF-8'>
+  </inputRepRuntime>
+  <outputRepRuntime t='706' id='177' V706='1' defaultHeader='Col' delimiter=',' quoteCharacter='"' quoteMode='4' newLine='&#xD;&#xA;' V690='1' encoding='UTF-8'>
+  </outputRepRuntime>
+  <valueSets></valueSets>
+  <outputXmlRepRuntime t='692' id='178' V692='1' V690='1'>
+  </outputXmlRepRuntime>
+  <child t='165' id='2' V1='4' name='Document Bindings'>
+    <child t='166' id='179' V166='5' docType='1' V1='4' name='in$/ACS_connected_devices_details'>
+      <elemNode t='200' idref='4'/>
+    </child>
+    <child t='166' id='180' V166='5' docType='2' V1='4' name='out$/root'>
+      <elemNode t='200' idref='166'/>
+    </child>
+  </child>
+  <child t='201' id='3' V1='4' name='Inherits From'>
+  </child>
+</root>

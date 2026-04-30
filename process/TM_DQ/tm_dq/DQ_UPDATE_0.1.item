@@ -1,0 +1,631 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOYBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOYRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOYht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOYxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOZBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOZRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOZht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOZxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_Password" value="" internalId="_CnJOaBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOaRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_host" prompt="impala_host?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="pbcpnermasap002.prod.nerve.tm.com.my" internalId="_CnJOaht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytab" prompt="impala_keytab?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/etc/keytab/daa.keytab" internalId="_CnJOaxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytabprincipal" prompt="impala_keytabprincipal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" internalId="_CnJObBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_port" prompt="impala_port?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="21050" internalId="_CnJObRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_principal" prompt="impala_principal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="impala/_HOST@PROD.NERVE.TM.COM.MY" internalId="_CnJObht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepassword" prompt="impala_truststorepassword?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_Password" value="enc:system.encryption.key.v1:5WZddAVRXjTFf7D2CfHx/oMaRBdnI3pIPTh7qVS68CsNa3jrkuqBEcs6MZshN0REOH/rq5xJlNyOhrQ1/qrPjXmU1pnuvYI=" internalId="_CnJObxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepath" prompt="impala_truststorepath?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" internalId="_CnJOcBt9Ee-oecLL0Hd1Xw"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="Production">
+    <contextParameter comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOcRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="http://pbcpnermasap001.prod.nerve.tm.com.my" internalId="_CnJOcht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="/etc/keytab/daa.keytab" internalId="_CnJOcxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" internalId="_CnJOdBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY" internalId="_CnJOdRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOdht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="10010" internalId="_CnJOdxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="hive/_HOST@PROD.NERVE.TM.COM.MY" internalId="_CnJOeBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_Password" value="enc:system.encryption.key.v1:r9O16wMNtGmoTl62PkHsdobdK6rZvpfbZDDDxrZyK+6lKdEtu9LvzXiwsbLhjCqpKyL3dp4OEl8Hliksm1rG/RFHtDBLVMM=" internalId="_CnJOeRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" internalId="_CnJOeht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_host" prompt="impala_host?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="pbcpnermasap002.prod.nerve.tm.com.my" internalId="_CnJOext9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytab" prompt="impala_keytab?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/etc/keytab/daa.keytab" internalId="_CnJOfBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytabprincipal" prompt="impala_keytabprincipal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" internalId="_CnJOfRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_port" prompt="impala_port?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="21050" internalId="_CnJOfht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_principal" prompt="impala_principal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="impala/_HOST@PROD.NERVE.TM.COM.MY" internalId="_CnJOfxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepassword" prompt="impala_truststorepassword?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_Password" value="enc:system.encryption.key.v1:Zc8JDp9IxQUrwcqHkgsiiqr6p3g1gVwerjnCMtX3ghtTI6axxKD5PMcF75wDl3MOrTRI36jpx/qkZfH/X5pxF/d8XjiUOvY=" internalId="_CnJOgBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepath" prompt="impala_truststorepath?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" internalId="_CnJOgRt9Ee-oecLL0Hd1Xw"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="Development">
+    <contextParameter comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOght9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOgxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOhBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOhRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOhht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOhxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOiBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOiRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_Password" value="" internalId="_CnJOiht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOixt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_host" prompt="impala_host?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="pbcvnermasap001.dev.nerve.tm.com.my" internalId="_CnJOjBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytab" prompt="impala_keytab?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/data/daa.keytab" internalId="_CnJOjRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytabprincipal" prompt="impala_keytabprincipal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="daa@DEV.NERVE.TM.COM.MY" internalId="_CnJOjht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_port" prompt="impala_port?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="21050" internalId="_CnJOjxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_principal" prompt="impala_principal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="impala/_HOST@DEV.NERVE.TM.COM.MY" internalId="_CnJOkBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepassword" prompt="impala_truststorepassword?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_Password" value="enc:system.encryption.key.v1:EmrGQUlnV8INlbJ6m3bhPeZ3z9RuikERNaZdtS9Rrp0kptty1tCFENcG29JZ1s0fx7wdVKCZkS8/DfPbba3dFktZoNX9XKY=" internalId="_CnJOkRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepath" prompt="impala_truststorepath?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" internalId="_CnJOkht9Ee-oecLL0Hd1Xw"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="Testing">
+    <contextParameter comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOkxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOlBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOlRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOlht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOlxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOmBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOmRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOmht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_Password" value="" internalId="_CnJOmxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="_--E_kBEAEe--4tKTHHSGCg" type="id_String" value="" internalId="_CnJOnBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_host" prompt="impala_host?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="pbcpnermasap002.prod.nerve.tm.com.my" internalId="_CnJ1cBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytab" prompt="impala_keytab?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/etc/keytab/daa.keytab" internalId="_CnJ1cRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_keytabprincipal" prompt="impala_keytabprincipal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" internalId="_CnJ1cht9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_port" prompt="impala_port?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="21050" internalId="_CnJ1cxt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_principal" prompt="impala_principal?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="impala/_HOST@PROD.NERVE.TM.COM.MY" internalId="_CnJ1dBt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepassword" prompt="impala_truststorepassword?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_Password" value="enc:system.encryption.key.v1:LzM4Basm01J3VQIzakF4+HYYe9zhxZsac9nGW+gyU89hV9YYe29uuwOEzTIpSNRyCq8oSLFO6U9GborJlPOC0I0QYl5q8vw=" internalId="_CnJ1dRt9Ee-oecLL0Hd1Xw"/>
+    <contextParameter comment="" name="impala_truststorepath" prompt="impala_truststorepath?" promptNeeded="false" repositoryContextId="_q3NA-RH9Ee-xvclmHuI9nw" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" internalId="_CnJ1dht9Ee-oecLL0Hd1Xw"/>
+  </context>
+  <parameters>
+    <elementParameter field="CHECK" name="LOG4J_RUN_ACTIVATE" value="true" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:xv38YvObKJh2diriDvcqOOVX9PQZ03a/ZybP3JSH" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/Users/Jegan/Desktop/TM PILOT/TM-WORKSPACE-8/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="JDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:UK5mf6Do0cjuJEs6WoSiR2js74W3eTK8zI+bZfxC" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_zs6HIBOOEe-I0pwycRmKpA" name="DQTechnical"/>
+    <routinesParameter id="_zqMKUBOOEe-I0pwycRmKpA" name="DataMasking"/>
+    <routinesParameter id="_1oI-YBOGEe-9ftVW8vVOZQ" name="DataOperation"/>
+    <routinesParameter id="_zseCQBOOEe-I0pwycRmKpA" name="DataQualityDependencies"/>
+    <routinesParameter id="_zsURQBOOEe-I0pwycRmKpA" name="DataQuality"/>
+    <routinesParameter id="_zsw9MBOOEe-I0pwycRmKpA" name="DqStringHandling"/>
+    <routinesParameter id="_3wMvsBOJEe-kh4zPA5C7ow" name="MDM"/>
+    <routinesParameter id="_1oWZwBOGEe-9ftVW8vVOZQ" name="Mathematical"/>
+    <routinesParameter id="_1oinABOGEe-9ftVW8vVOZQ" name="Numeric"/>
+    <routinesParameter id="_1otmIBOGEe-9ftVW8vVOZQ" name="Relational"/>
+    <routinesParameter id="_1ne3EBOGEe-9ftVW8vVOZQ" name="SQLike"/>
+    <routinesParameter id="_1o3XIBOGEe-9ftVW8vVOZQ" name="StringHandling"/>
+    <routinesParameter id="_1pELcBOGEe-9ftVW8vVOZQ" name="TalendDataGenerator"/>
+    <routinesParameter id="_1pPKkBOGEe-9ftVW8vVOZQ" name="TalendDate"/>
+    <routinesParameter id="_1plv4BOGEe-9ftVW8vVOZQ" name="TalendStringUtil"/>
+    <routinesParameter id="_1pbX0BOGEe-9ftVW8vVOZQ" name="TalendString"/>
+  </parameters>
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tHDFSConnection" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="256" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHDFSConnection_1" show="false"/>
+    <elementParameter field="HADOOP_LIBRARIES" name="HDFS" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DISTRIBUTION" value="CLOUDERA"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <elementParameter field="HADOOP_DISTRIBUTION" name="HDFS" value=""/>
+    <elementParameter field="HADOOP_JARS_DIALOG" name="HADOOP_CUSTOM_JARS" value="" show="false"/>
+    <elementParameter field="LABEL" name="DEPRECATE_NOTE" value="This distribution is deprecated" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="SCHEME" value="HDFS"/>
+    <elementParameter field="CLOSED_LIST" name="AUTHENTICATION_MODE" value="USERNAME" show="false"/>
+    <elementParameter field="TEXT" name="FS_DEFAULT_NAME" value="&quot;hdfs://nerveprdha:8020&quot;"/>
+    <elementParameter field="CHECK" name="CONFIGURATIONS_FROM_CLASSPATH" value="false"/>
+    <elementParameter field="CHECK" name="USE_KRB" value="true"/>
+    <elementParameter field="TEXT" name="NAMENODE_PRINCIPAL" value="&quot;hdfs/_HOST@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter field="CHECK" name="USE_KEYTAB" value="false"/>
+    <elementParameter field="TEXT" name="PRINCIPAL" value="&quot;hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY&quot;" show="false"/>
+    <elementParameter field="FILE" name="KEYTAB_PATH" value="&quot;/etc/keytab/hiveprod.keytab&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_MAPRTICKET" value="false" show="false"/>
+    <elementParameter field="TEXT" name="USERNAME" value="&quot;anonymous&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GROUP" value="&quot;supergroup&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="MAPRTICKET_PASSWORD" value="enc:system.encryption.key.v1:KwunWJQXAeKE11KENBs8oFtRhP/PwIblKUwWiStS" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_CLUSTER" value="&quot;demo.mapr.com&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_DURATION" value="" show="false"/>
+    <elementParameter field="TABLE" name="HADOOP_ADVANCED_PROPERTIES"/>
+    <elementParameter field="CHECK" name="USE_DATANODE_HOSTNAME" value="true"/>
+    <elementParameter field="CHECK" name="USE_HDFS_ENCRYPTION" value="false"/>
+    <elementParameter field="TEXT" name="HDFS_ENCRYPTION_KEY_PROVIDER" value="&quot;kms://http@localhost:16000/kms&quot;" show="false"/>
+    <elementParameter field="TEXT" name="ADLS_FS_DEFAULT_NAME" value="&quot;adl://account.azuredatalakestore.net&quot;" show="false"/>
+    <elementParameter field="TEXT" name="ADLS_CLIENT_ID" value="&quot;XXXX&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="ADLS_AUTH_TOKEN_ENDPOINT" value="enc:system.encryption.key.v1:T+ir9HIsnfFkD/QOjcxigEQmaYWtmz5oQihrOXVAKFS8Dhyeokvpk+kb4QT0+gguObF5+v/ZJNt9GZuW7VM8PtWChTaRZ7i+BgqgmQgrHyo=" show="false"/>
+    <elementParameter field="PASSWORD" name="ADLS_CLIENT_KEY" value="enc:system.encryption.key.v1:pOztBAlgQ9ZIcxWk6ds53tBQ5H1bXIMiq3JVKtQlsr/6/g==" show="false"/>
+    <elementParameter field="CHECK" name="SET_MAPR_HOME_DIR" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPR_HOME_DIR" value="&quot;/opt/mapr&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_HADOOP_LOGIN" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HADOOP_LOGIN" value="&quot;kerberos&quot;" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <elementParameter field="CLOSED_LIST" name="HADOOP_VERSION" value="HADOOP3"/>
+  </node>
+  <node componentName="tHiveConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="480" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHiveConnection_1" show="false"/>
+    <elementParameter field="HADOOP_LIBRARIES" name="HIVE" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DISTRIBUTION" value="CLOUDERA"/>
+    <elementParameter field="CLOSED_LIST" name="HIVE_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <elementParameter field="HADOOP_DISTRIBUTION" name="HIVE" value=""/>
+    <elementParameter field="HADOOP_JARS_DIALOG" name="HADOOP_CUSTOM_JARS" value="" show="false"/>
+    <elementParameter field="CHECK" name="USE_YARN" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CROSS_PLATFORM_SUBMISSION" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_MODE" value="STANDALONE"/>
+    <elementParameter field="CLOSED_LIST" name="HIVE_SERVER" value="HIVE2"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;pbcpnermasap001.prod.nerve.tm.com.my&quot;"/>
+    <elementParameter field="TEXT" name="TYPE" value="HIVE" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;10010&quot;"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;talend_dev&quot;"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:48TUgQaxvJ0OZNE1DoF5Vykl91H9kt89YjfQAD7D"/>
+    <elementParameter field="TEXT" name="HIVE_ADDITIONAL_JDBC" value="&quot;&quot;"/>
+    <elementParameter field="CHECK" name="CONFIGURATIONS_FROM_CLASSPATH" value="false"/>
+    <elementParameter field="CHECK" name="USE_KRB" value="true"/>
+    <elementParameter field="TEXT" name="HIVE_PRINCIPAL" value="&quot;hive/_HOST@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter field="TEXT" name="HIVESERVER2_LOCAL_PRINCIPAL" value="&quot;/tmp/hiveServer2User.keytab&quot;" show="false"/>
+    <elementParameter field="FILE" name="HIVESERVER2_LOCAL_KEYTAB" value="&quot;/tmp/hiveServer2.keytab&quot;" show="false"/>
+    <elementParameter field="TEXT" name="NAMENODE_PRINCIPAL" value="&quot;hdfs/_HOST@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter field="TEXT" name="JOBTRACKER_PRINCIPAL" value="&quot;yarn/_HOST@PROD.NERVE.TM.COM.MY&quot;" show="false"/>
+    <elementParameter field="TEXT" name="RESOURCEMANAGER_PRINCIPAL" value="&quot;yarn/_HOST@PROD.NERVE.TM.COM.MY&quot;" show="false"/>
+    <elementParameter field="TEXT" name="METASTORE_JDBC_URL" value="&quot;thrift://pbcpnermasap001.prod.nerve.tm.com.my:9083,thrift://pbcpnermasap002.prod.nerve.tm.com.my:9083&quot;" show="false"/>
+    <elementParameter field="TEXT" name="METASTORE_CLASSNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="METASTORE_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="METASTORE_PASSWORD" value="enc:system.encryption.key.v1:8qoCPK8mPQxblfy7HGDzd/m4F4d74s/vaFwH3Mz9" show="false"/>
+    <elementParameter field="CHECK" name="USE_KEYTAB" value="true"/>
+    <elementParameter field="TEXT" name="PRINCIPAL" value="&quot;daa@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter field="FILE" name="KEYTAB_PATH" value="&quot;/etc/keytab/daa.keytab&quot;"/>
+    <elementParameter field="CHECK" name="USE_MAPRTICKET" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="MAPRTICKET_PASSWORD" value="enc:system.encryption.key.v1:xMUsFNlZ94TqVq5oMKPEMZEOLDjRKYWqmMknY6jk" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_CLUSTER" value="&quot;demo.mapr.com&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_DURATION" value="86400L" show="false"/>
+    <elementParameter field="CHECK" name="USE_SSL" value="true"/>
+    <elementParameter field="FILE" name="SSL_TRUST_STORE" value="&quot;/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks&quot;"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUST_STORE_PASSWORD" value="enc:system.encryption.key.v1:Z9/8YOlemIrqcqnnZNhqyqX1f7K2dJ4Wvwa++uEoVFx3fdn85kZyEThj7KSxW9A2lfOvzYGhsQEeCu3xT2onS0JDos0mc6rySA=="/>
+    <elementParameter field="CHECK" name="SET_MAPRED_JT" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPRED_JT" value="&quot;pbcpnermasap001.prod.nerve.tm.com.my:8032&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_RESOURCE_MANAGER" value="false" show="false"/>
+    <elementParameter field="TEXT" name="RESOURCE_MANAGER" value="&quot;pbcpnermasap001.prod.nerve.tm.com.my:8032&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_FS_DEFAULT_NAME" value="false"/>
+    <elementParameter field="TEXT" name="FS_DEFAULT_NAME" value="&quot;hdfs://nerveprdha&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_SCHEDULER_ADDRESS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="RESOURCEMANAGER_SCHEDULER_ADDRESS" value="&quot;pbcpnermasap001.prod.nerve.tm.com.my:8030&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_JOBHISTORY_ADDRESS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="JOBHISTORY_ADDRESS" value="&quot;pbcpnermasap003.prod.nerve.tm.com.my:10020&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_HADOOP_USER" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HADOOP_USER" value="&quot;hadoop&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_DATANODE_HOSTNAME" value="true" show="false"/>
+    <elementParameter field="TEXT" name="WEBHCAT_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WEBHCAT_PORT" value="&quot;443&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WEBHCAT_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="STATUSDIR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HDINSIGHT_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="HDINSIGHT_PASSWORD" value="enc:system.encryption.key.v1:hrxutDXK1EfkIsgwPolWXT1PQxWijQiTQIFEiHTj" show="false"/>
+    <elementParameter field="TEXT" name="WASB_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WASB_CONTAINER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WASB_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="WASB_PASSWORD" value="enc:system.encryption.key.v1:e4uTyEsAcvaoY9+gZ7ZIcqHRL69+zmUfKbyBh9vA" show="false"/>
+    <elementParameter field="TEXT" name="REMOTE_FOLDER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_PROJECT_ID" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_CLUSTER_ID" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_REGION" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_JARS_BUCKET" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DEFINE_PATH_TO_GOOGLE_CREDENTIALS" value="false" show="false"/>
+    <elementParameter field="FILE" name="PATH_TO_GOOGLE_CREDENTIALS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="EXECUTION_ENGINE" value="tez" show="false"/>
+    <elementParameter field="CHECK" name="STORE_BY_HBASE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ZOOKEEPER_QUORUM" value="&quot;localhost&quot;" show="false"/>
+    <elementParameter field="TEXT" name="ZOOKEEPER_CLIENT_PORT" value="&quot;2181&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_ZNODE_PARENT" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ZNODE_PARENT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HBASE_MASTER_PRINCIPAL" value="&quot;hbase/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HBASE_REGIONSERVER_PRINCIPAL" value="&quot;hbase/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DEFINE_REGISTER_JAR" value="false" show="false"/>
+    <elementParameter field="LABEL" name="REGISTER_JAR_NOTE" value="When filling in the Jar path information below, make sure that the JAR files are available on the server." show="false"/>
+    <elementParameter field="TABLE" name="REGISTER_JAR" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="TEZ_LIB" value="INSTALL" show="false"/>
+    <elementParameter field="DIRECTORY_HADOOP" name="TEZ_LIB_FOLDER" value="&quot;/tmp/{USERNAME}/talend_tez_libs/{custom|HIVE_VERSION}&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GROUP" value="&quot;supergroup&quot;" show="false"/>
+    <elementParameter field="TEXT" name="TEZ_JARS_NAME" value="" show="false"/>
+    <elementParameter field="BOTH_HADOOP" name="TEZ_LIB_PATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="TEZ_LIB_NAME" show="false"/>
+    <elementParameter field="TABLE" name="HADOOP_ADVANCED_PROPERTIES"/>
+    <elementParameter field="TABLE" name="ADVANCED_PROPERTIES"/>
+    <elementParameter field="TEXT" name="MAPRED_JOB_MAP_MEMORY_MB" value="&quot;1000&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MAPRED_JOB_REDUCE_MEMORY_MB" value="&quot;1000&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_MEMORY" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPREDUCE_MAP_MEMORY_MB" value="&quot;1024&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MAPREDUCE_REDUCE_MEMORY_MB" value="&quot;1024&quot;" show="false"/>
+    <elementParameter field="TEXT" name="YARN_APP_MAPREDUCE_AM_RESOURCE_MB" value="&quot;1024&quot;" show="false"/>
+    <elementParameter field="TEXT" name="CLASSPATH_SEPARATOR" value="&quot;:&quot;"/>
+    <elementParameter field="CHECK" name="SET_MAPR_HOME_DIR" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPR_HOME_DIR" value="&quot;/opt/mapr&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_HADOOP_LOGIN" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HADOOP_LOGIN" value="&quot;kerberos&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="NERVE-PROD_HIVE_SPARK"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tImpalaConnection" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="704" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tImpalaConnection_1" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="Hive" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DISTRIBUTION" value="CLOUDERA"/>
+    <elementParameter field="CLOSED_LIST" name="IMPALA_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <elementParameter field="HADOOP_DISTRIBUTION" name="IMPALA" value=""/>
+    <elementParameter field="HADOOP_JARS_DIALOG" name="HADOOP_CUSTOM_JARS" value="" show="false"/>
+    <elementParameter field="CHECK" name="USE_YARN" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="IMPALA_DRIVER" value="HIVE2"/>
+    <elementParameter field="TEXT" name="HOST" value="context.impala_host"/>
+    <elementParameter field="TEXT" name="PORT" value="context.impala_port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;talend_dev&quot;"/>
+    <elementParameter field="TEXT" name="IMPALA_ADDITIONAL_JDBC" value="&quot;&quot;"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:RF8Rn5nyTg7G18n1wIMsOk2HTMM6f7XVYopfb5Fd" show="false"/>
+    <elementParameter field="CHECK" name="USE_KRB" value="true"/>
+    <elementParameter field="TEXT" name="IMPALA_PRINCIPAL" value="context.impala_principal"/>
+    <elementParameter field="CHECK" name="USE_KEYTAB" value="true"/>
+    <elementParameter field="TEXT" name="PRINCIPAL" value="context.impala_keytabprincipal"/>
+    <elementParameter field="FILE" name="KEYTAB_PATH" value="context.impala_keytab"/>
+    <elementParameter field="CHECK" name="USE_SSL" value="true"/>
+    <elementParameter field="FILE" name="SSL_TRUST_STORE" value="context.impala_truststorepath"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUST_STORE_PASSWORD" value="context.impala_truststorepassword"/>
+    <elementParameter field="TABLE" name="HADOOP_ADVANCED_PROPERTIES"/>
+    <elementParameter field="TABLE" name="ADVANCED_PROPERTIES"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="128" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFixedFlowInput_1" show="false"/>
+    <elementParameter field="TEXT" name="NB_ROWS" value="1"/>
+    <elementParameter field="RADIO" name="USE_SINGLEMODE" value="true"/>
+    <elementParameter field="TABLE" name="VALUES">
+      <elementValue elementRef="SCHEMA_COLUMN" value="Table_Name"/>
+      <elementValue elementRef="VALUE" value="&quot;customers&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Column_Name"/>
+      <elementValue elementRef="VALUE" value="&quot;email&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Campaign_name"/>
+      <elementValue elementRef="VALUE" value="&quot;Completeness&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Error"/>
+      <elementValue elementRef="VALUE" value="&quot;Invalid email format&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Column_Value"/>
+      <elementValue elementRef="VALUE" value="&quot;not-an-email2&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Primary_Key_Name"/>
+      <elementValue elementRef="VALUE" value="&quot;customer_id&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Primary_Key_Value"/>
+      <elementValue elementRef="VALUE" value="&quot;1&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Hash_Key"/>
+      <elementValue elementRef="VALUE" value="&quot;67890&quot;"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Status"/>
+      <elementValue elementRef="VALUE" value="&quot;Fixed2&quot;"/>
+    </elementParameter>
+    <elementParameter field="RADIO" name="USE_INTABLE" value="false"/>
+    <elementParameter field="TABLE" name="INTABLE" show="false"/>
+    <elementParameter field="RADIO" name="USE_INLINECONTENT" value="false"/>
+    <elementParameter field="TEXT" name="ROWSEPARATOR" value="&quot;\n&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;" show="false"/>
+    <elementParameter field="MEMO" name="INLINECONTENT" value="" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFixedFlowInput_1">
+      <column comment="" key="false" length="-1" name="Table_Name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Column_Name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Campaign_name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Error" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Column_Value" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Primary_Key_Name" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Primary_Key_Value" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Hash_Key" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Status" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="320" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFlowToIterate_1" show="false"/>
+    <elementParameter field="CHECK" name="DEFAULT_MAP" value="true"/>
+    <elementParameter field="TABLE" name="MAP" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFlowToIterate_1"/>
+  </node>
+  <node componentName="tHiveRow" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="480" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHiveRow_1" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tHiveConnection_1"/>
+    <elementParameter field="CLOSED_LIST" name="DISTRIBUTION" value="AMAZON_EMR" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="HIVE_VERSION" value="EMR_62_x" show="false"/>
+    <elementParameter field="HADOOP_DISTRIBUTION" name="HIVE" value="" show="false"/>
+    <elementParameter field="HADOOP_JARS_DIALOG" name="HADOOP_CUSTOM_JARS" value="" show="false"/>
+    <elementParameter field="CHECK" name="USE_YARN" value="false" show="false"/>
+    <elementParameter field="CHECK" name="CROSS_PLATFORM_SUBMISSION" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="CONNECTION_MODE" value="STANDALONE" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="HIVE_SERVER" value="HIVE2" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;10000&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="Hive" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:vJErR5LkD/7MInIuQh+iSCSQQNyG6BGSzXIrVt5v" show="false"/>
+    <elementParameter field="TEXT" name="HIVE_ADDITIONAL_JDBC" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_KRB" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HIVE_PRINCIPAL" value="&quot;hive/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HIVESERVER2_LOCAL_PRINCIPAL" value="&quot;hiveServer2User@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="FILE" name="HIVESERVER2_LOCAL_KEYTAB" value="&quot;/tmp/hiveServer2User.keytab&quot;" show="false"/>
+    <elementParameter field="TEXT" name="NAMENODE_PRINCIPAL" value="&quot;nn/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="TEXT" name="JOBTRACKER_PRINCIPAL" value="&quot;jt/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="TEXT" name="RESOURCEMANAGER_PRINCIPAL" value="&quot;yarn/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="TEXT" name="METASTORE_JDBC_URL" value="&quot;jdbc:mysql://&quot;" show="false"/>
+    <elementParameter field="TEXT" name="METASTORE_CLASSNAME" value="&quot;com.mysql.jdbc.Driver&quot;" show="false"/>
+    <elementParameter field="TEXT" name="METASTORE_USERNAME" value="&quot;hive&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="METASTORE_PASSWORD" value="enc:system.encryption.key.v1:g6KeyuVHLGnVyZIcTYtdibHXzKE4h393b5cTgWoa4dfirA==" show="false"/>
+    <elementParameter field="CHECK" name="USE_KEYTAB" value="false" show="false"/>
+    <elementParameter field="TEXT" name="PRINCIPAL" value="&quot;hive&quot;" show="false"/>
+    <elementParameter field="FILE" name="KEYTAB_PATH" value="&quot;/tmp/hive.keytab&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_MAPRTICKET" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="MAPRTICKET_PASSWORD" value="enc:system.encryption.key.v1:zwr5bSwJ8pN78AwGMPk8wooLV0dgy2vwR24J6BqR" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_CLUSTER" value="&quot;demo.mapr.com&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MAPRTICKET_DURATION" value="86400L" show="false"/>
+    <elementParameter field="CHECK" name="USE_SSL" value="false" show="false"/>
+    <elementParameter field="FILE" name="SSL_TRUST_STORE" value="&quot;/home/usr1/ssl/trust_store.jks&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="SSL_TRUST_STORE_PASSWORD" value="enc:system.encryption.key.v1:nmgNmXE/mL4dtp3LjScHY56JBD5+l+Sr9G2uIqPo9400olRxAVY=" show="false"/>
+    <elementParameter field="CHECK" name="SET_MAPRED_JT" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPRED_JT" value="&quot;localhost:50300&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_RESOURCE_MANAGER" value="false" show="false"/>
+    <elementParameter field="TEXT" name="RESOURCE_MANAGER" value="&quot;localhost:8032&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_FS_DEFAULT_NAME" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FS_DEFAULT_NAME" value="&quot;hdfs://localhost:8020&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_SCHEDULER_ADDRESS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="RESOURCEMANAGER_SCHEDULER_ADDRESS" value="&quot;localhost:8030&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_JOBHISTORY_ADDRESS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="JOBHISTORY_ADDRESS" value="&quot;localhost:10020&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_HADOOP_USER" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HADOOP_USER" value="&quot;hadoop&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_DATANODE_HOSTNAME" value="true" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="EXECUTION_ENGINE" value="mr" show="false"/>
+    <elementParameter field="TEXT" name="WEBHCAT_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WEBHCAT_PORT" value="&quot;443&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WEBHCAT_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="STATUSDIR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HDINSIGHT_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="HDINSIGHT_PASSWORD" value="enc:system.encryption.key.v1:D5pya62hmsPguC1lRBAQThHLbvU9Gzf4wldTXlw3" show="false"/>
+    <elementParameter field="TEXT" name="WASB_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WASB_CONTAINER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="WASB_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="WASB_PASSWORD" value="enc:system.encryption.key.v1:ULv3R5X1j/X3i+IUtrHGYReSrabDFgdPVps2vBg2" show="false"/>
+    <elementParameter field="TEXT" name="REMOTE_FOLDER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_PROJECT_ID" value="&quot;my-google-project&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_CLUSTER_ID" value="&quot;my-cluster-id&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_REGION" value="&quot;global&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GOOGLE_JARS_BUCKET" value="&quot;gs://my-bucket/talend/jars&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DEFINE_PATH_TO_GOOGLE_CREDENTIALS" value="false" show="false"/>
+    <elementParameter field="FILE" name="PATH_TO_GOOGLE_CREDENTIALS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="LABEL" name="PARQUET_NOTE" value="Parquet is only supported if the distribution uses embedded Hive version 0.10 or later."/>
+    <elementParameter field="CHECK" name="USE_PARQUET" value="false"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value=" &quot;UPDATE issue_log_table SET STATUS = '&quot; + ((String)globalMap.get(&quot;row1.Status&quot;)) + &quot;', &quot;&#xD;&#xA;           + &quot;END_DATE = CURRENT_DATE &quot;&#xD;&#xA;           + &quot;WHERE HASH_KEY = '&quot; + ((String)globalMap.get(&quot;row1.Hash_Key&quot;)) + &quot;' &quot;&#xD;&#xA;           + &quot;AND TABLE_NAME = '&quot; + ((String)globalMap.get(&quot;row1.Table_Name&quot;)) + &quot;' &quot;&#xD;&#xA;           + &quot;AND CAMPAIGN_NAME = '&quot; + ((String)globalMap.get(&quot;row1.Campaign_name&quot;)) + &quot;'&quot;;&#xD;&#xA;"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="CHECK" name="STORE_BY_HBASE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ZOOKEEPER_QUORUM" value="&quot;localhost&quot;" show="false"/>
+    <elementParameter field="TEXT" name="ZOOKEEPER_CLIENT_PORT" value="&quot;2181&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_ZNODE_PARENT" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ZNODE_PARENT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HBASE_MASTER_PRINCIPAL" value="&quot;hbase/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HBASE_REGIONSERVER_PRINCIPAL" value="&quot;hbase/_HOST@EXAMPLE.COM&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DEFINE_REGISTER_JAR" value="false" show="false"/>
+    <elementParameter field="LABEL" name="REGISTER_JAR_NOTE" value="When filling in the Jar path information below, make sure that the JAR files are available on the server." show="false"/>
+    <elementParameter field="TABLE" name="REGISTER_JAR" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="TEZ_LIB" value="INSTALL" show="false"/>
+    <elementParameter field="DIRECTORY_HADOOP" name="TEZ_LIB_FOLDER" value="&quot;/tmp/{USERNAME}/talend_tez_libs/{custom|HIVE_VERSION}&quot;" show="false"/>
+    <elementParameter field="TEXT" name="GROUP" value="&quot;supergroup&quot;" show="false"/>
+    <elementParameter field="TEXT" name="TEZ_JARS_NAME" value="" show="false"/>
+    <elementParameter field="BOTH_HADOOP" name="TEZ_LIB_PATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="TEZ_LIB_NAME" show="false"/>
+    <elementParameter field="LABEL" name="NOTE" value="If you are on Windows, add a '/' in front of the path you type in."/>
+    <elementParameter field="CHECK" name="SET_TEMP_PATH" value="false"/>
+    <elementParameter field="DIRECTORY" name="TEMP_PATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="PROPAGATE_RECORD_SET" value="false"/>
+    <elementParameter field="COLUMN_LIST" name="RECORD_SET_COLUMN" value="" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000" show="false"/>
+    <elementParameter field="TABLE" name="HADOOP_ADVANCED_PROPERTIES" show="false"/>
+    <elementParameter field="TABLE" name="ADVANCED_PROPERTIES" show="false"/>
+    <elementParameter field="TEXT" name="MAPRED_JOB_MAP_MEMORY_MB" value="&quot;1000&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MAPRED_JOB_REDUCE_MEMORY_MB" value="&quot;1000&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_MEMORY" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPREDUCE_MAP_MEMORY_MB" value="&quot;1024&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MAPREDUCE_REDUCE_MEMORY_MB" value="&quot;1024&quot;" show="false"/>
+    <elementParameter field="TEXT" name="YARN_APP_MAPREDUCE_AM_RESOURCE_MB" value="&quot;1024&quot;" show="false"/>
+    <elementParameter field="TEXT" name="CLASSPATH_SEPARATOR" value="&quot;:&quot;"/>
+    <elementParameter field="CHECK" name="SET_MAPR_HOME_DIR" value="false" show="false"/>
+    <elementParameter field="TEXT" name="MAPR_HOME_DIR" value="&quot;/opt/mapr&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_HADOOP_LOGIN" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HADOOP_LOGIN" value="&quot;kerberos&quot;" show="false"/>
+    <elementParameter field="CHECK" name="SET_APPLICATION_NAME" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tHiveRow_1"/>
+    <metadata connector="REJECT" name="REJECT">
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tPostjob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="384">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPostjob_1" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tImpalaClose" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="192" posY="384">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tImpalaClose_1" show="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tImpalaConnection_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tHiveClose" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="352" posY="384">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHiveClose_1" show="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tHiveConnection_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPrejob_1" offsetLabelX="0" offsetLabelY="0" source="tPrejob_1" target="tHDFSConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk1" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tHDFSConnection_1" offsetLabelX="0" offsetLabelY="0" source="tHDFSConnection_1" target="tHiveConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk1" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tHiveConnection_1" offsetLabelX="0" offsetLabelY="0" source="tHiveConnection_1" target="tImpalaConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tFixedFlowInput_1" offsetLabelX="0" offsetLabelY="0" source="tFixedFlowInput_1" target="tFlowToIterate_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="Status"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+  </connection>
+  <connection connectorName="ITERATE" label="Iterate" lineStyle="7" metaname="tFlowToIterate_1" offsetLabelX="0" offsetLabelY="0" source="tFlowToIterate_1" target="tHiveRow_1">
+    <elementParameter field="CHECK" name="ENABLE_PARALLEL" value="false"/>
+    <elementParameter field="TEXT" name="NUMBER_PARALLEL" value="2" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="iterate1" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPostjob_1" offsetLabelX="0" offsetLabelY="0" source="tPostjob_1" target="tImpalaClose_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tImpalaClose_1" offsetLabelX="0" offsetLabelY="0" source="tImpalaClose_1" target="tHiveClose_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk3" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHDFSConnection_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHiveConnection_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tImpalaConnection_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFixedFlowInput_1" show="false"/>
+    <elementParameter field="TEXT" name="SUBJOB_TITLE" value="Update Issue Log Table"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPostjob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tImpalaClose_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHiveClose_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

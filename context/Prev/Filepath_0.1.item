@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ContextType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_WOgNAJ2EEe2quf3Bkdb4yQ" confirmationNeeded="false" name="Default">
+  <contextParameter xmi:id="_WOg0EJ2EEe2quf3Bkdb4yQ" comment="" name="nationwide_path" prompt="nationwide_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/sqlfiles/phase1/ver3/nationwide"/>
+  <contextParameter xmi:id="_WOg0EZ2EEe2quf3Bkdb4yQ" comment="" name="manual_path" prompt="manual_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/sqlfiles/phase1/ver2"/>
+</talendfile:ContextType>

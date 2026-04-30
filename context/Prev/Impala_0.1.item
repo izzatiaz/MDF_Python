@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_niIkMJmjEe213tF13VzNOg" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_niIkMZmjEe213tF13VzNOg" comment="" name="Impala_Server" prompt="Impala_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="pbcvneredgap001.dev.nerve.tm.com.my"/>
+    <contextParameter xmi:id="_niIkMpmjEe213tF13VzNOg" comment="" name="Impala_MetastorePort" prompt="Impala_MetastorePort?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="9083"/>
+    <contextParameter xmi:id="_niIkM5mjEe213tF13VzNOg" comment="" name="Impala_Password" prompt="Impala_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_niIkNJmjEe213tF13VzNOg" comment="" name="Impala_Principal" prompt="Impala_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="impala/_HOST@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_niIkNZmjEe213tF13VzNOg" comment="" name="Impala_AdditionalJDBCParameters" prompt="Impala_AdditionalJDBCParameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_niIkNpmjEe213tF13VzNOg" comment="" name="Impala_SSLTrustStorePath" prompt="Impala_SSLTrustStorePath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/cert/cm-auto-global_truststore_dev.jks"/>
+    <contextParameter xmi:id="_niIkN5mjEe213tF13VzNOg" comment="" name="Impala_KeyTab" prompt="Impala_KeyTab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/keytab/daa_dev.keytab"/>
+    <contextParameter xmi:id="_niIkOJmjEe213tF13VzNOg" comment="" name="Impala_KeyTabPrincipal" prompt="Impala_KeyTabPrincipal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="daa@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_niIkOZmjEe213tF13VzNOg" comment="" name="Impala_Database" prompt="Impala_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="default"/>
+    <contextParameter xmi:id="_niIkOpmjEe213tF13VzNOg" comment="" name="Impala_Login" prompt="Impala_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_niIkO5mjEe213tF13VzNOg" comment="" name="Impala_Port" prompt="Impala_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="21050"/>
+    <contextParameter xmi:id="_niIkPJmjEe213tF13VzNOg" comment="" name="ImpalaSSLTrustStorePassword" prompt="ImpalaSSLTrustStorePassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:aq8YKiF/9ldQ8nfgrqZVnkCNXqrvFIPfXqIVKpDJ1yirdLrlPz4bzqzI1CfbV/SfyUOVsHeqpbiOqQWhWG27ztREJwOAKgU="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_Xv9NsLP2Ee21zbTeCEdbOg" confirmationNeeded="false" name="local">
+    <contextParameter xmi:id="_Xv9NsbP2Ee21zbTeCEdbOg" comment="" name="Impala_Server" prompt="Impala_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="127.0.0.1"/>
+    <contextParameter xmi:id="_Xv9NsrP2Ee21zbTeCEdbOg" comment="" name="Impala_MetastorePort" prompt="Impala_MetastorePort?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="9083"/>
+    <contextParameter xmi:id="_Xv9Ns7P2Ee21zbTeCEdbOg" comment="" name="Impala_Password" prompt="Impala_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_Xv9NtLP2Ee21zbTeCEdbOg" comment="" name="Impala_Principal" prompt="Impala_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="impala/_HOST@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_Xv9NtbP2Ee21zbTeCEdbOg" comment="" name="Impala_AdditionalJDBCParameters" prompt="Impala_AdditionalJDBCParameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_Xv9NtrP2Ee21zbTeCEdbOg" comment="" name="Impala_SSLTrustStorePath" prompt="Impala_SSLTrustStorePath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/cert/cm-auto-global_truststore_dev.jks"/>
+    <contextParameter xmi:id="_Xv9Nt7P2Ee21zbTeCEdbOg" comment="" name="Impala_KeyTab" prompt="Impala_KeyTab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/keytab/daa_dev.keytab"/>
+    <contextParameter xmi:id="_Xv9NuLP2Ee21zbTeCEdbOg" comment="" name="Impala_KeyTabPrincipal" prompt="Impala_KeyTabPrincipal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="daa@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_Xv9NubP2Ee21zbTeCEdbOg" comment="" name="Impala_Database" prompt="Impala_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="default"/>
+    <contextParameter xmi:id="_Xv9NurP2Ee21zbTeCEdbOg" comment="" name="Impala_Login" prompt="Impala_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_Xv9Nu7P2Ee21zbTeCEdbOg" comment="" name="Impala_Port" prompt="Impala_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="4567"/>
+    <contextParameter xmi:id="_Xv9NvLP2Ee21zbTeCEdbOg" comment="" name="ImpalaSSLTrustStorePassword" prompt="ImpalaSSLTrustStorePassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:sU2a8WlP/OCjSefUREdVmMpCy2Efk7tWogwLKbHdU0Drytypa/M0pr+aJvxVJOLTr6DGNU879Nf0zmsAO1aIy6EPNAbEbjo="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_niIkPZmjEe213tF13VzNOg" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_niIkPpmjEe213tF13VzNOg" comment="" name="Impala_Server" prompt="Impala_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="pbcvneredgap001.dev.nerve.tm.com.my"/>
+    <contextParameter xmi:id="_niIkP5mjEe213tF13VzNOg" comment="" name="Impala_MetastorePort" prompt="Impala_MetastorePort?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="9083"/>
+    <contextParameter xmi:id="_niIkQJmjEe213tF13VzNOg" comment="" name="Impala_Password" prompt="Impala_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_niIkQZmjEe213tF13VzNOg" comment="" name="Impala_Principal" prompt="Impala_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="impala/_HOST@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_niIkQpmjEe213tF13VzNOg" comment="" name="Impala_AdditionalJDBCParameters" prompt="Impala_AdditionalJDBCParameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_niIkQ5mjEe213tF13VzNOg" comment="" name="Impala_SSLTrustStorePath" prompt="Impala_SSLTrustStorePath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/cert/cm-auto-global_truststore_dev.jks"/>
+    <contextParameter xmi:id="_niIkRJmjEe213tF13VzNOg" comment="" name="Impala_KeyTab" prompt="Impala_KeyTab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/keytab/daa_dev.keytab"/>
+    <contextParameter xmi:id="_niIkRZmjEe213tF13VzNOg" comment="" name="Impala_KeyTabPrincipal" prompt="Impala_KeyTabPrincipal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="daa@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_niIkRpmjEe213tF13VzNOg" comment="" name="Impala_Database" prompt="Impala_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="default"/>
+    <contextParameter xmi:id="_niIkR5mjEe213tF13VzNOg" comment="" name="Impala_Login" prompt="Impala_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_niIkSJmjEe213tF13VzNOg" comment="" name="Impala_Port" prompt="Impala_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="21050"/>
+    <contextParameter xmi:id="_niIkSZmjEe213tF13VzNOg" comment="" name="ImpalaSSLTrustStorePassword" prompt="ImpalaSSLTrustStorePassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:vJZP/TmgIp+M/s8epTkGR/DtRBBOzQGEHLODtFBlGCYAvsJl1Ypppq/GtKwfJJBLY1WAROhRQY5N53EhkiG/vw3dUJplr4M="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_XlqP8KLkEe2oIM87m1O29A" confirmationNeeded="false" name="Testing">
+    <contextParameter xmi:id="_XlqP8aLkEe2oIM87m1O29A" comment="" name="Impala_Server" prompt="Impala_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="pbcvnermasap001.dev.nerve.tm.com.my"/>
+    <contextParameter xmi:id="_XlqP8qLkEe2oIM87m1O29A" comment="" name="Impala_MetastorePort" prompt="Impala_MetastorePort?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="9083"/>
+    <contextParameter xmi:id="_XlqP86LkEe2oIM87m1O29A" comment="" name="Impala_Password" prompt="Impala_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+    <contextParameter xmi:id="_XlqP9KLkEe2oIM87m1O29A" comment="" name="Impala_Principal" prompt="Impala_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="impala/_HOST@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_XlqP9aLkEe2oIM87m1O29A" comment="" name="Impala_AdditionalJDBCParameters" prompt="Impala_AdditionalJDBCParameters?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_XlqP9qLkEe2oIM87m1O29A" comment="" name="Impala_SSLTrustStorePath" prompt="Impala_SSLTrustStorePath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks"/>
+    <contextParameter xmi:id="_XlqP96LkEe2oIM87m1O29A" comment="" name="Impala_KeyTab" prompt="Impala_KeyTab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/daa.keytab"/>
+    <contextParameter xmi:id="_XlqP-KLkEe2oIM87m1O29A" comment="" name="Impala_KeyTabPrincipal" prompt="Impala_KeyTabPrincipal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="daa@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_XlqP-aLkEe2oIM87m1O29A" comment="" name="Impala_Database" prompt="Impala_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="default"/>
+    <contextParameter xmi:id="_XlqP-qLkEe2oIM87m1O29A" comment="" name="Impala_Login" prompt="Impala_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_XlqP-6LkEe2oIM87m1O29A" comment="" name="Impala_Port" prompt="Impala_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="21050"/>
+    <contextParameter xmi:id="_XlqP_KLkEe2oIM87m1O29A" comment="" name="ImpalaSSLTrustStorePassword" prompt="ImpalaSSLTrustStorePassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:jbmIOeUm2MAyvoZWw41KWFodbyM6BjV8kbkabixCAJPVvWHCiLybFEZnuVx0/fhxY59duJYk8MoOJIfegKeNDHMLs1jTtJg="/>
+  </talendfile:ContextType>
+</xmi:XMI>

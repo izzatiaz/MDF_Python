@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmi:version="2.0">
+  <TalendMetadata:DatabaseConnection DatabaseType="Hive" DbmsId="hive_id" DriverClass="org.apache.hadoop.hive.jdbc.HiveDriver" NullChar="" Password="" Port="10010" ProductId="HIVE" SID="default" SQLMode="false" ServerName="pbcpnermasap001.prod.nerve.tm.com.my" SqlSynthax="" StandardSQL="true" StringQuote="" URL="jdbc:hive2://pbcpnermasap001.prod.nerve.tm.com.my:10010/default;principal=hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY;ssl=true;sslTrustStore=/etc/cert/cm-auto-global_truststore_prod.jks;trustStorePassword=encrypted" UiSchema="default" Username="" dataPackage="_12hKEFTqEe2jEcUNygmKjw" dbVersionString="STANDALONE" id="_iMZT4LfGEe2yuLJM_6UEIQ" label="NERVE-PROD_HIVE_SPARK" name="NERVE-PROD_HIVE_SPARK" supportNLS="false" xmi:id="_iMmvQLfGEe2yuLJM_6UEIQ">
+    <taggedValue tag="Is Conn Need Reload" value="true" xmi:id="_MRveIFTkEe2iLfFRunJSAA"/>
+    <taggedValue tag="Status" value="" xmi:id="_ToaJsFTkEe2iLfFRunJSAA"/>
+    <taggedValue tag="Version" value="0.1" xmi:id="_ToaJsVTkEe2iLfFRunJSAA"/>
+    <taggedValue tag="Purpose" value="" xmi:id="_ToaJslTkEe2iLfFRunJSAA"/>
+    <taggedValue tag="Description" value="" xmi:id="_ToaJs1TkEe2iLfFRunJSAA"/>
+    <taggedValue tag="Author" value="" xmi:id="_ToaJtFTkEe2iLfFRunJSAA"/>
+    <taggedValue tag="otherParameter" xmi:id="_ToaJtVTkEe2iLfFRunJSAA"/>
+    <taggedValue tag="DB ProductName" value="Apache Hive" xmi:id="_TqAsMFTkEe2iLfFRunJSAA"/>
+    <taggedValue tag="DB ProductVersion" value="3.1.3000.7.1.6.0-297" xmi:id="_TqAsMVTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_USE_YARN" value="true" xmi:id="_vHzI8VTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_RESOURCEMANAGER_SCHEDULER_ADDRESS" value="pbcpnermasap001.prod.nerve.tm.com.my:8030" xmi:id="_vHzI8lTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_USEKEYTAB" value="false" xmi:id="_vHzI81TiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_USE_CUSTOM_CONFS" value="true" xmi:id="_vHzI9FTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_NAME_NODE_URL" value="hdfs://nerveprdha:8020" xmi:id="_vHzI9VTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_USERNAME" value="" xmi:id="_vHzI9lTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HADOOP_CLUSTER_ID" value="_iJHWYLfGEe2yuLJM_6UEIQ" xmi:id="_vHzI91TiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_JOB_HISTORY_PRINCIPAL" value="mapred/_HOST@PROD.NERVE.TM.COM.MY" xmi:id="_vHzI-FTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HBASE_VERSION" value="Cloudera_CDP7_1_1_0_565" xmi:id="_vHzI-VTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_JOB_TRACKER_URL" value="pbcpnermasap001.prod.nerve.tm.com.my:8032" xmi:id="_vHzI-lTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_JOBHISTORY_ADDRESS" value="pbcpnermasap003.prod.nerve.tm.com.my:10020" xmi:id="_vHzI-1TiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_VERSION" value="Cloudera_CDP7_1_1_0_565" xmi:id="_vHzI_FTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_USE_DATANODE_HOSTNAME" value="true" xmi:id="_vHzI_VTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_DB_SERVER" value="nerveprdha" xmi:id="_vHzI_lTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_GOOGLE_PROJECT_ID" xmi:id="_vHzI_1TiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_GOOGLE_CLUSTER_ID" xmi:id="_vHzJAFTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_DB_TYPE" value="Hive" xmi:id="_vHzJAVTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_MAPRDB_AUTHENTICATION_USE_MAPRTICKET" value="false" xmi:id="_vHzJAlTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_AUTHENTICATION_PATH_TO_GOOGLE_CREDENTIALS" xmi:id="_vHzJA1TiEe2iLfFRunJSAA"/>
+    <parameters key="HIVE_AUTHENTICATION_HIVEPRINCIPLA" value="hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY" xmi:id="_vHzJBFTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_JOB_TRACKER_PRINCIPAL" value="yarn/_HOST@PROD.NERVE.TM.COM.MY" xmi:id="_vHzJBVTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_AUTHENTICATION_DEFINE_PATH_TO_GOOGLE_CREDENTIALS" xmi:id="_vHzJBlTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_DISTRIBUTION" value="CLOUDERA" xmi:id="_vHzJB1TiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_MAPRDB_VERSION" value="Cloudera_CDP7_1_1_0_565" xmi:id="_vHzJCFTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_MAPRDB_DISTRIBUTION" value="CLOUDERA" xmi:id="_vHzJCVTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_GOOGLE_REGION" xmi:id="_vHzJClTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_USE_KRB" value="true" xmi:id="_vHzJC1TiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HBASE_DISTRIBUTION" value="CLOUDERA" xmi:id="_vHzJDFTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_STAGING_DIRECTORY" value="/user" xmi:id="_vHzJDVTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_NAME_NODE_PRINCIPAL" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY" xmi:id="_vHzJDlTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_DB_PRODUCT" value="HIVE" xmi:id="_vHzJD1TiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_AUTHENTICATION_USE_MAPRTICKET" value="false" xmi:id="_vHzJEFTiEe2iLfFRunJSAA"/>
+    <parameters key="HIVE_AUTHENTICATION_METASTOREURL" value="thrift://pbcpnermasap001.prod.nerve.tm.com.my:9083,thrift://pbcpnermasap002.prod.nerve.tm.com.my:9083" xmi:id="_vHzJEVTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_GOOGLE_JARS_BUCKET" xmi:id="_vHzJElTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HBASE_AUTHENTICATION_USE_MAPRTICKET" value="false" xmi:id="_vHzJE1TiEe2iLfFRunJSAA"/>
+    <parameters key="HIVE_SERVER_VERSION" value="HIVE2" xmi:id="_vHzJFFTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_MODE" value="STANDALONE" xmi:id="_vHzJFVTiEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value="" xmi:id="_MPolUFTkEe2iLfFRunJSAA"/>
+    <parameters key="HIVE_AUTHENTICATION_DRIVERCLASS" value="" xmi:id="_MRBscFTkEe2iLfFRunJSAA"/>
+    <parameters key="HIVE_AUTHENTICATION_USERNAME" value="" xmi:id="_MRBscVTkEe2iLfFRunJSAA"/>
+    <parameters key="HIVE_AUTHENTICATION_PASSWORD" value="" xmi:id="_MRBsclTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_KEYTAB_PRINCIPLA" value="hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY" xmi:id="_MRBsdVTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_KEYTAB" value="/etc/keytab/hiveprod.keytab" xmi:id="_MRCTgFTkEe2iLfFRunJSAA"/>
+    <parameters key="HIVE_EXECUTION_ENGINE" value="tez" xmi:id="_MRCTgVTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_USE_SSL" value="true" xmi:id="_MRHzElTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_NEED_CLIENT_AUTH" value="false" xmi:id="_MRHzE1TkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_DISABLE_CBC_PROTECTION" value="false" xmi:id="_MRHzFFTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_SSL_TRUST_STORE_PATH" value="/etc/cert/cm-auto-global_truststore_prod.jks" xmi:id="_MR2L0FTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_SSL_TRUST_STORE_PASSWORD" value="enc:system.encryption.key.v1:0MgFuT1qJbDlv/e9q6/M3na62VzFaFojqa46vc6sE92+kguYQEa734pya6pnLpVR3hfaPNaq1A4QWifoVq54ysUKbdgU02s=" xmi:id="_MR2L0VTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HIVE_THRIFTPORT" value="9083" xmi:id="_MR85gFTkEe2iLfFRunJSAA"/>
+    <parameters key="CONN_PARA_KEY_HADOOP_CUSTOM_JARS" xmi:id="_xL_UoFTqEe2jEcUNygmKjw"/>
+    <parameters key="CONN_PARA_KEY_SSL_KEY_STORE_PATH" value="" xmi:id="_bykmELf9Ee2w4sU0FP836A"/>
+    <parameters key="CONN_PARA_KEY_SSL_KEY_STORE_PASSWORD" value="" xmi:id="_bykmEbf9Ee2w4sU0FP836A"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema dataManager="_iMmvQLfGEe2yuLJM_6UEIQ" name="default" xmi:id="_12hKEFTqEe2jEcUNygmKjw"/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_8b04acef-8d69-4ad3-a320-f54bee5997c1"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>jx1ReAE+JV8Wl68O/LDA+6iNuVsB16jRXzRmDJe/qGfu+TA8hAFbh1eK6ChPyZOq+VSpgRvhxT+g&#13;
+1QJbaVbE0g==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_fb9c81d2-a07d-400f-91be-e6b7279d98d5"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>SYg31s2T/LiekVBmiHSLCoLC4fFQhUd/bX75cd3mpipm9s46rKIzmLBVjUl9QcKt2EwT4Ux7yRjE&#13;
+92B/xkkeGQ==</DigestValue></Reference></SignedInfo><SignatureValue>aoPVEr+fE5j9mH/jAQhUjF3g3fpLlVm/AdgSrXWMgSDb0fVJqMnpZ/Q9ycdvkpYw8fQyBZhnzqa2&#13;
+KvHgwXvJCnLV58NFa15D0oFe0pUthnMTjxhWzWW3luudItBgeLPUl1BrbLy54838g2AbNMrFfk/H&#13;
+J6EdzwX+OmCu5bIsv/HPPRhZ6H6TWqbE5i6ld35yIKopmxP4Oyyce1SG4hOYxaL2Y3+uqU9/BJuR&#13;
+V/Dd2eU7R/c9PX2msRXuWQf6duTRMLto1LMFtI+aHbBNCBVtIwoTQMq5/hOnX8tO3BM730pYw0Ya&#13;
+9hnOYvwX0HkoeVauYnTSANyCFG6u2+7jpQHlhg==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_fb9c81d2-a07d-400f-91be-e6b7279d98d5" Target="#_8b04acef-8d69-4ad3-a320-f54bee5997c1"><Timestamp>2025-12-04 08:14:05</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

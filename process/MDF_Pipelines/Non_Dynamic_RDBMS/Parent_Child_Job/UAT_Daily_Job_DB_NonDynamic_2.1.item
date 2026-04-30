@@ -1,0 +1,653 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMapper="http://www.talend.org/mapper" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" name="Frequency" prompt="Frequency?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="Daily - 8AM" internalId="_XndmEBcVEe-FNI-R6PsGmQ"/>
+    <contextParameter comment="" name="Iteration" prompt="Iteration?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="4" internalId="_ZN6B0B6cEe-HLsndhlR1dw"/>
+    <contextParameter comment="" name="Stage" prompt="Stage?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="1" internalId="_8BtZ0C60Ee-LX-7ieJMpMQ"/>
+    <contextParameter comment="" name="Source_Database" prompt="Source_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="NBRMPRD" internalId="_dFjBsS4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Staging_Database" prompt="Staging_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ede_working_stg_brm_icp" internalId="_dFjBsi4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Raw_Database" prompt="Raw_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ede_working_prod_brm_icp" internalId="_dFjBsy4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Curated_Database" prompt="Curated_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ede_working_cur_brm_icp" internalId="_dFjBtC4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Run_Method" prompt="Run_Method?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="Scheduled" internalId="_dkH5MC64Ee-LX-7ieJMpMQ"/>
+    <contextParameter comment="" name="Log_Path" prompt="Log_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/TM_EDE/log/" internalId="_oVYOED6XEe--lbYHjDdV6Q"/>
+    <contextParameter comment="" name="Source_Database_Type" prompt="Source_Database_Type?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ORACLE" internalId="_bavroEgDEe-mP7mixku3Tw"/>
+    <contextParameter comment="" name="group" prompt="group?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hive" internalId="_URjiMGm_Ee-XH6aeCG4W_Q"/>
+    <contextParameter comment="" name="continueLooping" prompt="continueLooping?" promptNeeded="false" repositoryContextId="built-in" type="id_Boolean" value="" internalId="_y0Vz0M5AEe-5JMoYJ7PxXg"/>
+    <contextParameter comment="" name="MARIADB_Issue_Log" prompt="MARIADB_Issue_Log?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="EDE_Issue_Log" internalId="_x4v4Zc67Ee-vguJxSzZTYA"/>
+    <contextParameter comment="" name="MARIADB_AdditionalParams" prompt="MARIADB_AdditionalParams?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" internalId="_cXOwcO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Credentials" prompt="MARIADB_Credentials?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Credentials" internalId="_cXOwce9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Database" prompt="MARIADB_Database?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="ingestion" internalId="_cXOwcu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Email" prompt="MARIADB_Email?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Email" internalId="_cXOwc-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_File_Info" prompt="MARIADB_File_Info?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_File_Info" internalId="_cXOwdO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_File_Schema" prompt="MARIADB_File_Schema?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_File_Schema" internalId="_cXOwde9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Login" prompt="MARIADB_Login?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="de" internalId="_cXOwdu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Mapper_Control_Table" prompt="MARIADB_Mapper_Control_Table?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Mapper_Control_Table" internalId="_cXOwd-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Password" prompt="MARIADB_Password?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_Password" value="enc:system.encryption.key.v1:XlDYCT3ocmp7Dib0jOdMSDcvAFzF+mrGIHb42MPK3TpaShtObA==" internalId="_cXOweO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Port" prompt="MARIADB_Port?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="3306" internalId="_cXOwee9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Process_Log" prompt="MARIADB_Process_Log?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Process_Log" internalId="_cXOweu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Regex_DQ" prompt="MARIADB_Regex_DQ?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Regex_DQ" internalId="_cXOwe-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Rule_And_Transformation" prompt="MARIADB_Rule_And_Transformation?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Rules_and_Transformations" internalId="_cXOwfO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Server" prompt="MARIADB_Server?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="172.21.131.208" internalId="_cXOwfe9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Spark_Config" prompt="MARIADB_Spark_Config?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Spark_Config" internalId="_cXOwfu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Threshold" prompt="MARIADB_Threshold?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Threshold" internalId="_cXOwf-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_FilePath" prompt="TDC_FilePath?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="/data/MDF Query/" internalId="_cXOwgO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Host" prompt="TDC_Host?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="172.21.140.20" internalId="_cXOwge9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_LocalPath" prompt="TDC_LocalPath?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="/data/tmp/" internalId="_cXOwgu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Password" prompt="TDC_Password?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_Password" value="enc:system.encryption.key.v1:NJnjno0g4FFrcGCRTQSlkLmsXyjMsuE1aSA1SyOs4w7L8ttg6XY=" internalId="_cXOwg-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Port" prompt="TDC_Port?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_Integer" value="22" internalId="_cXOwhO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Username" prompt="TDC_Username?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="TLNTDCTAC01" internalId="_cXOwhe9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="email" prompt="email?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ken.chin@quandatics.com;muhtar.nasrullah@quandatics.com" internalId="_sgC9MBjcEfCRmv-RG0mCEw"/>
+    <contextParameter comment="" name="edge_node" prompt="edge_node?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="Nerve Prod Edge 2" internalId="_jb3xwEG_EfCrEqHLULevwg"/>
+    <contextParameter comment="" name="Concurrency" prompt="Concurrency?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="4" internalId="_vh_HoEHCEfCrEqHLULevwg"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="PROD">
+    <contextParameter comment="" name="Frequency" prompt="Frequency?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="Daily - 3:30AM" internalId="_XndmEBcVEe-FNI-R6PsGmQ"/>
+    <contextParameter comment="" name="Iteration" prompt="Iteration?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="5" internalId="_ZN6B0B6cEe-HLsndhlR1dw"/>
+    <contextParameter comment="" name="Stage" prompt="Stage?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="1" internalId="_8BtZ0C60Ee-LX-7ieJMpMQ"/>
+    <contextParameter comment="" name="Source_Database" prompt="Source_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="HSBLPRD" internalId="_dFjBsS4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Staging_Database" prompt="Staging_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ede_stg_siebel_nova" internalId="_dFjBsi4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Raw_Database" prompt="Raw_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ede_prod_siebel_nova" internalId="_dFjBsy4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Curated_Database" prompt="Curated_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ede_cur_siebel_nova" internalId="_dFjBtC4GEe-cDOvfbJ5nLA"/>
+    <contextParameter comment="" name="Run_Method" prompt="Run_Method?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="Scheduled" internalId="_dkH5MC64Ee-LX-7ieJMpMQ"/>
+    <contextParameter comment="" name="Log_Path" prompt="Log_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/data/TM_EDE/log/" internalId="_oVYOED6XEe--lbYHjDdV6Q"/>
+    <contextParameter comment="" name="Source_Database_Type" prompt="Source_Database_Type?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ORACLE" internalId="_bavroEgDEe-mP7mixku3Tw"/>
+    <contextParameter comment="" name="group" prompt="group?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hive" internalId="_URjiMGm_Ee-XH6aeCG4W_Q"/>
+    <contextParameter comment="" name="continueLooping" prompt="continueLooping?" promptNeeded="false" repositoryContextId="built-in" type="id_Boolean" value="" internalId="_y0Vz0c5AEe-5JMoYJ7PxXg"/>
+    <contextParameter comment="" name="MARIADB_Issue_Log" prompt="MARIADB_Issue_Log?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="EDE_Issue_Log" internalId="_x4v4dM67Ee-vguJxSzZTYA"/>
+    <contextParameter comment="" name="MARIADB_AdditionalParams" prompt="MARIADB_AdditionalParams?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" internalId="_cXOwhu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Credentials" prompt="MARIADB_Credentials?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Credentials" internalId="_cXOwh-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Database" prompt="MARIADB_Database?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="ingestion_prod" internalId="_cXOwiO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Email" prompt="MARIADB_Email?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Email" internalId="_cXOwie9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_File_Info" prompt="MARIADB_File_Info?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_File_Info" internalId="_cXOwiu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_File_Schema" prompt="MARIADB_File_Schema?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_File_Schema" internalId="_cXOwi-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Login" prompt="MARIADB_Login?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="de" internalId="_cXOwjO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Mapper_Control_Table" prompt="MARIADB_Mapper_Control_Table?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Mapper_Control_Table" internalId="_cXOwje9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Password" prompt="MARIADB_Password?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_Password" value="enc:system.encryption.key.v1:vpWMwCb6nJl69thzZwdsZ/xiwA9sETdGtXKbxVA0q5F1ufcacQ==" internalId="_cXOwju9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Port" prompt="MARIADB_Port?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="3306" internalId="_cXOwj-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Process_Log" prompt="MARIADB_Process_Log?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Process_Log" internalId="_cXOwkO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Regex_DQ" prompt="MARIADB_Regex_DQ?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Regex_DQ" internalId="_cXOwke9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Rule_And_Transformation" prompt="MARIADB_Rule_And_Transformation?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Rules_and_Transformations" internalId="_cXOwku9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Server" prompt="MARIADB_Server?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="172.21.131.208" internalId="_cXOwk-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Spark_Config" prompt="MARIADB_Spark_Config?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Spark_Config" internalId="_cXOwlO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="MARIADB_Threshold" prompt="MARIADB_Threshold?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Threshold" internalId="_cXOwle9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_FilePath" prompt="TDC_FilePath?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="/data/MDF Query/" internalId="_cXOwlu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Host" prompt="TDC_Host?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="172.21.140.20" internalId="_cXOwl-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_LocalPath" prompt="TDC_LocalPath?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="/data/tmp/" internalId="_cXOwmO9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Password" prompt="TDC_Password?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_Password" value="enc:system.encryption.key.v1:9kuDiJ8StcbjA8bQ6lN2rK13uTvlVAhCibl3fYXOU8qa3mlymNo=" internalId="_cXOwme9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Port" prompt="TDC_Port?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_Integer" value="22" internalId="_cXOwmu9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="TDC_Username" prompt="TDC_Username?" promptNeeded="false" repositoryContextId="_9UmGMO9gEe-s5qiaAcSdvg" type="id_String" value="TLNTDCTAC01" internalId="_cXOwm-9kEe-s5qiaAcSdvg"/>
+    <contextParameter comment="" name="email" prompt="email?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ken.chin@quandatics.com;lx.beh@quandatics.com" internalId="_sgC9MRjcEfCRmv-RG0mCEw"/>
+    <contextParameter comment="" name="edge_node" prompt="edge_node?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="_jb3xwUG_EfCrEqHLULevwg"/>
+    <contextParameter comment="" name="Concurrency" prompt="Concurrency?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="4" internalId="_vh_HoUHCEfCrEqHLULevwg"/>
+  </context>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:xv38YvObKJh2diriDvcqOOVX9PQZ03a/ZybP3JSH" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/Users/Jegan/Desktop/TM PILOT/TM-WORKSPACE-8/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="JDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:UK5mf6Do0cjuJEs6WoSiR2js74W3eTK8zI+bZfxC" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_-SAtgPF0Ee6vfoSs2PVyBA" name="DataOperation"/>
+    <routinesParameter id="_-SDJwPF0Ee6vfoSs2PVyBA" name="Mathematical"/>
+    <routinesParameter id="_-SGNEPF0Ee6vfoSs2PVyBA" name="Numeric"/>
+    <routinesParameter id="_-SIpUPF0Ee6vfoSs2PVyBA" name="Relational"/>
+    <routinesParameter id="_-QiG0PF0Ee6vfoSs2PVyBA" name="SQLike"/>
+    <routinesParameter id="_-SLFkPF0Ee6vfoSs2PVyBA" name="StringHandling"/>
+    <routinesParameter id="_-SNh0PF0Ee6vfoSs2PVyBA" name="TalendDataGenerator"/>
+    <routinesParameter id="_-SP-EPF0Ee6vfoSs2PVyBA" name="TalendDate"/>
+    <routinesParameter id="_-SWEsPF0Ee6vfoSs2PVyBA" name="TalendStringUtil"/>
+    <routinesParameter id="_-STocPF0Ee6vfoSs2PVyBA" name="TalendString"/>
+    <routinesParameter id="_zsw9MBOOEe-I0pwycRmKpA" name="DqStringHandling"/>
+    <routinesParameter id="_zseCQBOOEe-I0pwycRmKpA" name="DataQualityDependencies"/>
+    <routinesParameter id="_zsURQBOOEe-I0pwycRmKpA" name="DataQuality"/>
+    <routinesParameter id="_zqMKUBOOEe-I0pwycRmKpA" name="DataMasking"/>
+    <routinesParameter id="_3wMvsBOJEe-kh4zPA5C7ow" name="MDM"/>
+    <routinesParameter id="_zs6HIBOOEe-I0pwycRmKpA" name="DQTechnical"/>
+  </parameters>
+  <node componentName="tMysqlConnection" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="192" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_1" show="false"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_9xqeYMwOEe-YddXCrTJm-g" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MARIADB"/>
+    <elementParameter field="TEXT" name="HOST" value="context.MARIADB_Server"/>
+    <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="context.MARIADB_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.MARIADB_Database"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.MARIADB_AdditionalParams"/>
+    <elementParameter field="TEXT" name="USER" value="context.MARIADB_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="context.MARIADB_Password"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="USE_SHARED_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="SHARED_CONNECTION_NAME" value="" show="false"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="AUTO_COMMIT" value="true"/>
+    <elementParameter field="TEXT" name="LABEL" value="MARIADB"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="352" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_1" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_8" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;3306&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="MySQL" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:4G0l2U2/m3FcnKoeZzZU3CBeD+W6D4OXwtXP42xz" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;&#xD;&#xA;SELECT DISTINCT Source_Database_Type,Source,Source_Database,`Sequence` FROM EDE_Mapper_Control_Table emct &#xD;&#xA;WHERE CAST(ID AS INT) > 1775 AND scd_active =1 &#xD;&#xA;AND STAFF_ID = 'XL245087' AND Frequency != 'Manually' &#xD;&#xA;AND Source != 'DMZ'&#xD;&#xA;AND Category LIKE '%_DB'&#xD;&#xA;AND Program_Path = '&quot;+context.edge_node+&quot;'&#xD;&#xA;AND Rerun_Flag = 'Y'&#xD;&#xA;AND Active = 'Y'&#xD;&#xA;AND SOURCE IN ('GRANITE','NIS')&#xD;&#xA;ORDER BY SOURCE,`Sequence`&#xD;&#xA;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime" show="false"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;noDatetimeStringSync=true&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="ENABLE_STREAM" value="false"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Source"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Sequence"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_1">
+      <column comment="" key="false" length="-1" name="Source_Database_Type" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source_Database" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Sequence" nullable="true" pattern="" precision="-1" sourceType="INT" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMap" componentVersion="2.1" offsetLabelX="0" offsetLabelY="0" posX="544" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tMap_1" show="false"/>
+    <elementParameter field="EXTERNAL" name="MAP" value=""/>
+    <elementParameter field="CLOSED_LIST" name="LINK_STYLE" value="AUTO"/>
+    <elementParameter field="DIRECTORY" name="TEMPORARY_DATA_DIRECTORY" value=""/>
+    <elementParameter field="IMAGE" name="PREVIEW" value="_T7SqsEG9EfCrEqHLULevwg-tMap_1-PREVIEW.bmp"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="true" show="false"/>
+    <elementParameter field="CHECK" name="LKUP_PARALLELIZE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LEVENSHTEIN" value="0" show="false"/>
+    <elementParameter field="TEXT" name="JACCARD" value="0" show="false"/>
+    <elementParameter field="CHECK" name="ENABLE_AUTO_CONVERT_TYPE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="ROWS_BUFFER_SIZE" value="2000000"/>
+    <elementParameter field="CHECK" name="CHANGE_HASH_AND_EQUALS_FOR_BIGDECIMAL" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="out1">
+      <column comment="" key="false" length="-1" name="Source_Database_Type" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Staging_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Raw_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Curated_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+    <nodeData xsi:type="TalendMapper:MapperData">
+      <uiProperties/>
+      <varTables sizeState="INTERMEDIATE" name="Var" minimized="true"/>
+      <outputTables sizeState="INTERMEDIATE" name="out1">
+        <mapperTableEntries name="Source_Database_Type" expression="row1.Sequence ==1?  row1.Source_Database_Type:null" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Source" expression="row1.Source " type="id_String" nullable="true"/>
+        <mapperTableEntries name="Source_Database" expression="row1.Sequence==1? row1.Source_Database :null" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Staging_Database" expression="row1.Sequence==2? row1.Source_Database :null" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Raw_Database" expression="row1.Sequence==3? row1.Source_Database :null" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Curated_Database" expression="row1.Sequence==4? row1.Source_Database :null" type="id_String" nullable="true"/>
+      </outputTables>
+      <inputTables sizeState="INTERMEDIATE" name="row1" matchingMode="UNIQUE_MATCH" lookupMode="LOAD_ONCE">
+        <mapperTableEntries name="Source_Database_Type" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Source" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Source_Database" type="id_String" nullable="true"/>
+        <mapperTableEntries name="Sequence" type="id_Integer" nullable="true"/>
+      </inputTables>
+    </nodeData>
+  </node>
+  <node componentName="tAggregateRow" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="704" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tAggregateRow_1" show="false"/>
+    <elementParameter field="TABLE" name="GROUPBYS">
+      <elementValue elementRef="OUTPUT_COLUMN" value="Source"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Source"/>
+    </elementParameter>
+    <elementParameter field="TABLE" name="OPERATIONS">
+      <elementValue elementRef="OUTPUT_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="FUNCTION" value="first"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="IGNORE_NULL" value="true"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="FUNCTION" value="first"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="IGNORE_NULL" value="true"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Staging_Database"/>
+      <elementValue elementRef="FUNCTION" value="first"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Staging_Database"/>
+      <elementValue elementRef="IGNORE_NULL" value="true"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Raw_Database"/>
+      <elementValue elementRef="FUNCTION" value="first"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Raw_Database"/>
+      <elementValue elementRef="IGNORE_NULL" value="true"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Curated_Database"/>
+      <elementValue elementRef="FUNCTION" value="first"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Curated_Database"/>
+      <elementValue elementRef="IGNORE_NULL" value="true"/>
+    </elementParameter>
+    <elementParameter field="TEXT" name="LIST_DELIMITER" value="&quot;,&quot;"/>
+    <elementParameter field="CHECK" name="USE_FINANCIAL_PRECISION" value="true"/>
+    <elementParameter field="CHECK" name="CHECK_TYPE_OVERFLOW" value="false"/>
+    <elementParameter field="CHECK" name="CHECK_ULP" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tAggregateRow_1">
+      <column comment="" key="false" length="-1" name="Source_Database_Type" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Staging_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Raw_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Curated_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tAggregateRow" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="864" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tAggregateRow_2" show="false"/>
+    <elementParameter field="TABLE" name="GROUPBYS">
+      <elementValue elementRef="OUTPUT_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Staging_Database"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Staging_Database"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Raw_Database"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Raw_Database"/>
+      <elementValue elementRef="OUTPUT_COLUMN" value="Curated_Database"/>
+      <elementValue elementRef="INPUT_COLUMN" value="Curated_Database"/>
+    </elementParameter>
+    <elementParameter field="TABLE" name="OPERATIONS"/>
+    <elementParameter field="TEXT" name="LIST_DELIMITER" value="&quot;,&quot;"/>
+    <elementParameter field="CHECK" name="USE_FINANCIAL_PRECISION" value="true"/>
+    <elementParameter field="CHECK" name="CHECK_TYPE_OVERFLOW" value="false"/>
+    <elementParameter field="CHECK" name="CHECK_ULP" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tAggregateRow_2">
+      <column comment="" key="false" length="-1" name="Source_Database_Type" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Staging_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Raw_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Curated_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tLogRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1056" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_1" show="false"/>
+    <elementParameter field="RADIO" name="BASIC_MODE" value="false"/>
+    <elementParameter field="RADIO" name="TABLE_PRINT" value="true"/>
+    <elementParameter field="RADIO" name="VERTICAL" value="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE" value="true" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_LABEL" value="false" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE_LABEL" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;|&quot;" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_HEADER" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_UNIQUE_NAME" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_COLNAMES" value="false" show="false"/>
+    <elementParameter field="CHECK" name="USE_FIXED_LENGTH" value="false" show="false"/>
+    <elementParameter field="TABLE" name="LENGTHS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Staging_Database"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Raw_Database"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="Curated_Database"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="true"/>
+    <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tLogRow_1">
+      <column comment="" key="false" length="-1" name="Source_Database_Type" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Staging_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Raw_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Curated_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tHashOutput" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="1216" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHashOutput_1" show="false"/>
+    <elementParameter field="CHECK" name="LINK_WITH" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="LIST" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_WRITE_MODEL" value="MEMORY"/>
+    <elementParameter field="FILE" name="BASE_FILE_PATH" value="&quot;C:/Talend/8.0.1(2023-10)/workspace/in.hash&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MEMORY_HEAP_MAX_SIZE" value="2" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="KEYS_MANAGEMENT" value="KEEP_ALL"/>
+    <elementParameter field="CHECK" name="APPEND" value="true"/>
+    <elementParameter field="CHECK" name="HASH_KEY_FROM_INPUT_CONNECTOR" value="false" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tHashOutput_1">
+      <column comment="" key="false" length="-1" name="Source_Database_Type" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Staging_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Raw_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Curated_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMysqlRow" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="352" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBRow_1" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MYSQL_8" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;3306&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="TYPE" value="MySQL" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:KvoNX4D2TrA863bY+HLvK+UbUK6FRuE7lNIqlGV2" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;&#xD;&#xA;UPDATE EDE_Mapper_Control_Table SET Rerun_Flag ='Y'&#xD;&#xA;WHERE CAST(ID AS INT) > 1775 AND scd_active =1 AND STAFF_ID = 'XL245087' &#xD;&#xA;AND Frequency != 'Manually' AND Source != 'DMZ'&#xD;&#xA;AND Program_Path = '&quot;+context.edge_node+&quot;'&#xD;&#xA;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime" show="false"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_ERROR" value="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="PROPAGATE_RECORD_SET" value="false"/>
+    <elementParameter field="COLUMN_LIST" name="RECORD_SET_COLUMN" value="" show="false"/>
+    <elementParameter field="CHECK" name="USE_PREPAREDSTATEMENT" value="false"/>
+    <elementParameter field="TABLE" name="SET_PREPAREDSTATEMENT_PARAMETERS" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="TEXT" name="COMMIT_EVERY" value="10000" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBRow_1"/>
+    <metadata connector="REJECT" name="REJECT">
+      <column defaultValue="" key="false" length="255" name="errorCode" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column defaultValue="" key="false" length="255" name="errorMessage" nullable="true" precision="0" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tMysqlCommit" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="544" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBCommit_1" show="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="CHECK" name="CLOSE" value="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBCommit_1"/>
+  </node>
+  <node componentName="tMysqlClose" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="192" posY="160">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBClose_1" show="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tHashInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="192" posY="384">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHashInput_1" show="false"/>
+    <elementParameter field="CHECK" name="LINK_WITH" value="true"/>
+    <elementParameter field="COMPONENT_LIST" name="LIST" value="tHashOutput_1"/>
+    <elementParameter field="FILE" name="BASE_FILE_PATH" value="&quot;C:/Talend/8.0.1(2023-10)/workspace/in.hash&quot;" show="false"/>
+    <elementParameter field="CHECK" name="RELEASE_CACHE" value="true"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tHashInput_1">
+      <column comment="" key="false" length="-1" name="Source_Database_Type" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Source_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Staging_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Raw_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="Curated_Database" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="384" posY="384">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFlowToIterate_1" show="false"/>
+    <elementParameter field="CHECK" name="DEFAULT_MAP" value="true"/>
+    <elementParameter field="TABLE" name="MAP" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFlowToIterate_1"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="640" posY="384">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_1" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="Parent_Job_Non_Dynamic"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="Default"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="DE_DQ_INGESTION:_v3-EkM3YEe-5JMoYJ7PxXg"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="true"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS">
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row5.Source_Database&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Staging_Database"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row5.Staging_Database&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Raw_Database"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row5.Raw_Database&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Curated_Database"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row5.Curated_Database&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row5.Source_Database_Type&quot;))"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="LOAD_CONTEXT_FROM_FILE" value="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <elementParameter field="CHECK" name="USE_BASE64" value="false"/>
+    <metadata connector="FLOW" name="tRunJob_1"/>
+  </node>
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="64" posY="64">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" outputId="1" source="tDBConnection_1" target="tDBRow_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk2" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBConnection_1" offsetLabelX="0" offsetLabelY="0" outputId="2" source="tDBConnection_1" target="tDBInput_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk3" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tDBInput_1" offsetLabelX="0" offsetLabelY="0" source="tDBInput_1" target="tMap_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Source"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+  </connection>
+  <connection connectorName="SUBJOB_OK" label="OnSubjobOk" lineStyle="1" metaname="tDBInput_1" offsetLabelX="0" offsetLabelY="0" source="tDBInput_1" target="tDBClose_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnSubjobOk5" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="out1" lineStyle="0" metaname="out1" offsetLabelX="0" offsetLabelY="0" source="tMap_1" target="tAggregateRow_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="Source"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="out1" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row2" lineStyle="0" metaname="tAggregateRow_1" offsetLabelX="0" offsetLabelY="0" source="tAggregateRow_1" target="tAggregateRow_2">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row4" lineStyle="0" metaname="tAggregateRow_2" offsetLabelX="0" offsetLabelY="0" source="tAggregateRow_2" target="tLogRow_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row4" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row3" lineStyle="0" metaname="tLogRow_1" offsetLabelX="0" offsetLabelY="0" source="tLogRow_1" target="tHashOutput_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row3" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tDBRow_1" offsetLabelX="0" offsetLabelY="0" source="tDBRow_1" target="tDBCommit_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row5" lineStyle="0" metaname="tHashInput_1" offsetLabelX="0" offsetLabelY="0" source="tHashInput_1" target="tFlowToIterate_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="Source_Database"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Staging_Database"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Raw_Database"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Curated_Database"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="Source_Database_Type"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row5" show="false"/>
+  </connection>
+  <connection connectorName="ITERATE" label="Iterate" lineStyle="7" metaname="tFlowToIterate_1" offsetLabelX="0" offsetLabelY="0" source="tFlowToIterate_1" target="tRunJob_1">
+    <elementParameter field="CHECK" name="ENABLE_PARALLEL" value="true"/>
+    <elementParameter field="TEXT" name="NUMBER_PARALLEL" value="context.Concurrency"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="iterate1" show="false"/>
+  </connection>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPrejob_1" offsetLabelX="0" offsetLabelY="0" source="tPrejob_1" target="tDBConnection_1">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk3" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBConnection_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBRow_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBCommit_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBClose_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHashInput_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
+  </subjob>
+</talendfile:ProcessType>

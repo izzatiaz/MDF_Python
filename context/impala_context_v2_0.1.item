@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:version="2.0">
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Default" xmi:id="_KmdGIAiBEfC1oIMAgeIIHA">
+    <contextParameter comment="" name="impala_host" prompt="impala_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="pbcpnermasap002.prod.nerve.tm.com.my" xmi:id="_KmdGIQiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_port" prompt="impala_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="21050" xmi:id="_KmdGIgiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_principal" prompt="impala_principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="impala/_HOST@PROD.NERVE.TM.COM.MY" xmi:id="_KmdGIwiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_keytabprincipal" prompt="impala_keytabprincipal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" xmi:id="_KmdGJAiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_keytab" prompt="impala_keytab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/keytab/daa.keytab" xmi:id="_KmdGJQiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_truststorepath" prompt="impala_truststorepath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" xmi:id="_KmdGJgiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_truststorepassword" prompt="impala_truststorepassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:6VxqVcFMYGdH3/Zj3dFuy+yMCuRVC0VOXIIvZ8eN6KRCrlTGxVUMY8WxcIuTSkh0Wg6i04XZ2gISrsqCiXzZJJg5pMs4rVM=" xmi:id="_KmdGJwiBEfC1oIMAgeIIHA"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="PROD" xmi:id="_KmdGKAiBEfC1oIMAgeIIHA">
+    <contextParameter comment="" name="impala_host" prompt="impala_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="pbcpnermasap002.prod.nerve.tm.com.my" xmi:id="_KmdGKQiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_port" prompt="impala_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="21050" xmi:id="_KmdGKgiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_principal" prompt="impala_principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="impala/_HOST@PROD.NERVE.TM.COM.MY" xmi:id="_KmdGKwiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_keytabprincipal" prompt="impala_keytabprincipal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" xmi:id="_KmdGLAiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_keytab" prompt="impala_keytab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/keytab/daa.keytab" xmi:id="_KmdGLQiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_truststorepath" prompt="impala_truststorepath?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" xmi:id="_KmdGLgiBEfC1oIMAgeIIHA"/>
+    <contextParameter comment="" name="impala_truststorepassword" prompt="impala_truststorepassword?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:6VxqVcFMYGdH3/Zj3dFuy+yMCuRVC0VOXIIvZ8eN6KRCrlTGxVUMY8WxcIuTSkh0Wg6i04XZ2gISrsqCiXzZJJg5pMs4rVM=" xmi:id="_KmdGLwiBEfC1oIMAgeIIHA"/>
+  </talendfile:ContextType>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_d8d11ee8-016f-4152-bd3a-6868b4e41e26"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>KiE1lEe6xBK0dVm2nXP0i82gPt1ACVtBA1iEnm+qsZ0O9JPIVqIECVJlQeDRHNnvuDOWdrwK0SQU&#13;
+1lD1MgbY6w==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_00c9dbe5-96d4-4794-a570-1b7844ed942f"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>GnZZF74zoP+ifc1nhtQbEXh/40ANgi0uhQRAru5D+6VPqdQ7+ASBLXo0QaqIQwjKdQpsWfxmmxMF&#13;
+mtCugdK9QQ==</DigestValue></Reference></SignedInfo><SignatureValue>KZglJVA4yaMU6OphwQSg6kYIVyHBRwF4rgX+L9vRYU/8AOZrQuun5PphKIQwjyWoRWCeG1UvcU+Y&#13;
+QWPpBsyq49LEtMB4rJEszmK863gOpXwMNUTgSumAmfojAVCnMgONnVfSBOtiZHoAaqrnClm15zpE&#13;
+LJ0nJJ/d/5MgGfWFUSxrv/IHXXsXTrT/O61UgtbMVoWR2wyEjdi/9QLBbUZkDfgSph3PEMw5I9IC&#13;
+6Vizmiipw/e84juZYWGT2FgdlCdukHaplGt9mP/mJSUKNRtPKh+qEm9Qy4ttSa3a1hN/cZ70eD2U&#13;
+1UFxt79LCDW4/AGIFIkXOP9IB8oAbf2aPBIucg==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_00c9dbe5-96d4-4794-a570-1b7844ed942f" Target="#_d8d11ee8-016f-4152-bd3a-6868b4e41e26"><Timestamp>2025-12-04 08:13:47</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

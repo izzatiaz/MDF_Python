@@ -1,0 +1,499 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root t='150' id='1' V150='13' creationTimestamp='0x1947f690623' V1='4' name='ACS_connected_devices_details' incarnation='5089'>
+  <rootElem t='167' id='2' V167='21' V283='2' occurMaxTimes='-1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='ACS_connected_devices_details'>
+    <structNode t='150' idref='1'/>
+    <child t='167' id='3' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='cpe.metadata.last_export_ts'>
+      <structNode t='150' idref='1'/>
+    </child>
+    <child t='167' id='4' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='props'>
+      <structNode t='150' idref='1'/>
+      <child t='167' id='5' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence'>
+        <structNode t='150' idref='1'/>
+        <child t='167' id='6' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='wan' checksumValid='true' checksum='TVO5jrPvKHzK3991UTlEKId7Ny4='>
+          <structNode t='150' idref='1'/>
+          <child t='167' id='7' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesReceived'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='8' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsSent'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='9' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsReceived'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='10' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesSent'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='11' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Username'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='12' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Enable'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='13' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AuthenticationProtocol'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='14' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PPPLCPEcho'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='15' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='IdleDisconnectTime'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='16' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='LastConnectionError'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='17' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='sbvmmode'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='18' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='MACAddress'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='19' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSOverrideAllowed'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='20' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSEnabled'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='21' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PhysicalLinkStatus'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='22' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSServers'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='23' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PTMstatus'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='24' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ExternalIPAddress'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='25' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PPPAuthenticationProtocol'>
+            <structNode t='150' idref='1'/>
+          </child>
+        </child>
+        <child t='167' id='26' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='gpon' checksumValid='true' checksum='i83U86KF6X5QL+NBe5+haB8FC7A='>
+          <structNode t='150' idref='1'/>
+          <child t='167' id='27' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence' checksumValid='true' checksum='2oezQNfbxO2hSxUKnTnPvjfsEKo='>
+            <structNode t='150' idref='1'/>
+            <child t='167' id='28' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesReceived'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='29' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='30' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='31' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SupplyVoltage'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='32' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='33' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='34' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BiasCurrent'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='35' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='36' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='37' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TransceiverTemperature'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='38' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='39' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='40' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsReceived'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='41' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='42' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='43' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TXPower'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='44' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='45' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='46' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DropPackets'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='47' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='48' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='49' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesSent'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='50' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='51' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='52' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='FECError'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='53' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='54' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='55' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsSent'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='56' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='57' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='58' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RXPower'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='59' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='60' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='61' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HECError'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='62' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='long'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='63' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='64' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HECErrors'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='65' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SpausePackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='66' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='FECErrors'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='67' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RpausePackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='68' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RUnicastPackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='69' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Status'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='70' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SBroadcastPackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='71' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SMulticastPackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='72' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SUnicastPackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='73' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RBroadcastPackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='74' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='RMulticastPackets'>
+              <structNode t='150' idref='1'/>
+            </child>
+          </child>
+          <child t='167' id='75' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_1'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='76' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_2'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='77' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_3'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='78' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_4'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='79' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_5'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='80' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_6'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='81' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_7'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='82' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_8'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='83' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_9'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='84' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_10'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='85' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_11'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='86' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_12'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='87' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_13'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='88' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_14'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='89' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_15'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='90' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_16'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='91' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_17'>
+            <structNode t='150' idref='1'/>
+          </child>
+        </child>
+        <child t='167' id='92' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='service'>
+          <structNode t='150' idref='1'/>
+          <child t='167' id='96' V167='21' V283='2' occurMaxTimes='9999' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence_1'>
+            <structNode t='150' idref='1'/>
+            <child t='167' id='97' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DirectoryNumber1'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='98' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AuthUserName1'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='99' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DirectoryNumber2'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='100' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AuthUserName2'>
+              <structNode t='150' idref='1'/>
+            </child>
+          </child>
+        </child>
+        <child t='167' id='101' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DI' checksumValid='true' checksum='AxIZtuZAF88xW2CDdR6AhuhRD1s='>
+          <structNode t='150' idref='1'/>
+          <child t='167' id='102' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpTime'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='103' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Description'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='104' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='CPEID'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='105' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ProvisioningCode'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='106' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SoftwareVersion'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='107' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ProductClass'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='108' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AdditionalHardwareVersion'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='109' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HardwareVersion'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='110' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ModemFirmwareVersion'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='111' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SpecVersion'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='112' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='CPEMode'>
+            <structNode t='150' idref='1'/>
+          </child>
+        </child>
+        <child t='167' id='113' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='lan'>
+          <structNode t='150' idref='1'/>
+          <child t='167' id='114' V167='21' V283='2' occurMaxTimes='9999' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='hosts'>
+            <structNode t='150' idref='1'/>
+            <child t='167' id='115' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='sequence' checksumValid='true' checksum='W+rIA89gt0ncx9Ik1YqkgDe+S+s='>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='116' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' externalName='3' V281='13' V1='4' name='_3' checksumValid='true' checksum='z2s79JVBcpDRwb1r4N72WsS6q/Y='>
+                <structNode t='150' idref='1'/>
+                <child t='167' id='117' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='MACAddress'>
+                  <structNode t='150' idref='1'/>
+                </child>
+                <child t='167' id='118' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='LeaseTimeRemaining'>
+                  <structNode t='150' idref='1'/>
+                  <child t='167' id='119' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                    <structNode t='150' idref='1'/>
+                  </child>
+                  <child t='167' id='120' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                    <structNode t='150' idref='1'/>
+                  </child>
+                </child>
+                <child t='167' id='121' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AddressSource'>
+                  <structNode t='150' idref='1'/>
+                </child>
+                <child t='167' id='122' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='HostName'>
+                  <structNode t='150' idref='1'/>
+                </child>
+                <child t='167' id='123' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Active'>
+                  <structNode t='150' idref='1'/>
+                </child>
+                <child t='167' id='124' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Layer1Interface'>
+                  <structNode t='150' idref='1'/>
+                </child>
+                <child t='167' id='125' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PhysAddress'>
+                  <structNode t='150' idref='1'/>
+                </child>
+                <child t='167' id='126' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='IPAddress'>
+                  <structNode t='150' idref='1'/>
+                </child>
+                <child t='167' id='127' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='InterfaceType'>
+                  <structNode t='150' idref='1'/>
+                </child>
+              </child>
+            </child>
+          </child>
+          <child t='167' id='5005' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='hostnumber'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5006' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DHCPDNSServer'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5007' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSServer'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5008' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DNSServers'>
+            <structNode t='150' idref='1'/>
+          </child>
+        </child>
+        <child t='167' id='5009' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='wifi'>
+          <structNode t='150' idref='1'/>
+          <child t='167' id='5010' V167='21' V283='2' occurMaxTimes='9999' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' externalName='1' V281='13' V1='4' name='_1' checksumValid='true' checksum='bSbyA6tVUIzPa8M0Yo79TeZ075Y='>
+            <structNode t='150' idref='1'/>
+            <child t='167' id='5011' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Status'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5012' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesReceived'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5013' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SSID'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5014' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsReceived'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5015' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BytesSent'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5016' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='13' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PacketsSent'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5017' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Channel'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='5018' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='integer'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='5019' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' inheritsFrom='' V281='13' V1='4' name='string'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='5020' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='X_TP_Band'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5021' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='MultiSSID'>
+              <structNode t='150' idref='1'/>
+              <child t='167' id='5022' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Status'>
+                <structNode t='150' idref='1'/>
+              </child>
+              <child t='167' id='5023' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='SSID'>
+                <structNode t='150' idref='1'/>
+              </child>
+            </child>
+            <child t='167' id='5024' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TransmitPower'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5025' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='AutoChannelEnable'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5026' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='TransmitPowerSupported'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5027' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PossibleChannels'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5028' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='BasicDataTransmitRates'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5029' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='ChannelsInUse'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5030' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='OperationalDataTransmitRates'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5031' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='Associations'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5032' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='2' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PossibleDataTransmitRates'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5033' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='PSKFailures'>
+              <structNode t='150' idref='1'/>
+            </child>
+            <child t='167' id='5034' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='IntegrityFailures'>
+              <structNode t='150' idref='1'/>
+            </child>
+          </child>
+        </child>
+        <child t='167' id='5218' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' groupType='1' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='dsl' checksumValid='true' checksum='ILsyrYLwZFuJEW7heeh0qqfvQvo='>
+          <structNode t='150' idref='1'/>
+          <child t='167' id='5219' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamNoiseMargin'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5220' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamAttenuation'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5221' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamPower'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5222' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamNoiseMargin'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5223' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamPower'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5224' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='UpstreamCurrRate'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5225' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamCurrRate'>
+            <structNode t='150' idref='1'/>
+          </child>
+          <child t='167' id='5226' V167='21' V283='2' occurMaxTimes='1' minSize='-1' maxSize='-1' dataType='12' repHandlerStruct='' visible='true' nullable='true' inheritsFrom='' V281='13' V1='4' name='DownstreamAttenuation'>
+            <structNode t='150' idref='1'/>
+          </child>
+        </child>
+      </child>
+    </child>
+  </rootElem>
+  <defaultRep t='177' id='5229' V177='1' V170='10' V697='1' V690='1' padOutput='true' encoding='UTF-8' importDate='Mon Jan 20 00:32:57 SGT 2025' importFile='file:/C:/Users/BehLiXuan/Project/TM%20EDE/Sample%20Files/ACS.CONNECTED_DEVICES_DETAILS/Hadoop-20250101-010058-kafka_consumer-collections_btu-3-fileexport-ecc12b68554e5b360e1147e654e3c85688718a1b.json' ignoreExcluded='true' fixInvalidCharacters='true' V1='4' name='JSON'>
+  </defaultRep>
+  <child t='162' id='5230' V1='4' name='Representations'>
+    <child t='177' idref='5229'/>
+  </child>
+  <child t='165' id='5231' V1='4' name='Document Bindings'>
+    <child t='166' id='5232' V166='5' docType='1' V1='4' name='/ACS_connected_devices_details'>
+      <elemNode t='167' idref='2'/>
+    </child>
+  </child>
+</root>

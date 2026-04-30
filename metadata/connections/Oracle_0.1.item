@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_s3G0gPGCEe6vfoSs2PVyBA" name="Oracle" id="_XwHMoPGCEe6vfoSs2PVyBA" label="Oracle" dataPackage="_s4U8gPGCEe6vfoSs2PVyBA _s4U8gfGCEe6vfoSs2PVyBA _s4U8gvGCEe6vfoSs2PVyBA _s4U8g_GCEe6vfoSs2PVyBA _s4U8hPGCEe6vfoSs2PVyBA _s4U8hfGCEe6vfoSs2PVyBA _s4U8hvGCEe6vfoSs2PVyBA _s4U8h_GCEe6vfoSs2PVyBA _s4U8iPGCEe6vfoSs2PVyBA _s4U8ifGCEe6vfoSs2PVyBA _s4U8ivGCEe6vfoSs2PVyBA _s4U8i_GCEe6vfoSs2PVyBA _s4U8jPGCEe6vfoSs2PVyBA _s4U8jfGCEe6vfoSs2PVyBA _s4U8jvGCEe6vfoSs2PVyBA _s4U8j_GCEe6vfoSs2PVyBA _s4U8kPGCEe6vfoSs2PVyBA _s4U8kfGCEe6vfoSs2PVyBA _s4U8kvGCEe6vfoSs2PVyBA _s4U8k_GCEe6vfoSs2PVyBA _s4U8lPGCEe6vfoSs2PVyBA _s4U8lfGCEe6vfoSs2PVyBA _s4U8lvGCEe6vfoSs2PVyBA _s4U8l_GCEe6vfoSs2PVyBA _s4U8mPGCEe6vfoSs2PVyBA _s4U8mfGCEe6vfoSs2PVyBA _s4U8mvGCEe6vfoSs2PVyBA _s4U8m_GCEe6vfoSs2PVyBA _s4U8nPGCEe6vfoSs2PVyBA _s4U8nfGCEe6vfoSs2PVyBA _s4U8nvGCEe6vfoSs2PVyBA _s4U8n_GCEe6vfoSs2PVyBA _s4U8oPGCEe6vfoSs2PVyBA _s4U8ofGCEe6vfoSs2PVyBA _s4U8ovGCEe6vfoSs2PVyBA _s4U8o_GCEe6vfoSs2PVyBA" DatabaseType="Oracle with service name" DriverClass="oracle.jdbc.OracleDriver" URL="jdbc:oracle:thin:@(description=(address=(protocol=tcp)(host=172.19.1.201)(port=11521))(connect_data=(service_name=cc)))" dbVersionString="ORACLE_18" Port="11521" Username="nerve" Password="enc:system.encryption.key.v1:G/2NrqNL6C5uZaqlF7X2EKlWhvnRx1+UA/kI5A6u/gxSaQzjXel9" ServerName="172.19.1.201" DatasourceName="" FileFieldName="" SID="cc" SqlSynthax="" StringQuote="" NullChar="" DbmsId="oracle_id" ProductId="ORACLE" AdditionalParams="" StandardSQL="true" SQLMode="false" UiSchema="" supportNLS="false">
+    <taggedValue xmi:id="_s3G0gfGCEe6vfoSs2PVyBA" tag="Is Conn Need Reload" value="false"/>
+    <taggedValue xmi:id="_s3YhUPGCEe6vfoSs2PVyBA" tag="package filter" value=""/>
+    <taggedValue xmi:id="_s3ZIYPGCEe6vfoSs2PVyBA" tag="Status" value=""/>
+    <taggedValue xmi:id="_s3ZIYfGCEe6vfoSs2PVyBA" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_s3ZIYvGCEe6vfoSs2PVyBA" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_s3ZIY_GCEe6vfoSs2PVyBA" tag="Description" value=""/>
+    <taggedValue xmi:id="_s3ZIZPGCEe6vfoSs2PVyBA" tag="Author" value=""/>
+    <taggedValue xmi:id="_s3ZIZfGCEe6vfoSs2PVyBA" tag="otherParameter"/>
+    <taggedValue xmi:id="_s3xi4PGCEe6vfoSs2PVyBA" tag="DB ProductName" value="Oracle"/>
+    <taggedValue xmi:id="_s3xi4fGCEe6vfoSs2PVyBA" tag="DB ProductVersion" value="Oracle Database 19c Enterprise Edition Release 19.0.0.0.0 - Production&#xA;Version 19.20.0.0.0"/>
+    <taggedValue xmi:id="_s3xi4vGCEe6vfoSs2PVyBA" tag="DB IdentifierQuoteString" value="&quot;"/>
+    <parameters xmi:id="_s3G0gvGCEe6vfoSs2PVyBA" key="CONN_PARA_KEY_USERNAME" value="nerve"/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8gPGCEe6vfoSs2PVyBA" name="ANONYMOUS" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8gfGCEe6vfoSs2PVyBA" name="APIG" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8gvGCEe6vfoSs2PVyBA" name="APPQOSSYS" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8g_GCEe6vfoSs2PVyBA" name="AUDSYS" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8hPGCEe6vfoSs2PVyBA" name="BCSC" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8hfGCEe6vfoSs2PVyBA" name="BTC" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8hvGCEe6vfoSs2PVyBA" name="CC" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8h_GCEe6vfoSs2PVyBA" name="DBSFWUSER" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8iPGCEe6vfoSs2PVyBA" name="DBSNMP" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8ifGCEe6vfoSs2PVyBA" name="DIP" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8ivGCEe6vfoSs2PVyBA" name="EDWH" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8i_GCEe6vfoSs2PVyBA" name="GGSYS" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8jPGCEe6vfoSs2PVyBA" name="GSMADMIN_INTERNAL" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8jfGCEe6vfoSs2PVyBA" name="GSMCATUSER" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8jvGCEe6vfoSs2PVyBA" name="GSMUSER" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8j_GCEe6vfoSs2PVyBA" name="MSREAD" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8kPGCEe6vfoSs2PVyBA" name="NERVE" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8kfGCEe6vfoSs2PVyBA" name="ORACLE_OCM" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8kvGCEe6vfoSs2PVyBA" name="OUTLN" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8k_GCEe6vfoSs2PVyBA" name="QUOT" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8lPGCEe6vfoSs2PVyBA" name="REMOTE_SCHEDULER_AGENT" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8lfGCEe6vfoSs2PVyBA" name="SFA" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8lvGCEe6vfoSs2PVyBA" name="SIC" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8l_GCEe6vfoSs2PVyBA" name="SPN" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8mPGCEe6vfoSs2PVyBA" name="SYS" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8mfGCEe6vfoSs2PVyBA" name="SYS$UMF" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8mvGCEe6vfoSs2PVyBA" name="SYSBACKUP" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8m_GCEe6vfoSs2PVyBA" name="SYSDG" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8nPGCEe6vfoSs2PVyBA" name="SYSKM" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8nfGCEe6vfoSs2PVyBA" name="SYSRAC" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8nvGCEe6vfoSs2PVyBA" name="SYSTEM" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8n_GCEe6vfoSs2PVyBA" name="WMSYS" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8oPGCEe6vfoSs2PVyBA" name="XDB" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8ofGCEe6vfoSs2PVyBA" name="XS$NULL" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8ovGCEe6vfoSs2PVyBA" name="ZCM_MON" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_s4U8o_GCEe6vfoSs2PVyBA" name="ZMS" dataManager="_s3G0gPGCEe6vfoSs2PVyBA"/>
+</xmi:XMI>

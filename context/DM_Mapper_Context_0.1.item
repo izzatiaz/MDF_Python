@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><talendfile:ContextType xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmlns:xmi="http://www.omg.org/XMI" confirmationNeeded="false" hide="false" name="Default" xmi:id="_ntQ-ENLoEe-tgKiwJwW2VA" xmi:version="2.0">
+  <contextParameter comment="" name="Target_Table" prompt="Target_Table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_ntQ-EdLoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="Table_Type" prompt="Table_Type?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_ntQ-EtLoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="Last_Runtime" prompt="Last_Runtime?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_ntQ-E9LoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="Script_Name" prompt="Script_Name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_ntQ-FNLoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="script_engine" prompt="script_engine?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_ntQ-FdLoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="Status" prompt="Status?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_1LihENLoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="dmz_destination" prompt="dmz_destination?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_1LihEdLoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="retry_count" prompt="retry_count?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_1LihEtLoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="is_dmzpush" prompt="is_dmzpush?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_1LihE9LoEe-tgKiwJwW2VA"/>
+  <contextParameter comment="" name="ID" prompt="ID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_WyMuoNLpEe-tgKiwJwW2VA"/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_6ba0842f-cdfb-4ddc-88e2-765b0dc74a7a"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>my3/kKsGuhC9zmvrgDxxksxgTxFLz7V3ETH5bsIRX29zC/6c8IfShxhNZV378Q5jBatyn1LeEaYh&#13;
+0gD6Dua18A==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_5758059b-7242-4706-94fc-5c1563f5f463"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>pTEVDVzq+JNNt8ET7Dq423/X64EvnsVDxOuuMMqPEvuWU6ghz06Ox9X79SM5o1EyN85P+vca8f6G&#13;
+2wG+S5zdwg==</DigestValue></Reference></SignedInfo><SignatureValue>ju7F9J+cbwV0kvmn8xGDsOi01trtP5QIL1YYxr/KRKDLwbUMyPG2O9OrpRH/VQA7CaCsLSX2RCsu&#13;
+AsBlVZQ6DsRgPAa2nYMrHraF3u30kj21jHfhD1UXJhQLeNDeDzzWMOReyydEvmUPH8CWi0GXUrBE&#13;
+sK/XuzsFK2L+4fH4gSWvoTmgiszHHEIXtdQ4qcudSftJih89It2cvhhLojbz6VqTes82eTl5zgSu&#13;
+tutHfueBw3Nbw153Y+hkDy+Da6tr6sjE4Ogrdh/U9KvdJoH4LzNEiaBuDzoABX5nLZBrZfzfZXHy&#13;
+5pQbzBvrNgXZZohuuYggCfrXHUo7/CMcy4kBIQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_5758059b-7242-4706-94fc-5c1563f5f463" Target="#_6ba0842f-cdfb-4ddc-88e2-765b0dc74a7a"><Timestamp>2025-12-04 08:13:47</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></talendfile:ContextType>

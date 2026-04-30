@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:version="2.0">
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Default" xmi:id="_PlK10OLEEe-psrXcx3GZqg">
+    <contextParameter comment="" name="Ingestion_Uniqueness_campaignID" prompt="Ingestion_Uniqueness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="caa1b9b1907c4e9f6f9d7925064c04125" xmi:id="_4O2DkI7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Completeness_campaignID" prompt="Modelling_Completeness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="cdaac042a537cb3c8da293fb4d81a28c8" xmi:id="_4O2DkY7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Ingestion_Completeness_campaignID" prompt="Ingestion_Completeness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="cb78cfed6360b8de2f471599fc2307d2f" xmi:id="_4O2Dko7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Consistency_campaignID" prompt="Modelling_Consistency_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c6a2cd74a6a3e5e5b172521ed9ff0015b" xmi:id="_4O2Dk47xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Accuracy_campaignID" prompt="Modelling_Accuracy_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c4d15a43cbb2609879d4d6ce6de07f483" xmi:id="_4O2DlI7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Uniqueness_campaignID" prompt="Modelling_Uniqueness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c05277512534315a61b5f13e426f01921" xmi:id="_4O2DlY7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Validity_campaignID" prompt="Modelling_Validity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c9b2303208b332ec21a17e49391ef529d" xmi:id="_4O2Dlo7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Ingestion_Conformity_campaignID" prompt="Ingestion_Conformity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c4c3647558e58b609fef33639ccd6d1cb" xmi:id="_4O2Dl47xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Conformity_campaignID" prompt="Modelling_Conformity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c33e775c4e182854b2ead0450eb0241c1" xmi:id="_4O2DmI7xEfC75qbSPmXgGw"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Development" xmi:id="_PlK10uLEEe-psrXcx3GZqg">
+    <contextParameter comment="" name="Ingestion_Uniqueness_campaignID" prompt="Ingestion_Uniqueness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2DmY7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Completeness_campaignID" prompt="Modelling_Completeness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2Dmo7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Ingestion_Completeness_campaignID" prompt="Ingestion_Completeness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2Dm47xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Consistency_campaignID" prompt="Modelling_Consistency_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2DnI7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Accuracy_campaignID" prompt="Modelling_Accuracy_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2DnY7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Uniqueness_campaignID" prompt="Modelling_Uniqueness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2Dno7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Validity_campaignID" prompt="Modelling_Validity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2Dn47xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Ingestion_Conformity_campaignID" prompt="Ingestion_Conformity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2DoI7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Conformity_campaignID" prompt="Modelling_Conformity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" xmi:id="_4O2DoY7xEfC75qbSPmXgGw"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" hide="false" name="Production" xmi:id="_PlK11OLEEe-psrXcx3GZqg">
+    <contextParameter comment="" name="Ingestion_Uniqueness_campaignID" prompt="Ingestion_Uniqueness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="caa1b9b1907c4e9f6f9d7925064c04125" xmi:id="_4O2Doo7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Completeness_campaignID" prompt="Modelling_Completeness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="cdaac042a537cb3c8da293fb4d81a28c8" xmi:id="_4O2Do47xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Ingestion_Completeness_campaignID" prompt="Ingestion_Completeness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="cb78cfed6360b8de2f471599fc2307d2f" xmi:id="_4O2DpI7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Consistency_campaignID" prompt="Modelling_Consistency_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c6a2cd74a6a3e5e5b172521ed9ff0015b" xmi:id="_4O2DpY7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Accuracy_campaignID" prompt="Modelling_Accuracy_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c4d15a43cbb2609879d4d6ce6de07f483" xmi:id="_4O2Dpo7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Uniqueness_campaignID" prompt="Modelling_Uniqueness_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c05277512534315a61b5f13e426f01921" xmi:id="_4O2Dp47xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Validity_campaignID" prompt="Modelling_Validity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c9b2303208b332ec21a17e49391ef529d" xmi:id="_4O2DqI7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Ingestion_Conformity_campaignID" prompt="Ingestion_Conformity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c4c3647558e58b609fef33639ccd6d1cb" xmi:id="_4O2DqY7xEfC75qbSPmXgGw"/>
+    <contextParameter comment="" name="Modelling_Conformity_campaignID" prompt="Modelling_Conformity_campaignID?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="c33e775c4e182854b2ead0450eb0241c1" xmi:id="_4O2Dqo7xEfC75qbSPmXgGw"/>
+  </talendfile:ContextType>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_acec0433-0833-4886-b443-2ca3eb935cb9"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>wkgCg/GtRgVTp7ECWV+lKAjlDdgyO2LysohTBeSqIj70tiaXaOSkZgRrGuBmuWfajlbMu9ZFCei1&#13;
+Mqcbb++NAQ==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_102c26c1-e954-4192-8a18-5ac5ac9565f2"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>B9wws11k3hO6omGwocESo924HEQql7pLhCb7hDqhYB54Nrhlw6zqhiZNqI0/vv+oFYne69aQGjVx&#13;
+JwaVY7Kmwg==</DigestValue></Reference></SignedInfo><SignatureValue>KVkKG6XVYwirPzuaPAvRkj4KkMYqq+zk/3RBE4HZaEJzDv8zuRcg4AgmLQ8EL2wtk/VjAyXsr320&#13;
+xWxsiiPuMrqMZR43+DPt2qSSw0ylNo9Wq52odgnHwoF18ra+CEX1KJrnfPkTHaNCvl+VVBbm3ulx&#13;
+IJthVY9V53bfH8ZtVJly6i5S/5wm7A1qhF6duz5Yfcd7m74NXgEkGHFpeAV0pq4uq5H4Bg2xyuPn&#13;
+MzDtcWHGBVQFGo0sSAupPwvy1dgEEMl5BmhBVwpbWfziEaC1BxBM7YarSbe5JDQNjfhtf/NVXNXH&#13;
+FtFmUCUqeoiVg/VPcniAEcQOVhbqt3/jFkUQYA==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_102c26c1-e954-4192-8a18-5ac5ac9565f2" Target="#_acec0433-0833-4886-b443-2ca3eb935cb9"><Timestamp>2025-09-11 09:04:11</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

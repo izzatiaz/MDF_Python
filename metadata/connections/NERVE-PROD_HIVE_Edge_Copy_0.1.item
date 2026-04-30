@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore">
+  <TalendMetadata:DatabaseConnection xmi:id="_AVyXYLjaEe2TdsnS40Lvtg" name="NERVE-PROD_HIVE_Edge" id="_kU3-cHIZEe2ENr3X2Beh0Q" label="NERVE-PROD_HIVE_Edge" dataPackage="_12hKEFTqEe2jEcUNygmKjw" DatabaseType="Hive" DriverClass="org.apache.hadoop.hive.jdbc.HiveDriver" URL="jdbc:hive2://pbcpnermasap001.prod.nerve.tm.com.my:10010/default;principal=hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY;ssl=true;sslTrustStore=/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks;trustStorePassword=encrypted" dbVersionString="STANDALONE" Port="10010" Username="" Password="" ServerName="pbcpnermasap001.prod.nerve.tm.com.my" SID="default" SqlSynthax="" StringQuote="" NullChar="" DbmsId="hive_id" ProductId="HIVE" StandardSQL="true" SQLMode="false" UiSchema="default" supportNLS="false">
+    <taggedValue xmi:id="_MRveIFTkEe2iLfFRunJSAA" tag="Is Conn Need Reload" value="true"/>
+    <taggedValue xmi:id="_ToaJsFTkEe2iLfFRunJSAA" tag="Status" value=""/>
+    <taggedValue xmi:id="_ToaJsVTkEe2iLfFRunJSAA" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_ToaJslTkEe2iLfFRunJSAA" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_ToaJs1TkEe2iLfFRunJSAA" tag="Description" value=""/>
+    <taggedValue xmi:id="_ToaJtFTkEe2iLfFRunJSAA" tag="Author" value=""/>
+    <taggedValue xmi:id="_ToaJtVTkEe2iLfFRunJSAA" tag="otherParameter"/>
+    <taggedValue xmi:id="_TqAsMFTkEe2iLfFRunJSAA" tag="DB ProductName" value="Apache Hive"/>
+    <taggedValue xmi:id="_TqAsMVTkEe2iLfFRunJSAA" tag="DB ProductVersion" value="3.1.3000.7.1.6.0-297"/>
+    <parameters xmi:id="_vHzI8VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_YARN" value="true"/>
+    <parameters xmi:id="_vHzI8lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_RESOURCEMANAGER_SCHEDULER_ADDRESS" value="pbcpnermasap001.prod.nerve.tm.com.my:8030"/>
+    <parameters xmi:id="_vHzI81TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USEKEYTAB" value="false"/>
+    <parameters xmi:id="_vHzI9FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_CUSTOM_CONFS" value="true"/>
+    <parameters xmi:id="_vHzI9VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_NAME_NODE_URL" value="hdfs://nerveprdha"/>
+    <parameters xmi:id="_vHzI9lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USERNAME" value=""/>
+    <parameters xmi:id="_vHzI91TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HADOOP_CLUSTER_ID" value="_AHy-sLjaEe2TdsnS40Lvtg"/>
+    <parameters xmi:id="_vHzI-FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_HISTORY_PRINCIPAL" value="mapred/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzI-VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vHzI-lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_TRACKER_URL" value="pbcpnermasap001.prod.nerve.tm.com.my:8032"/>
+    <parameters xmi:id="_vHzI-1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOBHISTORY_ADDRESS" value="pbcpnermasap003.prod.nerve.tm.com.my:10020"/>
+    <parameters xmi:id="_vHzI_FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vHzI_VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_DATANODE_HOSTNAME" value="true"/>
+    <parameters xmi:id="_vHzI_lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_SERVER" value="nerveprdha"/>
+    <parameters xmi:id="_vHzI_1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_PROJECT_ID"/>
+    <parameters xmi:id="_vHzJAFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_CLUSTER_ID"/>
+    <parameters xmi:id="_vHzJAVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_TYPE" value="Hive"/>
+    <parameters xmi:id="_vHzJAlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vHzJA1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_PATH_TO_GOOGLE_CREDENTIALS"/>
+    <parameters xmi:id="_vHzJBFTiEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_HIVEPRINCIPLA" value="hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzJBVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_TRACKER_PRINCIPAL" value="yarn/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzJBlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_DEFINE_PATH_TO_GOOGLE_CREDENTIALS"/>
+    <parameters xmi:id="_vHzJB1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vHzJCFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vHzJCVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vHzJClTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_REGION"/>
+    <parameters xmi:id="_vHzJC1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_KRB" value="true"/>
+    <parameters xmi:id="_vHzJDFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vHzJDVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_STAGING_DIRECTORY" value="/user"/>
+    <parameters xmi:id="_vHzJDlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_NAME_NODE_PRINCIPAL" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzJD1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_PRODUCT" value="HIVE"/>
+    <parameters xmi:id="_vHzJEFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vHzJEVTiEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_METASTOREURL" value="thrift://pbcpnermasap001.prod.nerve.tm.com.my:9083,thrift://pbcpnermasap002.prod.nerve.tm.com.my:9083"/>
+    <parameters xmi:id="_vHzJElTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_JARS_BUCKET"/>
+    <parameters xmi:id="_vHzJE1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vHzJFFTiEe2iLfFRunJSAA" key="HIVE_SERVER_VERSION" value="HIVE2"/>
+    <parameters xmi:id="_vHzJFVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_MODE" value="STANDALONE"/>
+    <parameters xmi:id="_MPolUFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+    <parameters xmi:id="_MRBscFTkEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_DRIVERCLASS" value=""/>
+    <parameters xmi:id="_MRBscVTkEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_USERNAME" value=""/>
+    <parameters xmi:id="_MRBsclTkEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_PASSWORD" value=""/>
+    <parameters xmi:id="_MRBsdVTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_KEYTAB_PRINCIPLA" value="hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_MRCTgFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_KEYTAB" value="/etc/keytab/hiveprod.keytab"/>
+    <parameters xmi:id="_MRCTgVTkEe2iLfFRunJSAA" key="HIVE_EXECUTION_ENGINE" value="tez"/>
+    <parameters xmi:id="_MRHzElTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_SSL" value="true"/>
+    <parameters xmi:id="_MRHzE1TkEe2iLfFRunJSAA" key="CONN_PARA_KEY_NEED_CLIENT_AUTH" value="false"/>
+    <parameters xmi:id="_MRHzFFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_DISABLE_CBC_PROTECTION" value="false"/>
+    <parameters xmi:id="_MR2L0FTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_SSL_TRUST_STORE_PATH" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks"/>
+    <parameters xmi:id="_MR2L0VTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_SSL_TRUST_STORE_PASSWORD" value="enc:system.encryption.key.v1:YGx/6xSyR9Goue2DyU2F1hSQcRfD2145KjRUPygM/y6JGzCPuzAEtFDTZUAJdecqUvMTV+exWkU5qedw+zLEfW70MpAm8P8="/>
+    <parameters xmi:id="_MR85gFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_THRIFTPORT" value="9083"/>
+    <parameters xmi:id="_xL_UoFTqEe2jEcUNygmKjw" key="CONN_PARA_KEY_HADOOP_CUSTOM_JARS"/>
+    <parameters xmi:id="_UITC8HRaEe2xuL2A0leKIQ" key="CONN_PARA_KEY_HIVE_PROPERTIES" value="[]"/>
+    <parameters xmi:id="_lL8xMHRaEe2xuL2A0leKIQ" key="CONN_PARA_KEY_HIVE_JDBC_PROPERTIES" value="[]"/>
+    <parameters xmi:id="_y82skHRrEe2xuL2A0leKIQ" key="CONN_PARA_KEY_SSL_KEY_STORE_PATH" value=""/>
+    <parameters xmi:id="_y82skXRrEe2xuL2A0leKIQ" key="CONN_PARA_KEY_SSL_KEY_STORE_PASSWORD" value=""/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_12hKEFTqEe2jEcUNygmKjw" name="default" dataManager="_AVyXYLjaEe2TdsnS40Lvtg"/>
+</xmi:XMI>

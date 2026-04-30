@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_oRTcwIE6Ee--K6GmreuWhg" confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter xmi:id="_oXUlMIE6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_URL" prompt="HDFS_Namenode_URL?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_oXUlMYE6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_Principle" prompt="HDFS_Namenode_Principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_oRTcwYE6Ee--K6GmreuWhg" confirmationNeeded="false" hide="false" name="Production">
+    <contextParameter xmi:id="_oXUlMoE6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_URL" prompt="HDFS_Namenode_URL?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hdfs://nerveprdha:8020"/>
+    <contextParameter xmi:id="_oXUlM4E6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_Principle" prompt="HDFS_Namenode_Principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_oRTcwoE6Ee--K6GmreuWhg" confirmationNeeded="false" hide="false" name="Development">
+    <contextParameter xmi:id="_oXUlNIE6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_URL" prompt="HDFS_Namenode_URL?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hdfs://pbcvneredgap001.dev.nerve.tm.com.my:8020"/>
+    <contextParameter xmi:id="_oXUlNYE6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_Principle" prompt="HDFS_Namenode_Principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hdfs:/_HOST@DEV.NERVE.TM.COM.MY"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_oRTcw4E6Ee--K6GmreuWhg" confirmationNeeded="false" hide="false" name="Testing">
+    <contextParameter xmi:id="_oXUlNoE6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_URL" prompt="HDFS_Namenode_URL?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_oXUlN4E6Ee--K6GmreuWhg" comment="" name="HDFS_Namenode_Principle" prompt="HDFS_Namenode_Principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </talendfile:ContextType>
+</xmi:XMI>

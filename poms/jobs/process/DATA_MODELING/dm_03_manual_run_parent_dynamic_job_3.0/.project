@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>MDF_PYTHON_DM_03_MANUAL_RUN_PARENT_DYNAMIC_JOB_3.0</name>
+	<comment></comment>
+	<projects>
+	</projects>
+	<buildSpec>
+	</buildSpec>
+	<natures>
+		<nature>org.talend.core.sourcesNature</nature>
+	</natures>
+</projectDescription>

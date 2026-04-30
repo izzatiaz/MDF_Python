@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.relational="http:///orgomg/cwm/resource/relational.ecore" xmlns:relational="http://www.talend.org/cwm/resource/relational/2010">
+  <TalendMetadata:DatabaseConnection xmi:id="_uJCccPYiEe67ZZUKLnqNYw" name="NERVE-PROD_HIVE_SPARK_TALEND_DEV" id="_uIlJcPYiEe67ZZUKLnqNYw" label="NERVE-PROD_HIVE_SPARK_TALEND_DEV" dataPackage="_5lDioPuaEe6V59MkQGbgMA _K0rzYF0WEe6sh5AySrBTaA" DatabaseType="Hive" DriverClass="org.apache.hadoop.hive.jdbc.HiveDriver" URL="jdbc:hive2://pbcpnermasap001.prod.nerve.tm.com.my:10010/talend_dev;principal=hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY;ssl=true;sslTrustStore=/etc/cert/cm-auto-global_truststore_prod.jks;trustStorePassword=encrypted" dbVersionString="STANDALONE" Port="10010" Username="daa" Password="enc:system.encryption.key.v1:W3EAFOQ3eNIBwVW0cpLy37O4NJdkIVtzUpZkqGqQZV2PwQ==" ServerName="pbcpnermasap001.prod.nerve.tm.com.my" SID="talend_dev" SqlSynthax="" StringQuote="" NullChar="" DbmsId="hive_id" ProductId="HIVE" StandardSQL="true" SQLMode="false" UiSchema="talend_dev" supportNLS="false">
+    <taggedValue xmi:id="_MRveIFTkEe2iLfFRunJSAA" tag="Is Conn Need Reload" value="true"/>
+    <taggedValue xmi:id="_ToaJsFTkEe2iLfFRunJSAA" tag="Status" value=""/>
+    <taggedValue xmi:id="_ToaJsVTkEe2iLfFRunJSAA" tag="Version" value="0.1"/>
+    <taggedValue xmi:id="_ToaJslTkEe2iLfFRunJSAA" tag="Purpose" value=""/>
+    <taggedValue xmi:id="_ToaJs1TkEe2iLfFRunJSAA" tag="Description" value=""/>
+    <taggedValue xmi:id="_ToaJtFTkEe2iLfFRunJSAA" tag="Author" value=""/>
+    <taggedValue xmi:id="_ToaJtVTkEe2iLfFRunJSAA" tag="otherParameter"/>
+    <taggedValue xmi:id="_TqAsMFTkEe2iLfFRunJSAA" tag="DB ProductName" value="Apache Hive"/>
+    <taggedValue xmi:id="_TqAsMVTkEe2iLfFRunJSAA" tag="DB ProductVersion" value="3.1.3000.7.1.7.1000-141"/>
+    <parameters xmi:id="_vHzI8VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_YARN" value="true"/>
+    <parameters xmi:id="_vHzI8lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_RESOURCEMANAGER_SCHEDULER_ADDRESS" value="pbcpnermasap001.prod.nerve.tm.com.my:8030"/>
+    <parameters xmi:id="_vHzI81TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USEKEYTAB" value="true"/>
+    <parameters xmi:id="_vHzI9FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_CUSTOM_CONFS" value="true"/>
+    <parameters xmi:id="_vHzI9VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_NAME_NODE_URL" value="hdfs://nerveprdha:8020"/>
+    <parameters xmi:id="_vHzI9lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USERNAME" value="daa"/>
+    <parameters xmi:id="_vHzI91TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HADOOP_CLUSTER_ID" value="_iJHWYLfGEe2yuLJM_6UEIQ"/>
+    <parameters xmi:id="_vHzI-FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_HISTORY_PRINCIPAL" value="mapred/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzI-VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vHzI-lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_TRACKER_URL" value="pbcpnermasap001.prod.nerve.tm.com.my:8032"/>
+    <parameters xmi:id="_vHzI-1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOBHISTORY_ADDRESS" value="pbcpnermasap003.prod.nerve.tm.com.my:10020"/>
+    <parameters xmi:id="_vHzI_FTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vHzI_VTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_DATANODE_HOSTNAME" value="true"/>
+    <parameters xmi:id="_vHzI_lTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_SERVER" value="nerveprdha"/>
+    <parameters xmi:id="_vHzI_1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_PROJECT_ID" value=""/>
+    <parameters xmi:id="_vHzJAFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_CLUSTER_ID" value=""/>
+    <parameters xmi:id="_vHzJAVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_TYPE" value="Hive"/>
+    <parameters xmi:id="_vHzJAlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vHzJA1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_PATH_TO_GOOGLE_CREDENTIALS"/>
+    <parameters xmi:id="_vHzJBFTiEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_HIVEPRINCIPLA" value="hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzJBVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_JOB_TRACKER_PRINCIPAL" value="yarn/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzJBlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_DEFINE_PATH_TO_GOOGLE_CREDENTIALS"/>
+    <parameters xmi:id="_vHzJB1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vHzJCFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <parameters xmi:id="_vHzJCVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vHzJClTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_REGION" value=""/>
+    <parameters xmi:id="_vHzJC1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_KRB" value="true"/>
+    <parameters xmi:id="_vHzJDFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_DISTRIBUTION" value="CLOUDERA"/>
+    <parameters xmi:id="_vHzJDVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_STAGING_DIRECTORY" value="/user"/>
+    <parameters xmi:id="_vHzJDlTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_NAME_NODE_PRINCIPAL" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_vHzJD1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_DB_PRODUCT" value="HIVE"/>
+    <parameters xmi:id="_vHzJEFTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vHzJEVTiEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_METASTOREURL" value="thrift://pbcpnermasap001.prod.nerve.tm.com.my:9083,thrift://pbcpnermasap002.prod.nerve.tm.com.my:9083"/>
+    <parameters xmi:id="_vHzJElTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_GOOGLE_JARS_BUCKET" value=""/>
+    <parameters xmi:id="_vHzJE1TiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HBASE_AUTHENTICATION_USE_MAPRTICKET" value="false"/>
+    <parameters xmi:id="_vHzJFFTiEe2iLfFRunJSAA" key="HIVE_SERVER_VERSION" value="HIVE2"/>
+    <parameters xmi:id="_vHzJFVTiEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_MODE" value="STANDALONE"/>
+    <parameters xmi:id="_MPolUFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_MAPRDB_TABLE_NS_MAPPING" value=""/>
+    <parameters xmi:id="_MRBscFTkEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_DRIVERCLASS" value=""/>
+    <parameters xmi:id="_MRBscVTkEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_USERNAME" value=""/>
+    <parameters xmi:id="_MRBsclTkEe2iLfFRunJSAA" key="HIVE_AUTHENTICATION_PASSWORD" value=""/>
+    <parameters xmi:id="_MRBsdVTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_KEYTAB_PRINCIPLA" value="daa@PROD.NERVE.TM.COM.MY"/>
+    <parameters xmi:id="_MRCTgFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_KEYTAB" value="/opt/keytab/daa.keytab"/>
+    <parameters xmi:id="_MRCTgVTkEe2iLfFRunJSAA" key="HIVE_EXECUTION_ENGINE" value="tez"/>
+    <parameters xmi:id="_MRHzElTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_USE_SSL" value="true"/>
+    <parameters xmi:id="_MRHzE1TkEe2iLfFRunJSAA" key="CONN_PARA_KEY_NEED_CLIENT_AUTH" value="false"/>
+    <parameters xmi:id="_MRHzFFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_DISABLE_CBC_PROTECTION" value="false"/>
+    <parameters xmi:id="_MR2L0FTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_SSL_TRUST_STORE_PATH" value="/etc/cert/cm-auto-global_truststore_prod.jks"/>
+    <parameters xmi:id="_MR2L0VTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_SSL_TRUST_STORE_PASSWORD" value="enc:system.encryption.key.v1:lZTEPKe/e5XyYEZ5CVppH4btFzHYBy/8Dxl2nhyqBiNP/xEwpx+4wMdMzGm+e42l2ybifFb0btzynye+DNUpVrFo8Z01/GE="/>
+    <parameters xmi:id="_MR85gFTkEe2iLfFRunJSAA" key="CONN_PARA_KEY_HIVE_THRIFTPORT" value="9083"/>
+    <parameters xmi:id="_xL_UoFTqEe2jEcUNygmKjw" key="CONN_PARA_KEY_HADOOP_CUSTOM_JARS"/>
+    <parameters xmi:id="_x7DrYPuaEe6V59MkQGbgMA" key="CONN_PARA_KEY_SSL_KEY_STORE_PATH" value=""/>
+    <parameters xmi:id="_x7DrYfuaEe6V59MkQGbgMA" key="CONN_PARA_KEY_SSL_KEY_STORE_PASSWORD" value=""/>
+  </TalendMetadata:DatabaseConnection>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_5lDioPuaEe6V59MkQGbgMA" name="talend_dev" dataManager="_uJCccPYiEe67ZZUKLnqNYw"/>
+  <orgomg.cwm.resource.relational:Schema xmi:id="_K0rzYF0WEe6sh5AySrBTaA" name="default" dataManager="_uJCccPYiEe67ZZUKLnqNYw">
+    <ownedElement xsi:type="relational:TdTable" xmi:id="_dp4S0PF2Ee6vfoSs2PVyBA" name="data" id="_dp3rwPF2Ee6vfoSs2PVyBA" label="data" tableType="TABLE">
+      <feature xsi:type="relational:TdColumn" xmi:id="_dp4S0fF2Ee6vfoSs2PVyBA" name="no" label="no" length="19" sourceType="BIGINT" talendType="id_Long">
+        <taggedValue xmi:id="_dp4S0vF2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_dp4S0_F2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_dp4S1PF2Ee6vfoSs2PVyBA" name="BIGINT" numericPrecisionRadix="10" javaDataType="-5" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_dp4S1fF2Ee6vfoSs2PVyBA" name="email" label="email" length="2147483647" sourceType="STRING" talendType="id_String">
+        <taggedValue xmi:id="_dp4S1vF2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_dp4S1_F2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_dp4S2PF2Ee6vfoSs2PVyBA" name="STRING" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_dp4S2fF2Ee6vfoSs2PVyBA" name="name" label="name" length="2147483647" sourceType="STRING" talendType="id_String">
+        <taggedValue xmi:id="_dp4S2vF2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_dp4S2_F2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_dp4S3PF2Ee6vfoSs2PVyBA" name="STRING" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+    </ownedElement>
+    <ownedElement xsi:type="relational:TdTable" xmi:id="_uNJQ0fF2Ee6vfoSs2PVyBA" name="userdns" id="_uNJQ0PF2Ee6vfoSs2PVyBA" label="userdns" tableType="TABLE">
+      <feature xsi:type="relational:TdColumn" xmi:id="_uNJQ0vF2Ee6vfoSs2PVyBA" name="query_dt" label="query_dt" length="29" precision="9" sourceType="TIMESTAMP" talendType="id_Date" pattern="&quot;dd-MM-yyyy&quot;">
+        <taggedValue xmi:id="_uNJQ0_F2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_uNJQ1PF2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_uNJQ1fF2Ee6vfoSs2PVyBA" name="TIMESTAMP" numericPrecision="9" javaDataType="93" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_uNJQ1vF2Ee6vfoSs2PVyBA" name="login_id" label="login_id" length="2147483647" sourceType="STRING" talendType="id_String">
+        <taggedValue xmi:id="_uNJQ1_F2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_uNJQ2PF2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_uNJQ2fF2Ee6vfoSs2PVyBA" name="STRING" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_uNJQ2vF2Ee6vfoSs2PVyBA" name="user_ip" label="user_ip" length="2147483647" sourceType="STRING" talendType="id_String">
+        <taggedValue xmi:id="_uNJQ2_F2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_uNJQ3PF2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_uNJQ3fF2Ee6vfoSs2PVyBA" name="STRING" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_uNJQ3vF2Ee6vfoSs2PVyBA" name="dns_qry_name" label="dns_qry_name" length="2147483647" sourceType="STRING" talendType="id_String">
+        <taggedValue xmi:id="_uNJQ3_F2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_uNJQ4PF2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_uNJQ4fF2Ee6vfoSs2PVyBA" name="STRING" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_uNJQ4vF2Ee6vfoSs2PVyBA" name="pby_yr" label="pby_yr" length="10" sourceType="INT" talendType="id_Integer">
+        <taggedValue xmi:id="_uNJQ4_F2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_uNJQ5PF2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_uNJQ5fF2Ee6vfoSs2PVyBA" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_uNJQ5vF2Ee6vfoSs2PVyBA" name="pby_mth" label="pby_mth" length="10" sourceType="INT" talendType="id_Integer">
+        <taggedValue xmi:id="_uNJQ5_F2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_uNJQ6PF2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_uNJQ6fF2Ee6vfoSs2PVyBA" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_uNJQ6vF2Ee6vfoSs2PVyBA" name="pby_day" label="pby_day" length="10" sourceType="INT" talendType="id_Integer">
+        <taggedValue xmi:id="_uNJQ6_F2Ee6vfoSs2PVyBA" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_uNJQ7PF2Ee6vfoSs2PVyBA" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_uNJQ7fF2Ee6vfoSs2PVyBA" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+      </feature>
+    </ownedElement>
+    <ownedElement xsi:type="relational:TdTable" xmi:id="_U547cPJIEe6F9ri4idG33w" name="sample_07" id="_U514IPJIEe6F9ri4idG33w" label="sample_07" tableType="TABLE">
+      <feature xsi:type="relational:TdColumn" xmi:id="_U547cfJIEe6F9ri4idG33w" name="code" label="code" length="2147483647" sourceType="STRING" talendType="id_String">
+        <taggedValue xmi:id="_U547cvJIEe6F9ri4idG33w" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_U547c_JIEe6F9ri4idG33w" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_U547dPJIEe6F9ri4idG33w" name="STRING" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_U547dfJIEe6F9ri4idG33w" name="description" label="description" length="2147483647" sourceType="STRING" talendType="id_String">
+        <taggedValue xmi:id="_U547dvJIEe6F9ri4idG33w" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_U547d_JIEe6F9ri4idG33w" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_U547ePJIEe6F9ri4idG33w" name="STRING" javaDataType="12" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_U547efJIEe6F9ri4idG33w" name="total_emp" label="total_emp" length="10" sourceType="INT" talendType="id_Integer">
+        <taggedValue xmi:id="_U547evJIEe6F9ri4idG33w" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_U547e_JIEe6F9ri4idG33w" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_U547fPJIEe6F9ri4idG33w" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+      </feature>
+      <feature xsi:type="relational:TdColumn" xmi:id="_U547ffJIEe6F9ri4idG33w" name="salary" label="salary" length="10" sourceType="INT" talendType="id_Integer">
+        <taggedValue xmi:id="_U547fvJIEe6F9ri4idG33w" tag="Comment" value=""/>
+        <initialValue xsi:type="relational:TdExpression" xmi:id="_U547f_JIEe6F9ri4idG33w" language="COLUMN_DEF"/>
+        <sqlDataType xmi:id="_U547gPJIEe6F9ri4idG33w" name="INT" numericPrecisionRadix="10" javaDataType="4" nullable="columnNullable"/>
+      </feature>
+    </ownedElement>
+  </orgomg.cwm.resource.relational:Schema>
+</xmi:XMI>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_--czABEAEe--4tKTHHSGCg" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_--czAREAEe--4tKTHHSGCg" comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_--czAhEAEe--4tKTHHSGCg" comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_--czAxEAEe--4tKTHHSGCg" comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_--czBBEAEe--4tKTHHSGCg" comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_--czBREAEe--4tKTHHSGCg" comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_--czBhEAEe--4tKTHHSGCg" comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_JY0gIBEBEe--4tKTHHSGCg" comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_JY0gIREBEe--4tKTHHSGCg" comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_JY0gIhEBEe--4tKTHHSGCg" comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_JY0gIxEBEe--4tKTHHSGCg" comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_JE63QBECEe--4tKTHHSGCg" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_JE63QRECEe--4tKTHHSGCg" comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="http://pbcpnermasap001.prod.nerve.tm.com.my"/>
+    <contextParameter xmi:id="_JE63QhECEe--4tKTHHSGCg" comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="10010"/>
+    <contextParameter xmi:id="_JE63QxECEe--4tKTHHSGCg" comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_JE63RBECEe--4tKTHHSGCg" comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_JE63RRECEe--4tKTHHSGCg" comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hive/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_JE63RhECEe--4tKTHHSGCg" comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_JE63RxECEe--4tKTHHSGCg" comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="daa@PROD.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_JE63SBECEe--4tKTHHSGCg" comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/etc/keytab/daa.keytab"/>
+    <contextParameter xmi:id="_JE63SRECEe--4tKTHHSGCg" comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks"/>
+    <contextParameter xmi:id="_JE63ShECEe--4tKTHHSGCg" comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:h2qokcHhJLphVmY0870opxTbVx9g6JYLi1r3LmJjZj0vg8GwNdTCwFDzpEomBalI4s6WFfTncJhapWSu/cAT2Z7SOHmIPUE="/>
+  </talendfile:ContextType>
+</xmi:XMI>

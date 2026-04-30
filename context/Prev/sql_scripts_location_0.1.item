@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:version="2.0">
+  <talendfile:ContextType confirmationNeeded="false" name="Development" xmi:id="_mKjekJjlEe2-36K3icWvvA">
+    <contextParameter comment="" name="sftp_hostname" prompt="sftp_hostname?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;172.21.131.204&quot;" xmi:id="_mKjekZjlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_source_directory" prompt="sftp_source_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/home/sifu/scripts/vda/market_center/&quot;" xmi:id="_mKjekpjlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_target_directory" prompt="Enter sftp_target_directory" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;vda/market_center/&quot;" xmi:id="_mKjek5jlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_username" prompt="sftp_username?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu" xmi:id="_mKjelJjlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_password" prompt="sftp_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:pcVo86o8KCmrNhh+tUkosWDbfWKXEuax1KZKQwdKEk8ep3w6xA==" xmi:id="_mKjelZjlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_port" prompt="sftp_port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="22" xmi:id="_xQIE0JjlEe2-36K3icWvvA"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" name="Testing" xmi:id="_S0x_UJ_NEe2B1MjU-ZkQQA">
+    <contextParameter comment="" name="sftp_hostname" prompt="sftp_hostname?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;172.21.132.61&quot;" xmi:id="_S0x_UZ_NEe2B1MjU-ZkQQA"/>
+    <contextParameter comment="" name="sftp_source_directory" prompt="sftp_source_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/home/sifu/scripts/vda/market_center/&quot;" xmi:id="_S0x_Up_NEe2B1MjU-ZkQQA"/>
+    <contextParameter comment="" name="sftp_target_directory" prompt="Enter sftp_target_directory" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;vda/market_center/&quot;" xmi:id="_S0x_U5_NEe2B1MjU-ZkQQA"/>
+    <contextParameter comment="" name="sftp_username" prompt="sftp_username?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu" xmi:id="_S0x_VJ_NEe2B1MjU-ZkQQA"/>
+    <contextParameter comment="" name="sftp_password" prompt="sftp_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:bS7pgpYl8eHQ9K6JBXNK8Djr1ggcAMUOqcb4YGI1h+b49sk95A==" xmi:id="_S0x_VZ_NEe2B1MjU-ZkQQA"/>
+    <contextParameter comment="" name="sftp_port" prompt="sftp_port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="22" xmi:id="_S0x_Vp_NEe2B1MjU-ZkQQA"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType confirmationNeeded="false" name="Production" xmi:id="_mKjelpjlEe2-36K3icWvvA">
+    <contextParameter comment="" name="sftp_hostname" prompt="sftp_hostname?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;172.21.132.61&quot;" xmi:id="_mKjel5jlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_source_directory" prompt="sftp_source_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/home/sifu/scripts/vda/market_center/&quot;" xmi:id="_mKjemJjlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_target_directory" prompt="sftp_target_directory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="&quot;/data/sifu/temp/&quot;" xmi:id="_mKjemZjlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_username" prompt="sftp_username?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu" xmi:id="_mKjempjlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_password" prompt="sftp_password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:5ZjN4QMurT2DsrZzMYGD3z5z6egc2u/wEkYm0jgFamN3DiJC3g==" xmi:id="_mKjem5jlEe2-36K3icWvvA"/>
+    <contextParameter comment="" name="sftp_port" prompt="sftp_port?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="22" xmi:id="_xQIE0ZjlEe2-36K3icWvvA"/>
+  </talendfile:ContextType>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_ee067f61-da35-4088-a130-e8ec8fef74b6"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>K3eZUMtVaKomsppfirFIFuYlL/knMMnQhmDh7kjlZQBm1vpdjc8LX5YMVAgcryCWjmUTdM0u7SgF&#13;
+UBE8ad5UsA==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_14763cc6-6355-47b0-beff-f7c5dec979b8"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>DXhUV3SnFIuFF81C0fZBcihOzsVOhl1ZsYBqgB4ARuBhp3Qj8x/m4VNqEOMSBUfzGEunJw326ZHq&#13;
+5GlYoWlWUA==</DigestValue></Reference></SignedInfo><SignatureValue>D96m+EEQg9VnylBTDPLsriIze5EhLd1Qd555PCy7eQr/fxwKE5amdHfZAa6MTVdCaYbh/ymEGcy2&#13;
++uDsyqvoMGQ2Cv883Rn5hsjR7lDCYuuS8o+lgRJFmtjwPK9LCpLu3AyArloZyVz1iKkvh6HYyBB4&#13;
+50hyrU2ib1k8Zqid1ux7aUdXw2bSbGsqfTgqpMaenucT8zujkcnaOOe65tJRamaHcguFiLt7JdQv&#13;
+EseoNRSMItMb3Kuph7hG9GEjqrAUOmDPJtSJhQ6evL0B/GolgcYlJEd7ViAEK+P4QK0j7tXYBJXM&#13;
+mHvxiq7WyBhkHLQxUI2s/51JPpvgYeb5bcIhYg==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_14763cc6-6355-47b0-beff-f7c5dec979b8" Target="#_ee067f61-da35-4088-a130-e8ec8fef74b6"><Timestamp>2025-01-06 08:45:47</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>

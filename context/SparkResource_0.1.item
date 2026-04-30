@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><talendfile:ContextType xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmlns:xmi="http://www.omg.org/XMI" confirmationNeeded="false" hide="false" name="Default" xmi:id="_MK67IfOcEe-CL_jmR_EmKQ" xmi:version="2.0">
+  <contextParameter comment="" name="Driver_Memory" prompt="Driver_Memory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="25g" xmi:id="_MM54IPOcEe-CL_jmR_EmKQ"/>
+  <contextParameter comment="" name="Executor_Memory" prompt="Executor_Memory?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="25g" xmi:id="_MM54IfOcEe-CL_jmR_EmKQ"/>
+  <contextParameter comment="" name="Num_Executor" prompt="Num_Executor?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="5" xmi:id="_MM54IvOcEe-CL_jmR_EmKQ"/>
+  <contextParameter comment="" name="Executor_Cores" prompt="Executor_Cores?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="5" xmi:id="_MM54I_OcEe-CL_jmR_EmKQ"/>
+  <contextParameter comment="" name="Driver_Cores" prompt="Driver_Cores?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="5" xmi:id="_MM54JPOcEe-CL_jmR_EmKQ"/>
+  <contextParameter comment="" name="Spark_App_Name" prompt="Spark_App_Name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="TEST123" xmi:id="_8ClJIPOcEe-CL_jmR_EmKQ"/>
+  <contextParameter comment="" name="min_executor" prompt="min_executor?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="10" xmi:id="_2w8doCDREfCyragj9LE2yw"/>
+  <contextParameter comment="" name="max_executor" prompt="max_executor?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="100" xmi:id="_2w8doSDREfCyragj9LE2yw"/>
+  <contextParameter comment="" name="initial_executor" prompt="initial_executor?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="10" xmi:id="_2w8doiDREfCyragj9LE2yw"/>
+  <contextParameter comment="" name="default_parallelism" prompt="default_parallelism?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="200" xmi:id="_Nfq4UCDSEfCyragj9LE2yw"/>
+  <contextParameter comment="" name="shuffle_partitions" prompt="shuffle_partitions?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="200" xmi:id="_Nfq4USDSEfCyragj9LE2yw"/>
+  <contextParameter comment="" name="min_split_size" prompt="min_split_size?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="134217728" xmi:id="_rbtGMCuyEfC5Erf59mo34Q"/>
+  <contextParameter comment="" name="max_split_size" prompt="max_split_size?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="536870912" xmi:id="_rbtGMSuyEfC5Erf59mo34Q"/>
+  <contextParameter comment="" name="hive_partitions" prompt="hive_partitions?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="6000" xmi:id="_rbtGMiuyEfC5Erf59mo34Q"/>
+  <contextParameter comment="" name="hive_partitions_pernode" prompt="hive_partitions_pernode?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="1001" xmi:id="_rbtGMyuyEfC5Erf59mo34Q"/>
+  <contextParameter comment="" name="yarn_queue" prompt="yarn_queue?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="root.sqoop" xmi:id="_rbtGNCuyEfC5Erf59mo34Q"/>
+  <contextParameter comment="" name="spark_log_level" prompt="spark_log_level?" promptNeeded="false" type="id_String" value="" xmi:id="_L8fwAGxuEfCCKIkyr23z4g"/>
+  <contextParameter comment="" name="sparkSql_shuffle_partitions" prompt="sparkSql_shuffle_partitions?" promptNeeded="false" type="id_String" value="" xmi:id="_bsD9IJRjEfCFRL-5aA6H4A"/>
+  <contextParameter comment="" name="sparkSQL_broadcastTimeout" prompt="sparkSQL_broadcastTimeout?" promptNeeded="false" type="id_String" value="" xmi:id="_dH2lsJRjEfCFRL-5aA6H4A"/>
+  <contextParameter comment="" name="spark_App_Name" prompt="spark_App_Name?" promptNeeded="false" type="id_String" value="" xmi:id="_VyjeQKJoEfCbzMliHwNctA"/>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_163f3625-8598-4279-b225-e14fb34ebe8f"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>+1S2Z4VxUhgPqTicHdLAohxHR1iW/udJkDeWI//oGXyV54mtikl6nqyUn7DS9TZmqyDWtJQA7Upt&#13;
+q/3BA2Nj2Q==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_912fb118-4934-4450-aca1-323d1b5e4293"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>US4p4q4DCntFl+99WgBR5R86jclIk2r5dyl1F6g+bYC0TJg8pjtsSt8otgrrcOpAxKBspRX8YR6b&#13;
+SON1APSa9w==</DigestValue></Reference></SignedInfo><SignatureValue>mPaZgJiQQ6Sq5ImaP0OUFS94bh4S+qBd8Yw4+ZNxH8LFcgVkwW4c+g6n6GOHOIk6GnU57OIVudEl&#13;
+Ej5HHFtjNkvHse5UyLj+w8xymU/xA8Bkdv0Q+WsiqWNH4Dta7DzGFYKnpHZDi5NBz6uyBnMzRRHz&#13;
+aQPWV3I6cooexxPeq3UGTOAS9V1X1AjsHG5+TxZuVKeThf89xwF9vjQEgVYahdRrikmphmy3Un7o&#13;
+C8wfvQ9RWx/Gmkl6ZXOs1jSknrcbPkltEnArWWbKtYUl/WNB20bneO4204ySB4nvyvMrQUmIGnnl&#13;
+nYVtPf1MMC7uR6lOh2i7PWQmM1d478x5a42K4A==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_912fb118-4934-4450-aca1-323d1b5e4293" Target="#_163f3625-8598-4279-b225-e14fb34ebe8f"><Timestamp>2025-12-04 08:13:47</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></talendfile:ContextType>

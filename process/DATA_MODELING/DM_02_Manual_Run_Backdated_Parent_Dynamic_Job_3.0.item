@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" name="branch" prompt="branch?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="backdated_ede" internalId="_aVCu8OU4EfCwC5Dm75YX2g"/>
+    <contextParameter comment="" name="MARIADB_Backdated_DM_Mapper_Control_Table" prompt="MARIADB_Backdated_DM_Mapper_Control_Table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="EDE_DM_Backdated_Mapper_Control_Table" internalId="_uSFecOUzEfCwC5Dm75YX2g"/>
+    <contextParameter comment="" name="Spark_App_Name" prompt="Spark_App_Name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="EDE_DM_DEV" internalId="_r-pp8OU4EfCwC5Dm75YX2g"/>
+    <contextParameter comment="" name="email_check" prompt="email_check?" promptNeeded="false" repositoryContextId="built-in" type="id_Boolean" value="false" internalId="_pU4zMARsEfCs2KvQo4R6AA"/>
+    <contextParameter comment="" name="num_parallel_run" prompt="num_parallel_run?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="3" internalId="_8usHsM3WEfCYXLmpfeESgA"/>
+    <contextParameter comment="" name="copy_database" prompt="copy_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="" internalId="__UAUkGxkEfCCKIkyr23z4g"/>
+    <contextParameter comment="" name="spark_log_level" prompt="spark_log_level?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="FATAL" internalId="_8p4sJWxuEfCCKIkyr23z4g"/>
+    <contextParameter comment="" name="EMAIL_SOURCE_NAME" prompt="EMAIL_SOURCE_NAME?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="MARIA_DB" internalId="_CuCOcG61EfCp88jecZmNew"/>
+    <contextParameter comment="" name="max_retry" prompt="max_retry?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="1" internalId="_zwKK0W69EfCp88jecZmNew"/>
+    <contextParameter comment="" name="DMZ_DOWNLOAD_FILE_PATH" prompt="DMZ_DOWNLOAD_FILE_PATH?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="/data/TM_EDE/DM_DMZ_PUSH/" internalId="_c0rIYLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_IP_ADDR" prompt="DMZ_IP_ADDR?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="172.20.100.211" internalId="_c0rvcLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_LOCALPATH" prompt="DMZ_LOCALPATH?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="/data/TM_EDE/DM_ENCRYPT/" internalId="_c0rvcbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_MAINFOLDER" prompt="DMZ_MAINFOLDER?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="/staging/inbox/cns/tm_ede/" internalId="_c0rvcrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_PASSWORD" prompt="DMZ_PASSWORD?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_Password" value="enc:system.encryption.key.v1:dg9ZRInmDTMDhAaQ+cb3SimXsRB0H8KdFxgCCPpWo8MEUXdpwQ==" internalId="_c0rvc7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_PORT" prompt="DMZ_PORT?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_Integer" value="22" internalId="_c0rvdLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_REMOTEPATH" prompt="DMZ_REMOTEPATH?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="encdec_material/" internalId="_c0rvdbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_USERNAME" prompt="DMZ_USERNAME?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="naomi" internalId="_c0rvdrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_additional_parameters" prompt="hive_additional_parameters?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2" internalId="_c0rvd7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="default" internalId="_c0rveLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="pbcpnermasap001.prod.nerve.tm.com.my:2181,pbcpnermasap002.prod.nerve.tm.com.my:2181,pbcpnermasap003.prod.nerve.tm.com.my" internalId="_c0rvebltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="/etc/keytab/daa.keytab" internalId="_c0rverltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" internalId="_c0rve7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY" internalId="_c0rvfLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="" internalId="_c0rvfbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_Integer" value="2181" internalId="_c0rvfrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="hive/_HOST@PROD.NERVE.TM.COM.MY" internalId="_c0rvf7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_Password" value="enc:system.encryption.key.v1:Zd+VSLOc4t14hsb6V870ivBpz6qhn/VSc4W3LKmQQhZh77JndrFsLqaFULZumoOVNGXNrz70rFLc+JIkkEhfd0ZRfuo5qrA=" internalId="_c0rvgLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" internalId="_c0rvgbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Gitlab_Repo_URL" prompt="Gitlab_Repo_URL?" promptNeeded="false" repositoryContextId="_oQeOQNLnEe-tgKiwJwW2VA" type="id_String" value="&quot;http://172.21.132.59:8081/quandatics/ede&quot;" internalId="_c0rvg7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Gitlab_Temp_Repo_Path" prompt="Gitlab_Temp_Repo_Path?" promptNeeded="false" repositoryContextId="_oQeOQNLnEe-tgKiwJwW2VA" type="id_String" value="/data/TM_EDE/DM_Scripts_DEV" internalId="_c0rvhLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Gitlab_Token" prompt="Gitlab_Token?" promptNeeded="false" repositoryContextId="_oQeOQNLnEe-tgKiwJwW2VA" type="id_String" value="xoHQDrkrJsuqpzcpZGoo" internalId="_c0rvhbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_AdditionalParams" prompt="MARIADB_AdditionalParams?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" internalId="_c0rvhrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Database" prompt="MARIADB_Database?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="ingestion" internalId="_c0rvh7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Mapper_Control_Table" prompt="MARIADB_DM_Mapper_Control_Table?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Mapper_Control_Table" internalId="_c0rviLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Proccess_Log" prompt="MARIADB_DM_Proccess_Log?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Process_Log" internalId="_c0rvibltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Row_Count_Log" prompt="MARIADB_DM_Row_Count_Log?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_ROW_COUNT_LOG" internalId="_c0rvirltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Script_Dependencies" prompt="MARIADB_DM_Script_Dependencies?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Script_Dependencies" internalId="_c0rvi7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Spark_Config" prompt="MARIADB_DM_Spark_Config?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Spark_Config" internalId="_c0rvjLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Email" prompt="MARIADB_Email?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Email" internalId="_c0rvjbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Login" prompt="MARIADB_Login?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="de" internalId="_c0rvjrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Password" prompt="MARIADB_Password?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_Password" value="enc:system.encryption.key.v1:zxh+ulssGxI7y1WZjg8bEWLXPjRb58DWIH3lpsNhcKptFiZp3Q==" internalId="_c0rvj7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Port" prompt="MARIADB_Port?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="3306" internalId="_c0rvkLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Server" prompt="MARIADB_Server?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="172.21.131.208" internalId="_c0rvkbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Driver_Cores" prompt="Driver_Cores?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="5" internalId="_c0rvkrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Driver_Memory" prompt="Driver_Memory?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="25g" internalId="_c0rvk7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Executor_Cores" prompt="Executor_Cores?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="5" internalId="_c0rvlLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Executor_Memory" prompt="Executor_Memory?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="25g" internalId="_c0rvlbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Num_Executor" prompt="Num_Executor?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="5" internalId="_c0rvlrltEfC0Qpr6jZu_UA"/>
+  </context>
+  <context confirmationNeeded="false" hide="false" name="PROD">
+    <contextParameter comment="" name="branch" prompt="branch?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="backdated_ede" internalId="_aVHAYOU4EfCwC5Dm75YX2g"/>
+    <contextParameter comment="" name="MARIADB_Backdated_DM_Mapper_Control_Table" prompt="MARIADB_Backdated_DM_Mapper_Control_Table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="EDE_DM_Backdated_Mapper_Control_Table" internalId="_uSIhwOUzEfCwC5Dm75YX2g"/>
+    <contextParameter comment="" name="Spark_App_Name" prompt="Spark_App_Name?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="EDE_DM_PROD" internalId="_r-tUUOU4EfCwC5Dm75YX2g"/>
+    <contextParameter comment="" name="email_check" prompt="email_check?" promptNeeded="false" repositoryContextId="built-in" type="id_Boolean" value="true" internalId="_pU4zMARsEfCs2KvQo4R6AA"/>
+    <contextParameter comment="" name="num_parallel_run" prompt="num_parallel_run?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="" internalId="_8uwZIM3WEfCYXLmpfeESgA"/>
+    <contextParameter comment="" name="copy_database" prompt="copy_database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="final_staging" internalId="__UAUkmxkEfCCKIkyr23z4g"/>
+    <contextParameter comment="" name="spark_log_level" prompt="spark_log_level?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="FATAL" internalId="_8p4sQmxuEfCCKIkyr23z4g"/>
+    <contextParameter comment="" name="EMAIL_SOURCE_NAME" prompt="EMAIL_SOURCE_NAME?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="MARIADB" internalId="_CuCOcW61EfCp88jecZmNew"/>
+    <contextParameter comment="" name="max_retry" prompt="max_retry?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="1" internalId="_zwKK0269EfCp88jecZmNew"/>
+    <contextParameter comment="" name="DMZ_DOWNLOAD_FILE_PATH" prompt="DMZ_DOWNLOAD_FILE_PATH?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="/data/TM_EDE/DM_DMZ_PUSH/" internalId="_c0rvl7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_IP_ADDR" prompt="DMZ_IP_ADDR?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="172.20.100.211" internalId="_c0rvmLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_LOCALPATH" prompt="DMZ_LOCALPATH?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="/data/TM_EDE/DM_ENCRYPT/" internalId="_c0rvmbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_MAINFOLDER" prompt="DMZ_MAINFOLDER?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="/staging/inbox/cns/tm_ede/" internalId="_c0rvmrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_PASSWORD" prompt="DMZ_PASSWORD?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_Password" value="enc:system.encryption.key.v1:U9mUeMLx8FHGNQ9kglCZGqgNIqsFOTLpRPUxRgCsJ2hXcIjRPQ==" internalId="_c0rvm7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_PORT" prompt="DMZ_PORT?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_Integer" value="22" internalId="_c0rvnLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_REMOTEPATH" prompt="DMZ_REMOTEPATH?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="encdec_material/" internalId="_c0rvnbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="DMZ_USERNAME" prompt="DMZ_USERNAME?" promptNeeded="false" repositoryContextId="_dwZTQG6OEfCp88jecZmNew" type="id_String" value="naomi" internalId="_c0rvnrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_additional_parameters" prompt="hive_additional_parameters?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="serviceDiscoveryMode=zooKeeper;zooKeeperNamespace=hiveserver2" internalId="_c0rvn7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_database" prompt="hive_database?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="default" internalId="_c0rvoLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_host" prompt="hive_host?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="pbcpnermasap001.prod.nerve.tm.com.my:2181,pbcpnermasap002.prod.nerve.tm.com.my:2181,pbcpnermasap003.prod.nerve.tm.com.my" internalId="_c0rvobltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_keytab" prompt="hive_keytab?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="/etc/keytab/daa.keytab" internalId="_c0rvorltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_keytab_principle" prompt="hive_keytab_principle?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="daa@PROD.NERVE.TM.COM.MY" internalId="_c0rvo7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_namenode_principle" prompt="hive_namenode_principle?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY" internalId="_c0rvpLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_password" prompt="hive_password?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="" internalId="_c0rvpbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_port" prompt="hive_port?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_Integer" value="2181" internalId="_c0rvprltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_principle" prompt="hive_principle?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="hive/_HOST@PROD.NERVE.TM.COM.MY" internalId="_c0rvp7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_trust_password" prompt="hive_trust_password?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_Password" value="enc:system.encryption.key.v1:b1NMSwpgwIkVdIbpruK1/4qnvyoPEpBBwdDbFtcaWicI0pMbV09gYdDftpp6yI6Q7X7u8eV1wPS3WwJNsJzY7a4aXGEAhq0=" internalId="_c0rvqLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="hive_trust_path" prompt="hive_trust_path?" promptNeeded="false" repositoryContextId="_JuzxcGxjEfCCKIkyr23z4g" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks" internalId="_c0rvqbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Gitlab_Repo_URL" prompt="Gitlab_Repo_URL?" promptNeeded="false" repositoryContextId="_oQeOQNLnEe-tgKiwJwW2VA" type="id_String" value="&quot;http://172.21.132.59:8081/quandatics/ede&quot;" internalId="_c0rvq7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Gitlab_Temp_Repo_Path" prompt="Gitlab_Temp_Repo_Path?" promptNeeded="false" repositoryContextId="_oQeOQNLnEe-tgKiwJwW2VA" type="id_String" value="/data/TM_EDE/DM_Scripts" internalId="_c0rvrLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Gitlab_Token" prompt="Gitlab_Token?" promptNeeded="false" repositoryContextId="_oQeOQNLnEe-tgKiwJwW2VA" type="id_String" value="xoHQDrkrJsuqpzcpZGoo" internalId="_c0rvrbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_AdditionalParams" prompt="MARIADB_AdditionalParams?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1" internalId="_c0rvrrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Database" prompt="MARIADB_Database?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="ingestion_prod" internalId="_c0rvr7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Mapper_Control_Table" prompt="MARIADB_DM_Mapper_Control_Table?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Mapper_Control_Table" internalId="_c0rvsLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Proccess_Log" prompt="MARIADB_DM_Proccess_Log?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Process_Log" internalId="_c0rvsbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Row_Count_Log" prompt="MARIADB_DM_Row_Count_Log?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_ROW_COUNT_LOG" internalId="_c0rvsrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Script_Dependencies" prompt="MARIADB_DM_Script_Dependencies?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Script_Dependencies" internalId="_c0rvs7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_DM_Spark_Config" prompt="MARIADB_DM_Spark_Config?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_DM_Spark_Config" internalId="_c0rvtLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Email" prompt="MARIADB_Email?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="EDE_Email" internalId="_c0rvtbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Login" prompt="MARIADB_Login?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="de" internalId="_c0rvtrltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Password" prompt="MARIADB_Password?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_Password" value="enc:system.encryption.key.v1:GGi6473nChE2MfYTDTKb2G1HGIuA9A0LYdITQZuXpulB1lPKvQ==" internalId="_c0rvt7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Port" prompt="MARIADB_Port?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="3306" internalId="_c0rvuLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="MARIADB_Server" prompt="MARIADB_Server?" promptNeeded="false" repositoryContextId="_CumScMwPEe-YddXCrTJm-g" type="id_String" value="172.21.131.208" internalId="_c0rvubltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Driver_Cores" prompt="Driver_Cores?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="5" internalId="_c0rvurltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Driver_Memory" prompt="Driver_Memory?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="25g" internalId="_c0rvu7ltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Executor_Cores" prompt="Executor_Cores?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="5" internalId="_c0rvvLltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Executor_Memory" prompt="Executor_Memory?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="25g" internalId="_c0rvvbltEfC0Qpr6jZu_UA"/>
+    <contextParameter comment="" name="Num_Executor" prompt="Num_Executor?" promptNeeded="false" repositoryContextId="_MK67IPOcEe-CL_jmR_EmKQ" type="id_String" value="5" internalId="_c0rvvrltEfC0Qpr6jZu_UA"/>
+  </context>
+  <parameters>
+    <elementParameter field="CHECK" name="LOG4J_RUN_ACTIVATE" value="true" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Off" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:rzowcOn2Pc1wvDXTnxuVq544+QZs0+t8lR6igg3J" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/Users/AmirunFadzli/workspace/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="JDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:tn5/wcHIoMq9N6/vHWUzcmgvMx98DSTU+iHbCMhA" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_-SAtgPF0Ee6vfoSs2PVyBA" name="DataOperation"/>
+    <routinesParameter id="_-SDJwPF0Ee6vfoSs2PVyBA" name="Mathematical"/>
+    <routinesParameter id="_-SGNEPF0Ee6vfoSs2PVyBA" name="Numeric"/>
+    <routinesParameter id="_-SIpUPF0Ee6vfoSs2PVyBA" name="Relational"/>
+    <routinesParameter id="_-QiG0PF0Ee6vfoSs2PVyBA" name="SQLike"/>
+    <routinesParameter id="_-SLFkPF0Ee6vfoSs2PVyBA" name="StringHandling"/>
+    <routinesParameter id="_-SNh0PF0Ee6vfoSs2PVyBA" name="TalendDataGenerator"/>
+    <routinesParameter id="_-SP-EPF0Ee6vfoSs2PVyBA" name="TalendDate"/>
+    <routinesParameter id="_-SWEsPF0Ee6vfoSs2PVyBA" name="TalendStringUtil"/>
+    <routinesParameter id="_-STocPF0Ee6vfoSs2PVyBA" name="TalendString"/>
+    <routinesParameter id="_zsw9MBOOEe-I0pwycRmKpA" name="DqStringHandling"/>
+    <routinesParameter id="_zseCQBOOEe-I0pwycRmKpA" name="DataQualityDependencies"/>
+    <routinesParameter id="_zsURQBOOEe-I0pwycRmKpA" name="DataQuality"/>
+    <routinesParameter id="_zqMKUBOOEe-I0pwycRmKpA" name="DataMasking"/>
+    <routinesParameter id="_3wMvsBOJEe-kh4zPA5C7ow" name="MDM"/>
+    <routinesParameter id="_zs6HIBOOEe-I0pwycRmKpA" name="DQTechnical"/>
+    <routinesParameter id="_kafhECbWEe-Xx7yCftiosw" name="MD5"/>
+  </parameters>
+  <node componentName="tPrejob" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="96" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="160" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_5" show="false"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_9xqeYMwOEe-YddXCrTJm-g" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MARIADB"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="tDBConnection_1" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="context.MARIADB_Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.MARIADB_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.MARIADB_Database"/>
+    <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="context.MARIADB_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="context.MARIADB_Password"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;&#xA;SELECT &#xA;&#x9;e.ROW_ID,&#xA;&#x9;e.filePath,&#xA;&#x9;e2.yarn_queue,&#xA;&#x9;e2.driver_cores,&#xA;&#x9;e2.driver_memory,&#xA;&#x9;e2.executor_core,&#xA;&#x9;e2.executor_memory,&#xA;&#x9;e2.min_executor,&#xA;&#x9;e2.max_executor,&#xA;&#x9;e2.shuffle_partition,&#xA;&#x9;e2.default_parallelism,&#xA;&#x9;e2.min_split_size,&#xA;&#x9;e2.max_split_size,&#xA;&#x9;e2.max_hive_partitions,&#xA;&#x9;e2.max_hive_partitions_pernode,&#xA;&#x9;e.last_runtime&#xA;FROM &quot;+context.MARIADB_Backdated_DM_Mapper_Control_Table+&quot; e &#xA;LEFT JOIN &quot;+context.MARIADB_DM_Spark_Config+&quot; e2 ON e2.ID = e.spark_config&#xA;WHERE e.run_flag = 1&#xA;&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.MARIADB_AdditionalParams"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="ENABLE_STREAM" value="false" show="false"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="ROW_ID"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="filePath"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="yarn_queue"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="driver_cores"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="driver_memory"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="executor_core"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="executor_memory"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="min_executor"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="max_executor"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="shuffle_partition"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="default_parallelism"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="min_split_size"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="max_split_size"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="max_hive_partitions"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="max_hive_partitions_pernode"/>
+      <elementValue elementRef="TRIM" value="false"/>
+      <elementValue elementRef="SCHEMA_COLUMN" value="last_runtime"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="TEXT" name="LABEL" value="&quot;DM Mapper Control Table&quot;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_5">
+      <column comment="" key="false" length="-1" name="ROW_ID" nullable="true" pattern="" precision="-1" sourceType="INT" type="id_Integer" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="filePath" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="yarn_queue" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="driver_cores" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="driver_memory" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="executor_core" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="executor_memory" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="min_executor" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="max_executor" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="shuffle_partition" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="default_parallelism" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="min_split_size" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="max_split_size" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="max_hive_partitions" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="max_hive_partitions_pernode" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+      <column comment="" key="false" length="-1" name="last_runtime" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="448" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFlowToIterate_1" show="false"/>
+    <elementParameter field="CHECK" name="DEFAULT_MAP" value="true"/>
+    <elementParameter field="TABLE" name="MAP" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFlowToIterate_1"/>
+  </node>
+  <node componentName="tRunJob" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="768" posY="224">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tRunJob_3" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_JOB" value="false"/>
+    <elementParameter field="TEXT" name="CONTEXT_JOB" value="" show="false"/>
+    <elementParameter field="PROCESS_TYPE" name="PROCESS" value="DM_Backdated_Child_Job_Script"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_CONTEXT" value="Default"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_PROCESS" value="DE_DQ_INGESTION:_4SqLgOUzEfCwC5Dm75YX2g"/>
+    <elementParameter field="TECHNICAL" name="PROCESS:PROCESS_TYPE_VERSION" value="Latest"/>
+    <elementParameter field="TEXT" name="CONTEXT_NAME" value="Default" show="false"/>
+    <elementParameter field="CHECK" name="USE_INDEPENDENT_PROCESS" value="false"/>
+    <elementParameter field="CHECK" name="DIE_ON_CHILD_ERROR" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_WHOLE_CONTEXT" value="true"/>
+    <elementParameter field="TABLE" name="CONTEXTPARAMS">
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Script_Name"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.filePath&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Gitlab_Temp_Repo_Path"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="context.Gitlab_Temp_Repo_Path+&quot;/&quot;+context.branch"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="ROW_ID"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((Integer)globalMap.get(&quot;row3.ROW_ID&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Driver_Cores"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.driver_cores&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Driver_Memory"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.driver_memory&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="min_executor"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.min_executor&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="max_executor"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.max_executor&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Executor_Memory"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.executor_memory&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Executor_Cores"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.executor_core&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Spark_App_Name"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="context.Spark_App_Name"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="Last_Update_Date"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.last_runtime&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="spark_log_level"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="context.spark_log_level"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="hive_partitions"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.max_hive_partitions&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="hive_partitions_pernode"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.max_hive_partitions_pernode&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="max_split_size"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.max_split_size&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="min_split_size"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.min_split_size&quot;))"/>
+      <elementValue elementRef="PARAM_NAME_COLUMN" value="yarn_queue"/>
+      <elementValue elementRef="PARAM_VALUE_COLUMN" value="((String)globalMap.get(&quot;row3.yarn_queue&quot;))"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="PROPAGATE_CHILD_RESULT" value="false"/>
+    <elementParameter field="CHECK" name="PRINT_PARAMETER" value="false"/>
+    <elementParameter field="CHECK" name="TRANSMIT_ORIGINAL_CONTEXT" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CHILD_JVM_SETTING" value="true" show="false"/>
+    <elementParameter field="RADIO" name="USE_CUSTOM_JVM_SETTING" value="false" show="false"/>
+    <elementParameter field="TABLE" name="JVM_ARGUMENTS" show="false"/>
+    <elementParameter field="CHECK" name="USE_DYNAMIC_CONTEXT" value="false"/>
+    <elementParameter field="TEXT" name="DYNAMIC_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="USE_EXTRA_CLASSPATH" value="false" show="false"/>
+    <elementParameter field="TEXT" name="EXTRA_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="LOAD_CONTEXT_FROM_FILE" value="false" show="false"/>
+    <elementParameter field="TEXT" name="LABEL" value="__PROCESS__"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <elementParameter field="CHECK" name="USE_BASE64" value="false"/>
+    <metadata connector="FLOW" name="tRunJob_3"/>
+  </node>
+  <node componentName="tMysqlInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="320" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_6" show="false"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_9xqeYMwOEe-YddXCrTJm-g" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="MARIADB"/>
+    <elementParameter field="CHECK" name="USE_EXISTING_CONNECTION" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="CONNECTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="context.MARIADB_Server"/>
+    <elementParameter field="TEXT" name="PORT" value="context.MARIADB_Port"/>
+    <elementParameter field="TEXT" name="DBNAME" value="context.MARIADB_Database"/>
+    <elementParameter field="TEXT" name="TYPE" value="MYSQL" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="context.MARIADB_Login"/>
+    <elementParameter field="PASSWORD" name="PASS" value="context.MARIADB_Password"/>
+    <elementParameter field="DBTABLE" name="TABLE" value="&quot;&quot;"/>
+    <elementParameter field="QUERYSTORE_TYPE" name="QUERYSTORE" value="&quot;&quot;"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:REPOSITORY_QUERYSTORE_TYPE" value="" show="false"/>
+    <elementParameter field="TECHNICAL" name="QUERYSTORE:QUERYSTORE_TYPE" value="BUILT_IN"/>
+    <elementParameter field="GUESS_SCHEMA" name="GUESS_SCHEMA" value="&quot;&quot;"/>
+    <elementParameter field="MEMO_SQL" name="QUERY" value="&quot;SELECT DISTINCT fileName FROM &quot;+context.MARIADB_Backdated_DM_Mapper_Control_Table+&quot; &#xD;&#xA;WHERE run_flag = 1&quot;"/>
+    <elementParameter field="LABEL" name="NOTE" value="This option only applies when deploying and running in the Talend Runtime"/>
+    <elementParameter field="CHECK" name="SPECIFY_DATASOURCE_ALIAS" value="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE_ALIAS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="MAPPING_TYPE" name="MAPPING" value="mysql_id" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="context.MARIADB_AdditionalParams"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="&quot;ISO-8859-15&quot;" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15"/>
+    <elementParameter field="CHECK" name="ENABLE_STREAM" value="false" show="false"/>
+    <elementParameter field="CHECK" name="TRIM_ALL_COLUMN" value="false"/>
+    <elementParameter field="TABLE" name="TRIM_COLUMN">
+      <elementValue elementRef="SCHEMA_COLUMN" value="fileName"/>
+      <elementValue elementRef="TRIM" value="false"/>
+    </elementParameter>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tDBInput_6">
+      <column comment="" key="false" length="-1" name="fileName" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tHashOutput" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="544" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tHashOutput_1" show="false"/>
+    <elementParameter field="CHECK" name="LINK_WITH" value="false"/>
+    <elementParameter field="COMPONENT_LIST" name="LIST" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DATA_WRITE_MODEL" value="MEMORY"/>
+    <elementParameter field="FILE" name="BASE_FILE_PATH" value="&quot;C:/Talend/8.0.1(2023-10)/workspace/in.hash&quot;" show="false"/>
+    <elementParameter field="TEXT" name="MEMORY_HEAP_MAX_SIZE" value="2" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="KEYS_MANAGEMENT" value="KEEP_ALL"/>
+    <elementParameter field="CHECK" name="APPEND" value="true"/>
+    <elementParameter field="CHECK" name="HASH_KEY_FROM_INPUT_CONNECTOR" value="false" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tHashOutput_1">
+      <column comment="" key="false" length="-1" name="fileName" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tLogRow" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="768" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tLogRow_3" show="false"/>
+    <elementParameter field="RADIO" name="BASIC_MODE" value="false"/>
+    <elementParameter field="RADIO" name="TABLE_PRINT" value="true"/>
+    <elementParameter field="RADIO" name="VERTICAL" value="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE" value="true" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_LABEL" value="false" show="false"/>
+    <elementParameter field="RADIO" name="PRINT_UNIQUE_LABEL" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;|&quot;" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_HEADER" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_UNIQUE_NAME" value="false" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_COLNAMES" value="false" show="false"/>
+    <elementParameter field="CHECK" name="USE_FIXED_LENGTH" value="false" show="false"/>
+    <elementParameter field="TABLE" name="LENGTHS" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="fileName"/>
+      <elementValue elementRef="LENGTH" value="10"/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="PRINT_CONTENT_WITH_LOG4J" value="true"/>
+    <elementParameter field="TEXT" name="SCHEMA_OPT_NUM" value="100" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tLogRow_3">
+      <column comment="" key="false" length="-1" name="fileName" nullable="true" pattern="" precision="-1" sourceType="VARCHAR" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <connection connectorName="COMPONENT_OK" label="OnComponentOk" lineStyle="3" metaname="tPrejob_1" offsetLabelX="0" offsetLabelY="0" source="tPrejob_1" target="tDBInput_6">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="OnComponentOk2" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row3" lineStyle="0" metaname="tDBInput_5" offsetLabelX="0" offsetLabelY="0" source="tDBInput_5" target="tFlowToIterate_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="last_runtime"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="frequency"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row3" show="false"/>
+  </connection>
+  <connection connectorName="ITERATE" label="Iterate" lineStyle="7" metaname="tFlowToIterate_1" offsetLabelX="0" offsetLabelY="0" source="tFlowToIterate_1" target="tRunJob_3">
+    <elementParameter field="CHECK" name="ENABLE_PARALLEL" value="false"/>
+    <elementParameter field="TEXT" name="NUMBER_PARALLEL" value="context.num_parallel_run" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="iterate9" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tDBInput_6" offsetLabelX="0" offsetLabelY="0" source="tDBInput_6" target="tHashOutput_1">
+    <elementParameter field="TABLE" name="TRACES_CONNECTION_FILTER" show="false">
+      <elementValue elementRef="TRACE_COLUMN" value="target_table"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+      <elementValue elementRef="TRACE_COLUMN" value="fileName"/>
+      <elementValue elementRef="TRACE_COLUMN_CHECKED" value="true"/>
+      <elementValue elementRef="TRACE_COLUMN_CONDITION" value=""/>
+    </elementParameter>
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+  </connection>
+  <connection connectorName="FLOW" label="row4" lineStyle="0" metaname="tHashOutput_1" offsetLabelX="0" offsetLabelY="0" source="tHashOutput_1" target="tLogRow_3">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row4" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="CHECK" name="SHOW_SUBJOB_TITLE" value="true" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tPrejob_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="230;100;0"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="255;220;180"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_5" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tDBInput_6" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

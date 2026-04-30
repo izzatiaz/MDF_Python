@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_oEBSEROGEe-9ftVW8vVOZQ" label="MDF_Python" description="" language="java" technicalLabel="MDF_PYTHON" local="true" author="_oEBSEhOGEe-9ftVW8vVOZQ" productVersion="Qlik Talend Cloud Enterprise Edition-8.0.1.20260122_0939-patch" type="DQ" itemsRelationVersion="1.3">
+    <migrationTask xmi:id="_oFt7MBOGEe-9ftVW8vVOZQ" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_oEBSEhOGEe-9ftVW8vVOZQ" login="talendadmin@tm.com.my" firstName="talend" lastName="admin" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_JICFkBOHEe-U4_O01wTMsQ" login="wetewt@gmail.com"/>
+  <TalendProperties:User xmi:id="_Smh6gBPuEe-4TolOEU2nDQ" login="dlsops@tm.com.my" firstName="dlsops" lastName="1" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_C-eyIBPvEe-zyfDWn83Vkg" login="TM@gmail.com"/>
+  <TalendProperties:User xmi:id="_dsi1kBQCEe-mGunkN_W_hg" login="dlsops2@tm.com.my" firstName="dlsops" lastName="2" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_hdz10BQEEe-e1oLZU-Kl8Q" login="TM@Gmail.com"/>
+  <TalendProperties:User xmi:id="_t2sUsBQdEe-gotTIJ9pgVw" login="amirun@quandatics.com"/>
+  <TalendProperties:User xmi:id="_u3ShUFPfEe-BT-A_fVGWxw" login="tlnprd7@tm.com.my" firstName="talend" lastName="7" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_nrW_8Gn1Ee-SOv6IjE3bfQ" login="tlnprd4@tm.com.my" firstName="talend" lastName="4" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_HRomUMl-Ee-HkMnAvj1GJw" login="tlnprd8@tm.com.my" firstName="talend" lastName="8" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_tjREsMm_Ee-Kg5cirKaMog" login="12321@gmail.com"/>
+  <TalendProperties:User xmi:id="_GiMfkM1yEe-gl4k1QUMw4g" login="tlnprd9@tm.com.my" firstName="talend" lastName="9" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_ACltoPhNEe-cHYjMnZjIsQ" login="xxx@xxx.com"/>
+  <TalendProperties:User xmi:id="_7vpqsPWMEe-zq4yDuxgiUw" login="tlnprd1@tm.com.my" firstName="talend" lastName="1" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_yAb08O6dEe-Ot9ghM7lmAA" login="777777777777@gmail.com"/>
+  <TalendProperties:User xmi:id="_iCCHYNIpEe-7zZhhbG4lsw" login="tlnprd2@tm.com.my" firstName="talend" lastName="2" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_StMdIE_lEfCSG47fbHAqyQ" login="tlnprd3@tm.com.my" firstName="talend" lastName="3" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_s-bL0H8lEfC45cM23Luh_w" login="tlnprd11@tm.com.my" firstName="talend" lastName="11" type="MDM" additionnalData="{}"/>
+  <TalendProperties:User xmi:id="_o658AEQ2EfGs_qNYQ_a0HQ" login="izzati.zaki@quandatics.com"/>
+</xmi:XMI>

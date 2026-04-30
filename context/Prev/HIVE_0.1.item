@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_fPNhUIBiEe-y-d7w-Pr1ZQ" confirmationNeeded="false" hide="true" name="Default">
+    <contextParameter xmi:id="_fRYrkIBiEe-y-d7w-Pr1ZQ" comment="" name="Hive_Principal" prompt="Hive_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_fRYrkYBiEe-y-d7w-Pr1ZQ" comment="" name="Namenode_Principal" prompt="Namenode_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_fRYrkoBiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Path" prompt="Trust_Store_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_fRYrk4BiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Password" prompt="Trust_Store_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_fPNhUYBiEe-y-d7w-Pr1ZQ" confirmationNeeded="false" hide="false" name="Production">
+    <contextParameter xmi:id="_fRYrlIBiEe-y-d7w-Pr1ZQ" comment="" name="Hive_Principal" prompt="Hive_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_fRYrlYBiEe-y-d7w-Pr1ZQ" comment="" name="Namenode_Principal" prompt="Namenode_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hdfs/_HOST@PROD.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_fRYrloBiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Path" prompt="Trust_Store_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks"/>
+    <contextParameter xmi:id="_fRYrl4BiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Password" prompt="Trust_Store_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="ZGfHwS9Hm5nDv7doJ5A1yOkSUPXAQTQlvb1vHqtELw0"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_fPNhUoBiEe-y-d7w-Pr1ZQ" confirmationNeeded="false" hide="false" name="Development">
+    <contextParameter xmi:id="_fRYrmIBiEe-y-d7w-Pr1ZQ" comment="" name="Hive_Principal" prompt="Hive_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hive/nervedev.dev.nerve.tm.com.my@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_fRYrmYBiEe-y-d7w-Pr1ZQ" comment="" name="Namenode_Principal" prompt="Namenode_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="hdfs/_host@DEV.NERVE.TM.COM.MY"/>
+    <contextParameter xmi:id="_fRYrmoBiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Path" prompt="Trust_Store_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="/var/lib/cloudera-scm-agent/agent-cert/cm-auto-global_truststore.jks"/>
+    <contextParameter xmi:id="_fRYrm4BiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Password" prompt="Trust_Store_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="7U9okidPOxQ2zUcyxEbH2kn77sQtFgjpM56Ga09oAKA"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_fPOIYIBiEe-y-d7w-Pr1ZQ" confirmationNeeded="false" hide="true" name="Testing">
+    <contextParameter xmi:id="_fRYrnIBiEe-y-d7w-Pr1ZQ" comment="" name="Hive_Principal" prompt="Hive_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_fRYrnYBiEe-y-d7w-Pr1ZQ" comment="" name="Namenode_Principal" prompt="Namenode_Principal?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_fRYrnoBiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Path" prompt="Trust_Store_Path?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+    <contextParameter xmi:id="_fRYrn4BiEe-y-d7w-Pr1ZQ" comment="" name="Trust_Store_Password" prompt="Trust_Store_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value=""/>
+  </talendfile:ContextType>
+</xmi:XMI>

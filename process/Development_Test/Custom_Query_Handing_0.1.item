@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" defaultContext="Default" jobType="Standard">
+  <context confirmationNeeded="false" hide="false" name="Default">
+    <contextParameter comment="" name="count_parrallel" prompt="count_parrallel?" promptNeeded="false" repositoryContextId="built-in" type="id_Integer" value="5" internalId="_Zst7gE5aEfCo4t9M2Jw6OQ"/>
+    <contextParameter comment="" name="Dependency_Table" prompt="Dependency_Table?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="S_ORDER" internalId="_Zst7gU5aEfCo4t9M2Jw6OQ"/>
+    <contextParameter comment="" name="Source_Schema" prompt="Source_Schema?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="SIEBEL" internalId="_Zst7gk5aEfCo4t9M2Jw6OQ"/>
+  </context>
+  <parameters>
+    <elementParameter field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:xv38YvObKJh2diriDvcqOOVX9PQZ03a/ZybP3JSH" show="false"/>
+    <elementParameter field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter field="DIRECTORY" name="FILE_PATH" value="&quot;C:/Users/Jegan/Desktop/TM PILOT/TM-WORKSPACE-8/.metadata&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_TYPE" value="JDBCOutput" show="false"/>
+    <elementParameter field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:UK5mf6Do0cjuJEs6WoSiR2js74W3eTK8zI+bZfxC" show="false"/>
+    <elementParameter field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <routinesParameter id="_zs6HIBOOEe-I0pwycRmKpA" name="DQTechnical"/>
+    <routinesParameter id="_zqMKUBOOEe-I0pwycRmKpA" name="DataMasking"/>
+    <routinesParameter id="_1oI-YBOGEe-9ftVW8vVOZQ" name="DataOperation"/>
+    <routinesParameter id="_zseCQBOOEe-I0pwycRmKpA" name="DataQualityDependencies"/>
+    <routinesParameter id="_zsURQBOOEe-I0pwycRmKpA" name="DataQuality"/>
+    <routinesParameter id="_zsw9MBOOEe-I0pwycRmKpA" name="DqStringHandling"/>
+    <routinesParameter id="_3wMvsBOJEe-kh4zPA5C7ow" name="MDM"/>
+    <routinesParameter id="_1oWZwBOGEe-9ftVW8vVOZQ" name="Mathematical"/>
+    <routinesParameter id="_1oinABOGEe-9ftVW8vVOZQ" name="Numeric"/>
+    <routinesParameter id="_1otmIBOGEe-9ftVW8vVOZQ" name="Relational"/>
+    <routinesParameter id="_1ne3EBOGEe-9ftVW8vVOZQ" name="SQLike"/>
+    <routinesParameter id="_1o3XIBOGEe-9ftVW8vVOZQ" name="StringHandling"/>
+    <routinesParameter id="_1pELcBOGEe-9ftVW8vVOZQ" name="TalendDataGenerator"/>
+    <routinesParameter id="_1pPKkBOGEe-9ftVW8vVOZQ" name="TalendDate"/>
+    <routinesParameter id="_1plv4BOGEe-9ftVW8vVOZQ" name="TalendStringUtil"/>
+    <routinesParameter id="_1pbX0BOGEe-9ftVW8vVOZQ" name="TalendString"/>
+  </parameters>
+  <node componentName="tFixedFlowInput" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="224" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFixedFlowInput_1" show="false"/>
+    <elementParameter field="TEXT" name="NB_ROWS" value="1"/>
+    <elementParameter field="RADIO" name="USE_SINGLEMODE" value="false"/>
+    <elementParameter field="TABLE" name="VALUES" show="false">
+      <elementValue elementRef="SCHEMA_COLUMN" value="query"/>
+      <elementValue elementRef="VALUE" value=""/>
+    </elementParameter>
+    <elementParameter field="RADIO" name="USE_INTABLE" value="false"/>
+    <elementParameter field="TABLE" name="INTABLE" show="false"/>
+    <elementParameter field="RADIO" name="USE_INLINECONTENT" value="true"/>
+    <elementParameter field="TEXT" name="ROWSEPARATOR" value="&quot;\n&quot;"/>
+    <elementParameter field="TEXT" name="FIELDSEPARATOR" value="&quot;;&quot;"/>
+    <elementParameter field="MEMO" name="INLINECONTENT" value="SELECT * FROM PIN.BILL_T PARTITION(P_R_06302025) C UNION ALL SELECT * FROM PIN.BILL_T PARTITION(P_R_04302025) D UNION ALL SELECT * FROM PIN.BILL_T PARTITION(P_R_05312025) E&#xD;&#xA;SELECT /*+ PARALLEL(N 4) */ * FROM PIN.EVENT_BAL_IMPACTS_T PARTITION(P_D_06302025) N UNION ALL SELECT /*+ PARALLEL(O 4) */ * FROM PIN.EVENT_BAL_IMPACTS_T PARTITION(P_D_04302025) O UNION ALL SELECT /*+ PARALLEL(P 4) */ * FROM PIN.EVENT_BAL_IMPACTS_T PARTITION(P_D_05312025) P UNION ALL SELECT /*+ PARALLEL(W 4) */ * FROM PIN.EVENT_BAL_IMPACTS_T PARTITION(P_R_06302025) W UNION ALL SELECT /*+ PARALLEL(Z 4) */ * FROM PIN.EVENT_BAL_IMPACTS_T PARTITION(P_R_04302025) Z UNION ALL SELECT /*+ PARALLEL(A 4) */ * FROM PIN.EVENT_BAL_IMPACTS_T PARTITION(P_R_05312025) A&#xD;&#xA;SELECT * FROM PIN.ITEM_T PARTITION(P_R_06302025) H UNION ALL SELECT * FROM PIN.ITEM_T PARTITION(P_R_04302025) I UNION ALL SELECT * FROM PIN.ITEM_T PARTITION(P_R_05312025) J&#xD;&#xA;SELECT   ROW_ID ,  CREATED ,  CREATED_BY ,  LAST_UPD ,  LAST_UPD_BY ,  DCKING_NUM ,  MODIFICATION_NUM ,  CONFLICT_ID ,  ADDR_NAME ,  ALIGNMENT_FLG ,  DISA_CLEANSE_FLG ,  LOCATION_FLG ,  NAME_LOCK_FLG ,  PREMISE_FLG ,  ACTIVE_FLG ,  ALTITUDE ,  DB_LAST_UPD ,  END_DT ,  INFO_RECORD_DT ,  LATITUDE ,  LONGITUDE ,  MSA ,  START_DT ,  ADDR ,  ADDRESSEE ,  ADDR_LINE_2 ,  ADDR_LINE_3 ,  ADDR_LINE_4 ,  ADDR_LINE_5 ,  ADDR_MAIL_CD ,  ADDR_NUM ,  ADDR_SUB_CD ,  ADDR_TYPE_CD ,  AIA_INTEG_ID ,  BILLACCT_ID ,  CITY ,  COMMENTS ,  COUNTRY ,  COUNTRY_REGION ,  COUNTY ,  CROSS_ST ,  DB_LAST_UPD_SRC ,  DESCRIPTOR ,  DISTRICT ,  EMAIL_ADDR ,  FAX_PH_NUM ,  INTEGRATION2_ID ,  INTEGRATION3_ID ,  INTEGRATION_ID ,  LANDLORD_NAME ,  LANDLORD_PH_NUM ,  METRO_AREA ,  MISC_ADDR_LINE ,  OWNERSHIP_CD ,  PAR_ADDR_ID ,  PER_ID ,  PH_NUM ,  PROVINCE ,  RURAL_ROUTE_NUM ,  STATE ,  TIME_ZONE_CD ,  UTM_EASTING ,  UTM_NORTHING ,  WORLD_AREA ,  ZIPCODE ,  ZIPCODE_EXT ,  X_ADDR_SUB_CD ,  X_ADDR_TYPE_CD ,  X_BUILDING_NAME ,  X_COUNTRY ,  X_FGN_CITY ,  X_FGN_POSTAL_CD ,  X_FLOOR_NUM ,  X_NIS_ADDR_ID ,  X_PO_BOX ,  X_POST_RGNL_CD ,  X_STATE ,  X_SURVEY_FLG ,  X_UNIQ_ADDR ,  X_ZIPCODE_ID ,  X_BLACKLIST_FLAG ,  X_SUBB_FLG  FROM SIEBEL.S_ADDR_PER CA&#xD;&#xA;SELECT ROW_ID, CREATED, CREATED_BY, LAST_UPD, LAST_UPD_BY, DCKING_NUM, MODIFICATION_NUM, CONFLICT_ID, ACTIVITY_UID, ALARM_FLAG, ALLOW_BREAK_FLG, APPT_REPT_FLG, BEST_ACTION_FLG, BILLABLE_FLG, CAL_DISP_FLG, CMPLTD_FLG, DO_NOT_ROUTE_FLG, EMAIL_ATT_FLG, EMAIL_FORWARD_FLG, INST_ALL_OCCR_FLG, PAPER_SIGN_FLG, PYMNT_FLG, REQUIRED_FLG, ROW_STATUS, SCHED_LOCKED_FLG, SIGN_CAPTURE_FLG, STATUS_RPT_FLG, TEMPLATE_FLG, TMSHT_RLTD_FLG, ASGN_MANL_FLG, ASGN_USR_EXCLD_FLG, MAX_PYMNT_AMT, PYMNT_DEV_AMT, RECPT_REQ_FLG, RECREATE_RCPT_FLG, ACD_CALL_DURATION, ACD_DISC_FLG, ACD_INBOUND_FLG, ACD_LOG_ENTRY_DT, ACD_LOG_ENTRY_TM, ACD_WAIT_TM, ACT_CREATED_DT, AMT_EXCH_DT, APPT_ALARM_TM_MIN, APPT_CALL_FLG, APPT_DURATION_MIN, APPT_END_DT, APPT_END_TM, APPT_REPT_END_DT, APPT_REPT_FREQ, APPT_REPT_FRI_FLG, APPT_REPT_MON_FLG, APPT_REPT_SAT_FLG, APPT_REPT_SUN_FLG, APPT_REPT_THU_FLG, APPT_REPT_TUE_FLG, APPT_REPT_WED_FLG, APPT_REPT_WK_MO, APPT_START_DT, APPT_START_TM, ASGN_DNRM_FLG, ASGN_DT, ASGN_SYS_FLG, ASSESS_1, ASSESS_10, ASSESS_11, ASSESS_12, ASSESS_13, ASSESS_14, ASSESS_15, ASSESS_16, ASSESS_17, ASSESS_18, ASSESS_19, ASSESS_2, ASSESS_20, ASSESS_3, ASSESS_4, ASSESS_5, ASSESS_6, ASSESS_7, ASSESS_8, ASSESS_9, ASSOCIATED_COST, CALL_SUBMIT_DT, CAL_DISP_DUE_FLG, CEM_DUE_DT, CEM_PLAN_END_DT, CEM_PLAN_START_DT, CEM_TOTAL_TIME, COST_EXCH_DT, DB_LAST_UPD, DOC_EXPCTD_DT, DOC_RCVD_DT, DOC_SENT_DT, DURATION_HRS, EST_COST_AMT, EST_COST_EXCH_DT, EST_RMNG_WRK_TM, EXP_RLTD_FLG, LEAD_TM, MANDATORY_FLG, PARTICIPANT_NUM, PCT_COMPLETE, PRIV_FLG, TODO_ACTL_END_DT, TODO_ACTL_END_TM, TODO_ACTL_START_DT, TODO_ACTL_START_TM, TODO_AFTER_DT, TODO_AFTER_TM, TODO_DUE_DT, TODO_DUE_TM, TODO_PLAN_END_DT, TODO_PLAN_END_TM, TODO_PLAN_START_DT, TODO_PLAN_START_TM, TRAVEL_TM_MIN, TTL_EXP_AMT, WORK_TM_MIN, XTRNL_ACCESS_FLG, ACCNT_ISSUE_ID, ACCNT_OBJCTV_ID, ACCNT_SRC_ID, ACT_CREATED_BY, ACT_TMPL_ID, AGREEMENT_ID, AGREE_ID, ALERT_ID, AMT_CURCY_CD, APPL_ID, APPT_REPT_APPT_ID, APPT_REPT_REPL_CD, APPT_REPT_TYPE, AREA_ID, ARREST_ID, ASSESS_FOR, ASSESS_TMPL_ID, ASSET_ID, AUTHORITY_CD, BNFT_PLAN_ITM_ID, CALLED_FROM_NUM, CALLED_NUM, CALLER_NAME, CALLER_TYPE_CD, CALL_ID, CAL_TYPE_CD, CAMP_CON_ID, CEM_TIME_UOM_CD, CG_SRC_PAYMENT_ID, CLASS_ID, CL_PTCL_ID, CL_PTCL_ST_ID, CL_PYMNT_ID, CL_SUBJ_ID, COMMENTS, COMMENTS_LONG, COMM_ID, COMM_SESSION_HNDL, CON_PRDINT_ID, COST_CURCY_CD, CREATOR_LOGIN, CREDIT_ACT_CD, DB_LAST_UPD_SRC, DISPOSITION_CD, DONE_FLG, EMAIL_BCC_LINE, EMAIL_CC_LINE, EMAIL_RECIP_ADDR, EMAIL_RECIP_NAME, EMAIL_SNDR_ADDR, EMAIL_SNDR_NAME, EMAIL_TO_LINE, EST_COST_CURCY_CD, EVT_PRIORITY_CD, EVT_STAT_CD, HLTH_ENCTR_ID, INCIDENT_ID, INSCLM_ELMNT_ID, INSCLM_ID, INTEGRATION_ID, ITEM_ID, LEAD_ID, LEAD_TM_UOM_CD, LIT_ID, LOC_DESC, MDF_ALLOC_ID, ME_EVT_ID, NAME, NOSALE_RES_CD, OBJCTV_ID, OBJECTIVE_CD, OPTY_ID, ORDER_ID, ORDER_ITEM_ID, ORG_GROUP_ID, OVERRIDE_ID, OWNER_LOGIN, OWNER_OU_ID, OWNER_PER_ID, OWNER_POSTN_ID, PART_RPR_ID, PAR_EVT_ID, PERFRM_BY_OU_ID, PERFRM_BY_PER_ID, PM_ACTION_ID, PRDPROMO_ID, PREM_ADDR_ID, PREV_ACT_ID, PRI_LST_ID, PROJ_ID, PROJ_ISS_ID, PROJ_ITEM_ID, PR_ASSET_ID, PR_ATT_ID, PR_CONTAINER_ID, PR_CON_ID, PR_EXPITEM_TYPE_ID, PR_EXP_RPT_ID, PR_FUL_REQ_ID, PR_INSCLM_ID, PR_OPTY_ID, PR_ORDER_ID, PR_PRDINT_ID, PR_PROD_CAT_ID, PR_PROD_DTL_ID, PR_SR_ID, PR_SYMPTOM_CD, PR_TMSHT_LINE_ID, PUBLISH_CD, QUOTE_ID, QUOTE_ITEM_ID, RATE_LST_ID, RECOMMEND_FLG, REF_NUM, REGARDING_CD, REGION_ID, ROUTE_ID, RPLY_PH_NUM, RSVP, SD_ID, SKIN_CD, SRA_DEFECT_ID, SRA_RESOLUTION_CD, SRA_SR_ID, SRA_STAT_CD, SRA_TYPE_CD, SRC_EVT_REG_ID, SRC_ID, SRV_REGN_ID, SUBTYPE_CD, TARGET_OU_ADDR_ID, TARGET_OU_ID, TARGET_PER_ADDR_ID, TARGET_PER_ID, TEMPLATE_ID, TERR_ALGN_ID, TMPL_PLANITEM_ID, TODO_APPT_ID, TODO_CD, USER_MSG_ID, WC_START_VIEW, WC_TYPE_CD, ZIPCODE, X_ACK_FLG, X_APPT_ADDR_ID, X_ASSIGNER_ID, X_CMS_COD_NAME, X_CMS_COD_PH_NUM, X_CMS_COD_STAFF_ID, X_CMS_INITIATOR_STAFF_ID, X_FUL_SYS_SRC, X_FUL_SYS_USR_GRP, X_FUL_SYS_USR_ID, X_FUL_SYS_USR_NAME, X_FUL_SYS_USR_PH_NUM, X_OSM_CORR_ID, X_OSM_SERV_CONFG, X_POSTN_ID, X_PREMISE_CD, X_PRI_LOCAL_ACCESS, X_STATE_CD, X_SURVEY_REASON_CD, X_TM_CHANNEL, X_TM_WKGRP, X_ZONE, X_RCPT_NUM, X_COD_COMP_NAME, X_PTT_NAME, X_WRAPUP_NOTES, X_SURVEY_BUILDING_ID, X_SURVEY_STATE_CODE, X_COMMENTS_HISTORY, X_ACT_CTT_CAT, X_ACT_CTT_SYMPTOM_CD, X_CDMA_BLDG_ID, X_CDMA_BTS_ID, X_CDMA_ESN, X_CDMA_LAC, X_CDMA_RSSI, X_CPE_TYPE, X_DWN_SPD, X_ECIO, X_IMPORTANT_MSG, X_MOBILE_NO_LIST, X_PORTAL_REQ_ID, X_REPAIR_ID, X_SOURCE, X_TT_CONTACT_EMAIL, X_TT_CONTACT_MOBILE, X_TT_CONTACT_NAME, X_TT_CONTACT_OFF_NO, X_TT_CONTACT_TITLE, X_TT_PRIORITY, X_TT_REQ_EMAIL, X_TT_REQ_MOBILE, X_TT_REQ_NAME, X_TT_REQ_OFFICE_NO, X_TT_REQ_TITLE, X_UP_SPD, X_EMAIL_BODY_FLG, X_AREA_ICOMS, X_BA_ID_ICOMS, X_CONTACT_ICOMS, X_EMAIL_ICOMS, X_LOG_ID_ICOMS, X_LOGIN_ICOMS, X_PREF_ACK, X_PREF_ACK_ICOMS, X_PRIO_ICOMS, X_PROD_CAT_ICOMS, X_PROD_ICOMS, X_PROD_SUB1_ICOMS, X_PROD_SUB2_ICOMS, X_PROD_SUB_1, X_PROD_SUB_2, X_REMARKS_ICOMS, X_SERIAL_NUM_ICOMS, X_SOURCE_ICOMS, X_SUB_AREA_ICOMS, X_TYPE_ICOMS, X_WHITELIST_FLAG, X_IVR_PINCODE, X_IVR_PIN_CODE, X_OPT_FLG, X_BMS_ATTN_RATE, X_1P_IMSI_NO, X_1P_LOCATION, X_1P_MOBILE_NO, X_1P_SERIAL_NO FROM SIEBEL.S_EVT_ACT WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM SIEBEL.S_EVT_ACT_X WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM SIEBEL.S_ORDER_ITEM WHERE CREATED >=  TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM SIEBEL.S_ORDER_ITEM_OM WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM SIEBEL.S_ORDER_ITEM_X WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM SIEBEL.S_SRV_REQ WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM PIN.EVENT_T PARTITION(P_D_04302025) UNION ALL SELECT * FROM PIN.EVENT_T PARTITION(P_R_04302025) UNION ALL SELECT * FROM PIN.EVENT_T PARTITION(P_D_05312025) UNION ALL SELECT * FROM PIN.EVENT_T PARTITION(P_R_05312025) UNION ALL SELECT * FROM PIN.EVENT_T PARTITION(P_D_06302025) UNION ALL SELECT * FROM PIN.EVENT_T PARTITION(P_R_06302025)&#xD;&#xA;SELECT * FROM SIEBEL.S_SRV_REQ_X WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM SIEBEL.S_ASSET_X&#xD;&#xA;SELECT * FROM SIEBEL.S_ASSET_XM WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT  * FROM SIEBEL.S_EVT_ACT WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))&#xD;&#xA;SELECT * FROM SIEBEL.S_ORDER_ITEM WHERE CREATED >= TO_DATE(TRUNC(ADD_MONTHS(SYSDATE -1, -12 * 3), 'YYYY'))"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFixedFlowInput_1">
+      <column comment="" key="false" length="-1" name="query" nullable="true" pattern="" precision="-1" sourceType="" type="id_String" originalLength="-1" usefulColumn="true"/>
+    </metadata>
+  </node>
+  <node componentName="tFlowToIterate" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="416" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFlowToIterate_1" show="false"/>
+    <elementParameter field="CHECK" name="DEFAULT_MAP" value="true"/>
+    <elementParameter field="TABLE" name="MAP" show="false"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tFlowToIterate_1"/>
+  </node>
+  <node componentName="tJava" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="672" posY="96">
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tJava_1" show="false"/>
+    <elementParameter field="MEMO_JAVA" name="CODE" value="System.out.println(&quot;------------------------------&quot;);&#xA;System.out.println(&quot;Ori::&quot;+((String)globalMap.get(&quot;row1.query&quot;)));&#xA;// Retrieve the query from the context&#xA;String query = ((String)globalMap.get(&quot;row1.query&quot;));&#xA;&#xA;// Check if the query is null&#xA;if (query != null &amp;&amp; !query.trim().isEmpty()) {&#xA;    // Initialize the extracted condition variable&#xA;    String extractedCondition = &quot;&quot;;&#xA;&#xA;    // Detect and extract LIMIT condition&#xA;    java.util.regex.Pattern patternLimit = java.util.regex.Pattern.compile(&quot;LIMIT\\s+\\d+&quot;, java.util.regex.Pattern.CASE_INSENSITIVE);&#xA;    java.util.regex.Matcher matcherLimit = patternLimit.matcher(query);&#xA;    if (matcherLimit.find()) {&#xA;        extractedCondition = matcherLimit.group();&#xA;    } else {&#xA;        // Detect and extract WHERE condition&#xA;        java.util.regex.Pattern patternWhere = java.util.regex.Pattern.compile(&quot;WHERE\\s+.+&quot;, java.util.regex.Pattern.CASE_INSENSITIVE);&#xA;        java.util.regex.Matcher matcherWhere = patternWhere.matcher(query);&#xA;        if (matcherWhere.find()) {&#xA;            extractedCondition = matcherWhere.group();&#xA;        }&#xA;    }&#xA;&#xA;    // Output the result&#xA;    System.out.println(&quot;Extracted condition: &quot; + extractedCondition);&#xA;&#xA;    // Store the result in a Talend global variable&#xA;    globalMap.put(&quot;extractedCondition&quot;, extractedCondition);&#xA;} else {&#xA;    // If query is null or empty, do nothing&#xA;    System.out.println(&quot;Query is null or empty. No action taken.&quot;);&#xA;}&#xA;&#xA;&#xA;if (query != null &amp;&amp; !query.trim().isEmpty()) {&#xA;&#x9;if(query.toUpperCase().contains(&quot;PARTITION&quot;)){&#xA;&#x9;globalMap.put(&quot;OracleRowCount_Query&quot;, query.toUpperCase().replaceAll(&quot;\s{2,}&quot;,&quot; &quot;).replace(&quot;SELECT *&quot;, &quot;SELECT /*+ FULL(CA) PARALLEL(CA, &quot;+context.count_parrallel+&quot;) */) &quot;)&#xA;&#x9;} else {&#xA;&#x9;globalMap.put(&quot;OracleRowCount_Query&quot;,&quot;SELECT /*+ FULL(CA) PARALLEL(CA, &quot;+context.count_parrallel+&quot;) */ COUNT(*) FROM &quot;+context.Source_Schema+&quot;.&quot;+context.Dependency_Table +&quot; &quot;+&quot;CA&quot;+&quot; &quot;+((String)globalMap.get(&quot;extractedCondition&quot;)));&#xA;&#x9;}&#xA;} else {&#xA;globalMap.put(&quot;OracleRowCount_Query&quot;,&quot;SELECT /*+ FULL(CA) PARALLEL(CA, &quot;+context.count_parrallel+&quot;) */ COUNT(*) FROM &quot;+context.Source_Schema+&quot;.&quot;+context.Dependency_Table +&quot; &quot;+&quot;CA&quot;;&#xA;}&#xA;&#xA;System.out.println(&quot;OracleRowCount_Query::&quot;+(String)globalMap.get(&quot;OracleRowCount_Query&quot;));&#xA;&#xA;globalMap.put(&quot;OracleRowCount_Query&quot;,&quot;SELECT /*+ FULL(CA) PARALLEL(CA, &quot;+context.count_parrallel+&quot;) */ COUNT(*) FROM (&quot;+query.replaceAll(&quot;/.*/&quot;,&quot; &quot;)+&quot;) CA&quot;);"/>
+    <elementParameter field="MEMO_IMPORT" name="IMPORT" value="//import java.util.List;"/>
+    <elementParameter field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <metadata connector="FLOW" name="tJava_1"/>
+  </node>
+  <connection connectorName="FLOW" label="row1" lineStyle="0" metaname="tFixedFlowInput_1" offsetLabelX="0" offsetLabelY="0" source="tFixedFlowInput_1" target="tFlowToIterate_1">
+    <elementParameter field="CHECK" name="MONITOR_CONNECTION" value="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="row1" show="false"/>
+  </connection>
+  <connection connectorName="ITERATE" label="Iterate" lineStyle="7" metaname="tFlowToIterate_1" offsetLabelX="0" offsetLabelY="0" source="tFlowToIterate_1" target="tJava_1">
+    <elementParameter field="CHECK" name="ENABLE_PARALLEL" value="false"/>
+    <elementParameter field="TEXT" name="NUMBER_PARALLEL" value="2" show="false"/>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="iterate1" show="false"/>
+  </connection>
+  <subjob>
+    <elementParameter field="TEXT" name="UNIQUE_NAME" value="tFixedFlowInput_1" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

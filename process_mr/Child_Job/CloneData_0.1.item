@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<talendfile:ProcessType xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd" xmi:id="_HPRroPYkEe67ZZUKLnqNYw" defaultContext="Default" jobType="Big_Data_Batch" framework="Spark">
+  <context xmi:id="_HPRrofYkEe67ZZUKLnqNYw" confirmationNeeded="false" name="Default"/>
+  <parameters xmi:id="_HPRrovYkEe67ZZUKLnqNYw">
+    <elementParameter xmi:id="_HPRro_YkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="LOG4J_RUN_LEVEL" value="Info" show="false"/>
+    <elementParameter xmi:id="_HPRrpPYkEe67ZZUKLnqNYw" field="TEXT" name="SCREEN_OFFSET_X" value="0" show="false"/>
+    <elementParameter xmi:id="_HPRrpfYkEe67ZZUKLnqNYw" field="TEXT" name="SCREEN_OFFSET_Y" value="0" show="false"/>
+    <elementParameter xmi:id="_HPRrpvYkEe67ZZUKLnqNYw" field="TEXT" name="REPOSITORY_CONNECTION_ID" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrp_YkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_PROPERTY_TYPENAME" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrqPYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_HADOOP_DISTRIBUTION" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrqfYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_HADOOP_VERSION" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrqvYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_ENABLE_KERBEROS" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrq_YkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_NAME_NODE_PRINCIPAL" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrrPYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_USERNAME" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrrfYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_GROUP" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrrvYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_USE_KEYTAB" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrr_YkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_KT_PRINCIPAL" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrsPYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_KEY_TAB" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrsfYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_ENABLE_OO_KERBEROS" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrsvYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_NAME_NODE_END_POINT" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrs_YkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_JOB_TRACKER_ENDPOINT" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrtPYkEe67ZZUKLnqNYw" field="TEXT" name="OOZIE_END_POINT" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrtfYkEe67ZZUKLnqNYw" field="CHECK" name="IMPLICITCONTEXT_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter xmi:id="_HPRrtvYkEe67ZZUKLnqNYw" field="CHECK" name="STATANDLOG_USE_PROJECT_SETTINGS" value="true" show="false"/>
+    <elementParameter xmi:id="_HPRrt_YkEe67ZZUKLnqNYw" field="CHECK" name="MULTI_THREAD_EXECATION" value="false"/>
+    <elementParameter xmi:id="_HPRruPYkEe67ZZUKLnqNYw" field="TEXT" name="PARALLELIZE_UNIT_SIZE" value="25000"/>
+    <elementParameter xmi:id="_HPRrufYkEe67ZZUKLnqNYw" field="CHECK" name="IMPLICIT_TCONTEXTLOAD" value="false"/>
+    <elementParameter xmi:id="_HPRruvYkEe67ZZUKLnqNYw" field="RADIO" name="FROM_FILE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRru_YkEe67ZZUKLnqNYw" field="RADIO" name="FROM_DATABASE_FLAG_IMPLICIT_CONTEXT" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRrvPYkEe67ZZUKLnqNYw" field="FILE" name="IMPLICIT_TCONTEXTLOAD_FILE" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrvfYkEe67ZZUKLnqNYw" field="TEXT" name="FIELDSEPARATOR" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrvvYkEe67ZZUKLnqNYw" field="CHECK" name="OVERRIDE_ENCODING_FLAG" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRrv_YkEe67ZZUKLnqNYw" field="ENCODING_TYPE" name="OVERRIDE_ENCODING_IN_EXTRA" value="ISO-8859-15" show="false"/>
+    <elementParameter xmi:id="_HPRrwPYkEe67ZZUKLnqNYw" field="TECHNICAL" name="OVERRIDE_ENCODING_IN_EXTRA:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter xmi:id="_HPRrwfYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DB_TYPE_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrwvYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DB_VERSION_IMPLICIT_CONTEXT" value="" show="false"/>
+    <elementParameter xmi:id="_HPRrw_YkEe67ZZUKLnqNYw" field="TEXT" name="URL_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrxPYkEe67ZZUKLnqNYw" field="TABLE" name="DRIVER_JAR_IMPLICIT_CONTEXT" show="false"/>
+    <elementParameter xmi:id="_HPRrxfYkEe67ZZUKLnqNYw" field="TEXT" name="DRIVER_CLASS_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrxvYkEe67ZZUKLnqNYw" field="TEXT" name="HOST_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrx_YkEe67ZZUKLnqNYw" field="TEXT" name="PORT_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRryPYkEe67ZZUKLnqNYw" field="TEXT" name="DBNAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRryfYkEe67ZZUKLnqNYw" field="TEXT" name="LOCAL_SERVICE_NAME_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRryvYkEe67ZZUKLnqNYw" field="TEXT" name="PROPERTIES_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRry_YkEe67ZZUKLnqNYw" field="TEXT" name="SCHEMA_DB_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrzPYkEe67ZZUKLnqNYw" field="TEXT" name="USER_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrzfYkEe67ZZUKLnqNYw" field="PASSWORD" name="PASS_IMPLICIT_CONTEXT" value="enc:system.encryption.key.v1:lg3BDTtFeTPhbK/mPvknMhrvtLQS+SOw4yGrYmdu" show="false"/>
+    <elementParameter xmi:id="_HPRrzvYkEe67ZZUKLnqNYw" field="FILE" name="DBFILE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRrz_YkEe67ZZUKLnqNYw" field="DBTABLE" name="DBTABLE_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRr0PYkEe67ZZUKLnqNYw" field="TEXT" name="QUERY_CONDITION_IMPLICIT_CONTEXT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRr0fYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="LOAD_NEW_VARIABLE" value="Warning" show="false"/>
+    <elementParameter xmi:id="_HPRr0vYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="NOT_LOAD_OLD_VARIABLE" value="Warning" show="false"/>
+    <elementParameter xmi:id="_HPRr0_YkEe67ZZUKLnqNYw" field="CHECK" name="PRINT_OPERATIONS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRr1PYkEe67ZZUKLnqNYw" field="CHECK" name="DISABLE_ERROR" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRr1fYkEe67ZZUKLnqNYw" field="CHECK" name="DISABLE_WARNINGS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRr1vYkEe67ZZUKLnqNYw" field="CHECK" name="DISABLE_INFO" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRr1_YkEe67ZZUKLnqNYw" field="CHECK" name="ON_STATCATCHER_FLAG" value="false"/>
+    <elementParameter xmi:id="_HPRr2PYkEe67ZZUKLnqNYw" field="CHECK" name="ON_LOGCATCHER_FLAG" value="false"/>
+    <elementParameter xmi:id="_HPRr2fYkEe67ZZUKLnqNYw" field="CHECK" name="ON_METERCATCHER_FLAG" value="false"/>
+    <elementParameter xmi:id="_HPRr2vYkEe67ZZUKLnqNYw" field="CHECK" name="ON_CONSOLE_FLAG" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRr2_YkEe67ZZUKLnqNYw" field="CHECK" name="ON_FILES_FLAG" value="false" show="false"/>
+    <elementParameter xmi:id="_HPRr3PYkEe67ZZUKLnqNYw" field="DIRECTORY" name="FILE_PATH" value="&quot;/data/talend7/workspace_prod/.metadata&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRr3fYkEe67ZZUKLnqNYw" field="TEXT" name="FILENAME_STATS" value="&quot;stats_file.txt&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRr3vYkEe67ZZUKLnqNYw" field="TEXT" name="FILENAME_LOGS" value="&quot;logs_file.txt&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRr3_YkEe67ZZUKLnqNYw" field="TEXT" name="FILENAME_METTER" value="&quot;meter_file.txt&quot;" show="false"/>
+    <elementParameter xmi:id="_HPRr4PYkEe67ZZUKLnqNYw" field="ENCODING_TYPE" name="ENCODING" value="ISO-8859-15" show="false"/>
+    <elementParameter xmi:id="_HPRr4fYkEe67ZZUKLnqNYw" field="TECHNICAL" name="ENCODING:ENCODING_TYPE" value="ISO-8859-15" show="false"/>
+    <elementParameter xmi:id="_HPRr4vYkEe67ZZUKLnqNYw" field="CHECK" name="ON_DATABASE_FLAG" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSSsPYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DB_TYPE" value="tJDBCOutput" show="false"/>
+    <elementParameter xmi:id="_HPSSsfYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DB_VERSION" value="ORACLE_12" show="false"/>
+    <elementParameter xmi:id="_HPSSsvYkEe67ZZUKLnqNYw" field="TEXT" name="URL" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSs_YkEe67ZZUKLnqNYw" field="TABLE" name="DRIVER_JAR" show="false"/>
+    <elementParameter xmi:id="_HPSStPYkEe67ZZUKLnqNYw" field="TEXT" name="DRIVER_CLASS" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSStfYkEe67ZZUKLnqNYw" field="TEXT" name="HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSStvYkEe67ZZUKLnqNYw" field="TEXT" name="PORT" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSt_YkEe67ZZUKLnqNYw" field="TEXT" name="DATASOURCE" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSuPYkEe67ZZUKLnqNYw" field="TEXT" name="DBNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSufYkEe67ZZUKLnqNYw" field="TEXT" name="LOCAL_SERVICE_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSuvYkEe67ZZUKLnqNYw" field="TEXT" name="PROPERTIES" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSu_YkEe67ZZUKLnqNYw" field="TEXT" name="SCHEMA_DB" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSvPYkEe67ZZUKLnqNYw" field="TEXT" name="USER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSvfYkEe67ZZUKLnqNYw" field="PASSWORD" name="PASS" value="enc:system.encryption.key.v1:OUYlueiyQzrWjlDMGdSVeSAc7MlKcDqmZAQHb88J" show="false"/>
+    <elementParameter xmi:id="_HPSSvvYkEe67ZZUKLnqNYw" field="FILE" name="DBFILE" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSv_YkEe67ZZUKLnqNYw" field="DBTABLE" name="TABLE_STATS" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSwPYkEe67ZZUKLnqNYw" field="DBTABLE" name="TABLE_LOGS" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSwfYkEe67ZZUKLnqNYw" field="DBTABLE" name="TABLE_METER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSSwvYkEe67ZZUKLnqNYw" field="CHECK" name="CATCH_RUNTIME_ERRORS" value="true" show="false"/>
+    <elementParameter xmi:id="_HPSSw_YkEe67ZZUKLnqNYw" field="CHECK" name="CATCH_USER_ERRORS" value="true" show="false"/>
+    <elementParameter xmi:id="_HPSSxPYkEe67ZZUKLnqNYw" field="CHECK" name="CATCH_USER_WARNING" value="true" show="false"/>
+    <elementParameter xmi:id="_HPSSxfYkEe67ZZUKLnqNYw" field="CHECK" name="CATCH_REALTIME_STATS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSSxvYkEe67ZZUKLnqNYw" field="TEXT" name="HEADERFOOTER_HEADERID" value="" show="false"/>
+    <elementParameter xmi:id="_HPSSx_YkEe67ZZUKLnqNYw" field="CHECK" name="HEADER_ENABLED" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSSyPYkEe67ZZUKLnqNYw" field="TEXT" name="HEADER_LIBRARY" value="" show="false"/>
+    <elementParameter xmi:id="_HPSSyfYkEe67ZZUKLnqNYw" field="TEXT" name="HEADER_CODE" value="" show="false"/>
+    <elementParameter xmi:id="_HPSSyvYkEe67ZZUKLnqNYw" field="TEXT" name="HEADER_IMPORT" value="" show="false"/>
+    <elementParameter xmi:id="_HPSSy_YkEe67ZZUKLnqNYw" field="TEXT" name="HEADERFOOTER_FOOTERID" value="" show="false"/>
+    <elementParameter xmi:id="_HPSSzPYkEe67ZZUKLnqNYw" field="CHECK" name="FOOTER_ENABLED" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSSzfYkEe67ZZUKLnqNYw" field="TEXT" name="FOOTER_LIBRARY" value="" show="false"/>
+    <elementParameter xmi:id="_HPSSzvYkEe67ZZUKLnqNYw" field="TEXT" name="FOOTER_CODE" value="" show="false"/>
+    <elementParameter xmi:id="_HPSSz_YkEe67ZZUKLnqNYw" field="TEXT" name="FOOTER_IMPORT" value="" show="false"/>
+    <elementParameter xmi:id="_HPSS0PYkEe67ZZUKLnqNYw" field="CHECK" name="SPARK_LOCAL_MODE" value="false"/>
+    <elementParameter xmi:id="_HPSS0fYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SPARK_LOCAL_VERSION" value="SPARK_3_0_x" show="false"/>
+    <elementParameter xmi:id="_HPSS0vYkEe67ZZUKLnqNYw" field="TECHNICAL" name="MR_PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter xmi:id="_HPSS0_YkEe67ZZUKLnqNYw" field="TECHNICAL" name="MR_PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_iKdaMLfGEe2yuLJM_6UEIQ" show="false"/>
+    <elementParameter xmi:id="_HPSS1PYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DISTRIBUTION" value="CLOUDERA"/>
+    <elementParameter xmi:id="_HPSS1fYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SPARK_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <elementParameter xmi:id="_HPSS1vYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SUPPORTED_SPARK_VERSION" value="SPARK_2_4_x"/>
+    <elementParameter xmi:id="_HPSS1_YkEe67ZZUKLnqNYw" field="HADOOP_DISTRIBUTION" name="SPARKBATCH" value=""/>
+    <elementParameter xmi:id="_HPSS2PYkEe67ZZUKLnqNYw" field="HADOOP_JARS_DIALOG" name="HADOOP_CUSTOM_JARS" value="" show="false"/>
+    <elementParameter xmi:id="_HPSS2fYkEe67ZZUKLnqNYw" field="LABEL" name="NOTE" value="** The version of Spark must be 1.3.0 or later." show="false"/>
+    <elementParameter xmi:id="_HPSS2vYkEe67ZZUKLnqNYw" field="LABEL" name="DEPRECATE_NOTE" value="This distribution is deprecated" show="false"/>
+    <elementParameter xmi:id="_HPSS2_YkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SPARK_API_VERSION" value="SPARK_240" show="false"/>
+    <elementParameter xmi:id="_HPSS3PYkEe67ZZUKLnqNYw" field="CHECK" name="SET_HDP_VERSION" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSS3fYkEe67ZZUKLnqNYw" field="TEXT" name="HDP_VERSION" value="&quot;x.x.x.x-x&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS3vYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SPARK_MODE" value="YARN_CLIENT"/>
+    <elementParameter xmi:id="_HPSS3_YkEe67ZZUKLnqNYw" field="CHECK" name="SET_HADOOP_CONF" value="false"/>
+    <elementParameter xmi:id="_HPSS4PYkEe67ZZUKLnqNYw" field="TEXT" name="HADOOP_CONF_SPECIFIC_JAR" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS4fYkEe67ZZUKLnqNYw" field="TEXT" name="RESOURCE_MANAGER" value="&quot;pbcpnermasap001.prod.nerve.tm.com.my:8032&quot;"/>
+    <elementParameter xmi:id="_HPSS4vYkEe67ZZUKLnqNYw" field="CHECK" name="SET_SCHEDULER_ADDRESS" value="true"/>
+    <elementParameter xmi:id="_HPSS4_YkEe67ZZUKLnqNYw" field="TEXT" name="RESOURCEMANAGER_SCHEDULER_ADDRESS" value="&quot;pbcpnermasap001.prod.nerve.tm.com.my:8030&quot;"/>
+    <elementParameter xmi:id="_HPSS5PYkEe67ZZUKLnqNYw" field="CHECK" name="SET_JOBHISTORY_ADDRESS" value="true"/>
+    <elementParameter xmi:id="_HPSS5fYkEe67ZZUKLnqNYw" field="TEXT" name="JOBHISTORY_ADDRESS" value="&quot;pbcpnermasap003.prod.nerve.tm.com.my:10020&quot;"/>
+    <elementParameter xmi:id="_HPSS5vYkEe67ZZUKLnqNYw" field="CHECK" name="SET_STAGING_DIRECTORY" value="true"/>
+    <elementParameter xmi:id="_HPSS5_YkEe67ZZUKLnqNYw" field="TEXT" name="STAGING_DIRECTORY" value="&quot;/user&quot;"/>
+    <elementParameter xmi:id="_HPSS6PYkEe67ZZUKLnqNYw" field="TEXT" name="HDINSIGHT_ENDPOINT" value="&quot;https://xxxx.azurehdinsight.net&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS6fYkEe67ZZUKLnqNYw" field="TEXT" name="HDINSIGHT_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS6vYkEe67ZZUKLnqNYw" field="PASSWORD" name="HDINSIGHT_PASSWORD" value="enc:system.encryption.key.v1:Ez8nF/iRb6zk37ShDSQp6QAkMv0n7wSJ6l74J99V" show="false"/>
+    <elementParameter xmi:id="_HPSS6_YkEe67ZZUKLnqNYw" field="TEXT" name="LIVY_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS7PYkEe67ZZUKLnqNYw" field="TEXT" name="LIVY_PORT" value="&quot;443&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS7fYkEe67ZZUKLnqNYw" field="TEXT" name="LIVY_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS7vYkEe67ZZUKLnqNYw" field="TEXT" name="HDINSIGHT_POLLING_INTERVAL_DURATION" value="30000" show="false"/>
+    <elementParameter xmi:id="_HPSS7_YkEe67ZZUKLnqNYw" field="TEXT" name="HDINSIGHT_MAX_MISSING_STATUS" value="10" show="false"/>
+    <elementParameter xmi:id="_HPSS8PYkEe67ZZUKLnqNYw" field="TEXT" name="HDINSIGHT_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS8fYkEe67ZZUKLnqNYw" field="PASSWORD" name="HDINSIGHT_PASSWORD" value="enc:system.encryption.key.v1:vb907wbXQEdVG54ngSBMiJZwUra/R20zxplPVhhN" show="false"/>
+    <elementParameter xmi:id="_HPSS8vYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="HDINSIGHT_STORAGE" value="ADLS_GEN2" show="false"/>
+    <elementParameter xmi:id="_HPSS8_YkEe67ZZUKLnqNYw" field="CHECK" name="HDINSIGHT_STORAGE_USE_TLS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSS9PYkEe67ZZUKLnqNYw" field="TEXT" name="WASB_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS9fYkEe67ZZUKLnqNYw" field="TEXT" name="WASB_CONTAINER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS9vYkEe67ZZUKLnqNYw" field="TEXT" name="WASB_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS9_YkEe67ZZUKLnqNYw" field="PASSWORD" name="WASB_PASSWORD" value="enc:system.encryption.key.v1:QnIel7CY93csypwdWUU7VSwmHfzqLGGpEiZyfY96" show="false"/>
+    <elementParameter xmi:id="_HPSS-PYkEe67ZZUKLnqNYw" field="TEXT" name="REMOTE_FOLDER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS-fYkEe67ZZUKLnqNYw" field="TEXT" name="SYNAPSE_ENDPOINT" value="&quot;https://xxxx.dev.azuresynapse.net&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS-vYkEe67ZZUKLnqNYw" field="PASSWORD" name="SYNAPSE_TOKEN" value="enc:system.encryption.key.v1:VpvXZHlYJZTLHf0zE0V9Vu8IieoSBMoiqrz8C/ef" show="false"/>
+    <elementParameter xmi:id="_HPSS-_YkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_POOL_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSS_PYkEe67ZZUKLnqNYw" field="TEXT" name="SYNAPSE_POLLING_INTERVAL_DURATION" value="30000" show="false"/>
+    <elementParameter xmi:id="_HPSS_fYkEe67ZZUKLnqNYw" field="TEXT" name="SYNAPSE_MAX_MISSING_STATUS" value="10" show="false"/>
+    <elementParameter xmi:id="_HPSS_vYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SYNAPSE_STORAGE" value="ADLS_GEN2" show="false"/>
+    <elementParameter xmi:id="_HPSS__YkEe67ZZUKLnqNYw" field="TEXT" name="SYNAPSE_STORAGE_HOST" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTAPYkEe67ZZUKLnqNYw" field="TEXT" name="SYNAPSE_STORAGE_CONTAINER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTAfYkEe67ZZUKLnqNYw" field="TEXT" name="SYNAPSE_STORAGE_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTAvYkEe67ZZUKLnqNYw" field="PASSWORD" name="SYNAPSE_STORAGE_PASSWORD" value="enc:system.encryption.key.v1:JrC97+47LwkOY9Wx8/zP2+j+Hp3G2Ue8mw2YdBCD" show="false"/>
+    <elementParameter xmi:id="_HPSTA_YkEe67ZZUKLnqNYw" field="TEXT" name="REMOTE_FOLDER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTBPYkEe67ZZUKLnqNYw" field="CHECK" name="USE_KNOX" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTBfYkEe67ZZUKLnqNYw" field="TEXT" name="KNOX_URL" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTBvYkEe67ZZUKLnqNYw" field="TEXT" name="KNOX_USERNAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTB_YkEe67ZZUKLnqNYw" field="PASSWORD" name="KNOX_PASSWORD" value="enc:system.encryption.key.v1:HfLFNfUb4G0+3s8tgAjuJFX/OPzTvDd5cI6lhauL" show="false"/>
+    <elementParameter xmi:id="_HPSTCPYkEe67ZZUKLnqNYw" field="TEXT" name="WEBHDFS_FOLDER" value="&quot;/tmp&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTCfYkEe67ZZUKLnqNYw" field="TEXT" name="KNOX_TIMEOUT" value="120" show="false"/>
+    <elementParameter xmi:id="_HPSTCvYkEe67ZZUKLnqNYw" field="TEXT" name="KNOX_POLLING_INTERVAL_DURATION" value="30000" show="false"/>
+    <elementParameter xmi:id="_HPSTC_YkEe67ZZUKLnqNYw" field="TEXT" name="KNOX_MAX_MISSING_STATUS" value="10" show="false"/>
+    <elementParameter xmi:id="_HPSTDPYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_HOST" value="&quot;spark://localhost:7077&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTDfYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_HOME" value="&quot;/usr/lib/spark&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTDvYkEe67ZZUKLnqNYw" field="CHECK" name="DEFINE_HADOOP_HOME_DIR" value="false"/>
+    <elementParameter xmi:id="_HPSTD_YkEe67ZZUKLnqNYw" field="TEXT" name="HADOOP_HOME_DIR" value="&quot;C:/Talend/winutils&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTEPYkEe67ZZUKLnqNYw" field="CHECK" name="DEFINE_SPARK_DRIVER_HOST" value="false"/>
+    <elementParameter xmi:id="_HPSTEfYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_DRIVER_HOST" value="&quot;127.0.0.1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTEvYkEe67ZZUKLnqNYw" field="CHECK" name="USE_LIGHTWEIGHT_DEPENDENCIES" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTE_YkEe67ZZUKLnqNYw" field="CHECK" name="USE_CUSTOM_CLASSPATH" value="false"/>
+    <elementParameter xmi:id="_HPSTFPYkEe67ZZUKLnqNYw" field="TEXT" name="CUSTOM_CLASSPATH" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTFfYkEe67ZZUKLnqNYw" field="CHECK" name="USE_DATASET_API" value="true"/>
+    <elementParameter xmi:id="_HPSTFvYkEe67ZZUKLnqNYw" field="CHECK" name="USE_TIMESTAMP_FOR_DATASET" value="false"/>
+    <elementParameter xmi:id="_HPSTF_YkEe67ZZUKLnqNYw" field="CHECK" name="USE_LOCAL_TIMEZONE" value="false"/>
+    <elementParameter xmi:id="_HPSTGPYkEe67ZZUKLnqNYw" field="TEXT" name="GOOGLE_PROJECT_ID" value="&quot;my-google-project&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTGfYkEe67ZZUKLnqNYw" field="TEXT" name="GOOGLE_CLUSTER_ID" value="&quot;my-cluster-id&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTGvYkEe67ZZUKLnqNYw" field="TEXT" name="GOOGLE_REGION" value="&quot;global&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTG_YkEe67ZZUKLnqNYw" field="TEXT" name="GOOGLE_JARS_BUCKET" value="&quot;gs://my-bucket/talend/jars&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTHPYkEe67ZZUKLnqNYw" field="CHECK" name="DEFINE_GOOGLE_CREDENTIALS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTHfYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="AUTH_MODE" value="Service account" show="false"/>
+    <elementParameter xmi:id="_HPSTHvYkEe67ZZUKLnqNYw" field="CHECK" name="SET_P12_CREDENTIALS_FILE" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTH_YkEe67ZZUKLnqNYw" field="FILE" name="PATH_TO_GOOGLE_CREDENTIALS" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTIPYkEe67ZZUKLnqNYw" field="FILE" name="SERVICE_ACCOUNT_ID" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTIfYkEe67ZZUKLnqNYw" field="PASSWORD" name="OAUTH_ACCESS_TOKEN" value="enc:system.encryption.key.v1:nzkBqG1KCINQmFllflLNjmrdz4BuGGPivxLl5T+u" show="false"/>
+    <elementParameter xmi:id="_HPSTIvYkEe67ZZUKLnqNYw" field="CHECK" name="ALTUS_SET_CREDENTIALS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTI_YkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_ACCESS_KEY" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTJPYkEe67ZZUKLnqNYw" field="FILE" name="ALTUS_SECRET_KEY" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTJfYkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_CLI_PATH" value="&quot;/opt/altuscli/altusclienv/bin/altus&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTJvYkEe67ZZUKLnqNYw" field="CHECK" name="ALTUS_REUSE_CLUSTER" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTJ_YkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_CLUSTER_NAME" value="&quot;talend-altus-cluster&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTKPYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="ALTUS_CLOUD_PROVIDER" value="&quot;AWS&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTKfYkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_ENVIRONMENT_NAME" value="&quot;talend-altus-cluster&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTKvYkEe67ZZUKLnqNYw" field="CHECK" name="ALTUS_DELETE_AFTER_EXECUTION" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTK_YkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_S3_ACCESS_KEY" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTLPYkEe67ZZUKLnqNYw" field="PASSWORD" name="ALTUS_S3_SECRET_KEY" value="enc:system.encryption.key.v1:a+sFiaOifUhAJN/UwrSe3L5+g8mwrUNVKhnBk+z9" show="false"/>
+    <elementParameter xmi:id="_HPSTLfYkEe67ZZUKLnqNYw" field="OPENED_LIST" name="ALTUS_S3_REGION" value="&quot;us-east-1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTLvYkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_BUCKET_NAME" value="&quot;my-bucket&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTL_YkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_JARS_BUCKET" value="&quot;talend/jars/&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTMPYkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_AZURE_ADLS_ACCOUNT_FQDN" value="&quot;xxxx.azuredatalakestore.net&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTMfYkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_AZURE_APP_ID" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTMvYkEe67ZZUKLnqNYw" field="PASSWORD" name="ALTUS_AZURE_TOKEN_ENDPOINT" value="enc:system.encryption.key.v1:ylghDb+NdDTMUr2Lcd1LxTwR1g/YFqL/TcN5Zs1z" show="false"/>
+    <elementParameter xmi:id="_HPSTM_YkEe67ZZUKLnqNYw" field="PASSWORD" name="ALTUS_AZURE_APP_KEY" value="enc:system.encryption.key.v1:k1ZFiD6lx9tO/7zHt9OrcE0wbFRIVOsIOGb2O4Qa" show="false"/>
+    <elementParameter xmi:id="_HPSTNPYkEe67ZZUKLnqNYw" field="CHECK" name="ALTUS_USE_CUSTOM_JSON" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTNfYkEe67ZZUKLnqNYw" field="MEMO" name="ALTUS_CUSTOM_JSON" value="{}" show="false"/>
+    <elementParameter xmi:id="_HPSTNvYkEe67ZZUKLnqNYw" field="OPENED_LIST" name="ALTUS_INSTANCE_TYPE" value="&quot;c4.2xlarge&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTN_YkEe67ZZUKLnqNYw" field="OPENED_LIST" name="ALTUS_AZURE_INSTANCE_TYPE" value="&quot;STANDARD_DS12_V2&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTOPYkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_WORKER_NODE" value="&quot;10&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTOfYkEe67ZZUKLnqNYw" field="FILE" name="ALTUS_SSH_KEY" value="" show="false"/>
+    <elementParameter xmi:id="_HPSTOvYkEe67ZZUKLnqNYw" field="FILE" name="ALTUS_CUSTOM_BOOTSTRAP_SCRIPT" value="" show="false"/>
+    <elementParameter xmi:id="_HPSTO_YkEe67ZZUKLnqNYw" field="TEXT" name="ALTUS_CLOUDERA_MANAGER_USERNAME" value="&quot;altus&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTPPYkEe67ZZUKLnqNYw" field="PASSWORD" name="ALTUS_CLOUDERA_MANAGER_PASSWORD" value="" show="false"/>
+    <elementParameter xmi:id="_HPSTPfYkEe67ZZUKLnqNYw" field="CHECK" name="USE_KRB" value="true"/>
+    <elementParameter xmi:id="_HPSTPvYkEe67ZZUKLnqNYw" field="TEXT" name="RESOURCEMANAGER_PRINCIPAL" value="&quot;yarn/_HOST@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter xmi:id="_HPSTP_YkEe67ZZUKLnqNYw" field="TEXT" name="JOBHISTORY_PRINCIPAL" value="&quot;mapred/_HOST@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter xmi:id="_HPSTQPYkEe67ZZUKLnqNYw" field="CHECK" name="USE_KEYTAB" value="false"/>
+    <elementParameter xmi:id="_HPSTQfYkEe67ZZUKLnqNYw" field="TEXT" name="PRINCIPAL" value="&quot;hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTQvYkEe67ZZUKLnqNYw" field="FILE" name="KEYTAB_PATH" value="&quot;/etc/keytab/hiveprod.keytab&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTQ_YkEe67ZZUKLnqNYw" field="TEXT" name="USERNAME" value="&quot;anonymous&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTRPYkEe67ZZUKLnqNYw" field="CHECK" name="USE_MAPRTICKET" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTRfYkEe67ZZUKLnqNYw" field="PASSWORD" name="MAPRTICKET_PASSWORD" value="enc:system.encryption.key.v1:8+PYRQ9iZa2Zo1Zb52tJ9Y2yk/ieo3NQBc40hJtH" show="false"/>
+    <elementParameter xmi:id="_HPSTRvYkEe67ZZUKLnqNYw" field="TEXT" name="MAPRTICKET_CLUSTER" value="&quot;demo.mapr.com&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTR_YkEe67ZZUKLnqNYw" field="TEXT" name="MAPRTICKET_DURATION" value="" show="false"/>
+    <elementParameter xmi:id="_HPSTSPYkEe67ZZUKLnqNYw" field="CHECK" name="SET_MAPR_HOME_DIR" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTSfYkEe67ZZUKLnqNYw" field="TEXT" name="MAPR_HOME_DIR" value="&quot;/opt/mapr&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTSvYkEe67ZZUKLnqNYw" field="CHECK" name="SET_HADOOP_LOGIN" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTS_YkEe67ZZUKLnqNYw" field="TEXT" name="HADOOP_LOGIN" value="&quot;kerberos&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTTPYkEe67ZZUKLnqNYw" field="PASSWORD" name="QUBOLE_API_TOKEN" value="enc:system.encryption.key.v1:U9d+dEf/tQHsqknY+NhVsYtwg/lCZzHMvXOPrHZz" show="false"/>
+    <elementParameter xmi:id="_HPSTTfYkEe67ZZUKLnqNYw" field="CHECK" name="QUBOLE_CLUSTER" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTTvYkEe67ZZUKLnqNYw" field="TEXT" name="QUBOLE_CLUSTER_LABEL" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTT_YkEe67ZZUKLnqNYw" field="CHECK" name="QUBOLE_ENDPOINT" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTUPYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="QUBOLE_ENDPOINT_URL" value="&quot;https://api.qubole.com/api&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTUfYkEe67ZZUKLnqNYw" field="TEXT" name="QUBOLE_S3_ACCESS_KEY" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTUvYkEe67ZZUKLnqNYw" field="PASSWORD" name="QUBOLE_S3_SECRET_KEY" value="enc:system.encryption.key.v1:dCFUmKKGUWLmB/UUgfgAU5PqPpowjqLTEsEe5H5O" show="false"/>
+    <elementParameter xmi:id="_HPSTU_YkEe67ZZUKLnqNYw" field="TEXT" name="QUBOLE_S3_BUCKET_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTVPYkEe67ZZUKLnqNYw" field="TEXT" name="QUBOLE_S3_BUCKET_KEY" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTVfYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="QUBOLE_S3_REGION" value="com.amazonaws.regions.Regions.DEFAULT_REGION.getName()" show="false"/>
+    <elementParameter xmi:id="_HPSTVvYkEe67ZZUKLnqNYw" field="CHECK" name="ADVANCED_SETTINGS_CHECK" value="false"/>
+    <elementParameter xmi:id="_HPSTV_YkEe67ZZUKLnqNYw" field="LABEL" name="SYNAPSE_NOTE" value="Please turn on tuning properties, it is required to run spark job on Azure Synapse." show="false"/>
+    <elementParameter xmi:id="_HPSTWPYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_DRIVER_MEM" value="&quot;512m&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTWfYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_DRIVER_CORES" value="&quot;1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTWvYkEe67ZZUKLnqNYw" field="CHECK" name="SPARK_YARN_AM_SETTINGS_CHECK" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTW_YkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_YARN_AM_MEM" value="&quot;512m&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTXPYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_YARN_AM_CORES" value="&quot;1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTXfYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_EXECUTOR_MEM" value="&quot;512m&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTXvYkEe67ZZUKLnqNYw" field="CHECK" name="SET_SPARK_EXECUTOR_MEM_OVERHEAD" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTX_YkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_EXECUTOR_MEM_OVERHEAD" value="&quot;384&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTYPYkEe67ZZUKLnqNYw" field="CHECK" name="SPARK_EXECUTOR_CORES_CHECK" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTYfYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_EXECUTOR_CORES" value="&quot;1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTYvYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SPARK_YARN_ALLOC_TYPE" value="AUTO" show="false"/>
+    <elementParameter xmi:id="_HPSTY_YkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_EXECUTOR_INSTANCES" value="&quot;2&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTZPYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_YARN_DYN_INIT" value="&quot;1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTZfYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_YARN_DYN_MIN" value="&quot;0&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTZvYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_YARN_DYN_MAX" value="&quot;MAX&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTZ_YkEe67ZZUKLnqNYw" field="CHECK" name="WEB_UI_PORT_CHECK" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTaPYkEe67ZZUKLnqNYw" field="TEXT" name="WEB_UI_PORT" value="&quot;4040&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTafYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SPARK_BROADCAST_FACTORY" value="AUTO" show="false"/>
+    <elementParameter xmi:id="_HPSTavYkEe67ZZUKLnqNYw" field="CHECK" name="CUSTOMIZE_SPARK_SERIALIZER" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTa_YkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_SERIALIZER" value="&quot;org.apache.spark.serializer.KryoSerializer&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTbPYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_STATS_POLLING_RATE" value="&quot;50&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTbfYkEe67ZZUKLnqNYw" field="CHECK" name="ENABLE_SPARK_EVENT_LOGGING" value="false"/>
+    <elementParameter xmi:id="_HPSTbvYkEe67ZZUKLnqNYw" field="CHECK" name="COMPRESS_SPARK_EVENT_LOGS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTb_YkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_EVENT_LOG_DIR" value="&quot;hdfs://namenode:8020/user/spark/applicationHistory&quot;&#xA;            " show="false"/>
+    <elementParameter xmi:id="_HPSTcPYkEe67ZZUKLnqNYw" field="TEXT" name="SPARKHISTORY_ADDRESS" value="&quot;sparkHistoryServer:18080&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTcfYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_SCRATCH_DIR" value="&quot;/tmp&quot;"/>
+    <elementParameter xmi:id="_HPSTcvYkEe67ZZUKLnqNYw" field="CHECK" name="WAIT_FOR_THE_JOB_TO_COMPLETE" value="true" show="false"/>
+    <elementParameter xmi:id="_HPSTc_YkEe67ZZUKLnqNYw" field="CHECK" name="USE_CHECKPOINT" value="false"/>
+    <elementParameter xmi:id="_HPSTdPYkEe67ZZUKLnqNYw" field="TEXT" name="CHECKPOINT_DIR" value="&quot;file:///tmp/mycheckpoint&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTdfYkEe67ZZUKLnqNYw" field="TABLE" name="SPARK_ADVANCED_PROPERTIES"/>
+    <elementParameter xmi:id="_HPSTdvYkEe67ZZUKLnqNYw" field="CHECK" name="USE_CLOUDERA_NAVIGATOR" value="false"/>
+    <elementParameter xmi:id="_HPSTd_YkEe67ZZUKLnqNYw" field="TEXT" name="CLOUDERA_NAVIGATOR_USERNAME" value="&quot;username&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTePYkEe67ZZUKLnqNYw" field="PASSWORD" name="CLOUDERA_NAVIGATOR_PASSWORD" value="enc:system.encryption.key.v1:SZEXRLC8Ctv+Vj6ggV7YGOYO3VX+iaEus3e9lYq0" show="false"/>
+    <elementParameter xmi:id="_HPSTefYkEe67ZZUKLnqNYw" field="TEXT" name="CLOUDERA_NAVIGATOR_URL" value="&quot;http://localhost:7187/api/v8/&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTevYkEe67ZZUKLnqNYw" field="TEXT" name="CLOUDERA_NAVIGATOR_METADATA_URL" value="&quot;http://localhost:7187/api/v8/metadata/plugin&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTe_YkEe67ZZUKLnqNYw" field="TEXT" name="CLOUDERA_NAVIGATOR_CLIENT_URL" value="&quot;http://localhost&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTfPYkEe67ZZUKLnqNYw" field="CHECK" name="CLOUDERA_NAVIGATOR_AUTOCOMMIT" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTffYkEe67ZZUKLnqNYw" field="CHECK" name="CLOUDERA_NAVIGATOR_DISABLE_SSL_VALIDATION" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTfvYkEe67ZZUKLnqNYw" field="CHECK" name="CLOUDERA_NAVIGATOR_DIE_ON_ERROR" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTf_YkEe67ZZUKLnqNYw" field="CHECK" name="USE_ATLAS" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTgPYkEe67ZZUKLnqNYw" field="TEXT" name="ATLAS_URL" value="&quot;http://localhost:21000&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTgfYkEe67ZZUKLnqNYw" field="TEXT" name="ATLAS_USERNAME" value="&quot;admin&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTgvYkEe67ZZUKLnqNYw" field="PASSWORD" name="ATLAS_PASSWORD" value="enc:system.encryption.key.v1:mMVxnigb6Q7pUqmOAcvcyBIMLi+6Nxic62Hduc1h" show="false"/>
+    <elementParameter xmi:id="_HPSTg_YkEe67ZZUKLnqNYw" field="CHECK" name="SET_ATLAS_APPLICATION_PROPERTIES" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSThPYkEe67ZZUKLnqNYw" field="TEXT" name="ATLAS_APPLICATION_PROPERTIES" value="&quot;/user/atlas/atlas-application.properties&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSThfYkEe67ZZUKLnqNYw" field="CHECK" name="ATLAS_DIE_ON_ERROR" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSThvYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DATABRICKS_CLOUD_PROVIDER" value="&quot;AWS&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTh_YkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DATABRICKS_RUN_MODE" value="&quot;CREATE_RUN_JOB&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTiPYkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_USE_POOL" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTifYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_ENDPOINT" value="&quot;https://westeurope.azuredatabricks.net&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTivYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_CLUSTER_ID" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTi_YkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_POOL_ID" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTjPYkEe67ZZUKLnqNYw" field="PASSWORD" name="DATABRICKS_TOKEN" value="enc:system.encryption.key.v1:jrBJs+Xsxcf7OGUqlSSsMRxBFDjDPSarAaRtK/2e" show="false"/>
+    <elementParameter xmi:id="_HPSTjfYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_DBFS_DEP_FOLDER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTjvYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_TIMEOUT_REQUESTS" value="30000" show="false"/>
+    <elementParameter xmi:id="_HPSTj_YkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_USE_TRANSIENT_CLUSTER" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTkPYkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_USE_POLICY" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTkfYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_POLICY" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTkvYkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_USE_PRODUCTION_MODE" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTk_YkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_AUTOSCALE" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTlPYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_NUM_WORKERS" value="2" show="false"/>
+    <elementParameter xmi:id="_HPSTlfYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_AUTOSCALE_MIN" value="2" show="false"/>
+    <elementParameter xmi:id="_HPSTlvYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_AUTOSCALE_MAX" value="10" show="false"/>
+    <elementParameter xmi:id="_HPSTl_YkEe67ZZUKLnqNYw" field="OPENED_LIST" name="DATABRICKS_NODE_TYPE" value="&quot;i3.xlarge&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTmPYkEe67ZZUKLnqNYw" field="OPENED_LIST" name="DATABRICKS_DRIVER_NODE_TYPE" value="&quot;i3.xlarge&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTmfYkEe67ZZUKLnqNYw" field="OPENED_LIST" name="DATABRICKS_NODE_TYPE_AZURE" value="&quot;Standard_DS3_v2&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTmvYkEe67ZZUKLnqNYw" field="OPENED_LIST" name="DATABRICKS_DRIVER_NODE_TYPE_AZURE" value="&quot;Standard_DS3_v2&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTm_YkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_ENABLE_CREDENTIALS_PASSTROUGH" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTnPYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_SINGLE_USER_NAME" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTnfYkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_FIRST_ON_DEMAND_CB" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTnvYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_FIRST_ON_DEMAND" value="&quot;1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTn_YkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_AVAILABILITY_CB" value="true" show="false"/>
+    <elementParameter xmi:id="_HPSToPYkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_ZONE_ID_CB" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTofYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_ZONE_ID" value="&quot;us-east-1b&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTovYkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_SPOT_BID_PRICE_PERCENT_CB" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTo_YkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_SPOT_BID_PRICE_PERCENT" value="&quot;100&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTpPYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DATABRICKS_EBS_VOLUME_TYPE" value="NONE" show="false"/>
+    <elementParameter xmi:id="_HPSTpfYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_EBS_VOLUME_COUNT" value="&quot;3&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTpvYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_EBS_VOLUME_SIZE" value="&quot;100&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTp_YkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_CONFIGURE_INSTANCE_PROFILE_ARN" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTqPYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_INSTANCE_PROFILE_ARN" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTqfYkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_ELASTIC_DISK" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTqvYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_SSH_PUBLIC_KEY" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTq_YkEe67ZZUKLnqNYw" field="CHECK" name="DATABRICKS_CONFIGURE_CLUSTER_LOG" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTrPYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DATABRICKS_CLUSTER_LOG_TYPE" value="&quot;DBFS&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTrfYkEe67ZZUKLnqNYw" field="TEXT" name="DATABRICKS_CLUSTER_LOG_DESTINATION" value="&quot;dbfs:/my/destination&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTrvYkEe67ZZUKLnqNYw" field="OPENED_LIST" name="DATABRICKS_S3_REGION" value="&quot;us-east-1&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTr_YkEe67ZZUKLnqNYw" field="TABLE" name="DATABRICKS_TAGS" show="false"/>
+    <elementParameter xmi:id="_HPSTsPYkEe67ZZUKLnqNYw" field="TABLE" name="DATABRICKS_INIT_SCRIPTS" show="false"/>
+    <routinesParameter xmi:id="_HPSTsfYkEe67ZZUKLnqNYw" id="_-SAtgPF0Ee6vfoSs2PVyBA" name="DataOperation"/>
+    <routinesParameter xmi:id="_HPSTsvYkEe67ZZUKLnqNYw" id="_-SDJwPF0Ee6vfoSs2PVyBA" name="Mathematical"/>
+    <routinesParameter xmi:id="_HPSTs_YkEe67ZZUKLnqNYw" id="_-SGNEPF0Ee6vfoSs2PVyBA" name="Numeric"/>
+    <routinesParameter xmi:id="_HPSTtPYkEe67ZZUKLnqNYw" id="_-SIpUPF0Ee6vfoSs2PVyBA" name="Relational"/>
+    <routinesParameter xmi:id="_HPSTtfYkEe67ZZUKLnqNYw" id="_-QiG0PF0Ee6vfoSs2PVyBA" name="SQLike"/>
+    <routinesParameter xmi:id="_HPSTtvYkEe67ZZUKLnqNYw" id="_-SLFkPF0Ee6vfoSs2PVyBA" name="StringHandling"/>
+    <routinesParameter xmi:id="_HPSTt_YkEe67ZZUKLnqNYw" id="_-SNh0PF0Ee6vfoSs2PVyBA" name="TalendDataGenerator"/>
+    <routinesParameter xmi:id="_HPSTuPYkEe67ZZUKLnqNYw" id="_-SP-EPF0Ee6vfoSs2PVyBA" name="TalendDate"/>
+    <routinesParameter xmi:id="_HPSTufYkEe67ZZUKLnqNYw" id="_-SWEsPF0Ee6vfoSs2PVyBA" name="TalendStringUtil"/>
+    <routinesParameter xmi:id="_HPSTuvYkEe67ZZUKLnqNYw" id="_-STocPF0Ee6vfoSs2PVyBA" name="TalendString"/>
+  </parameters>
+  <node xmi:id="_HPSTu_YkEe67ZZUKLnqNYw" componentName="tHiveConfiguration" componentVersion="0.102" offsetLabelX="0" offsetLabelY="0" posX="128" posY="96">
+    <elementParameter xmi:id="_HPSTvPYkEe67ZZUKLnqNYw" field="TEXT" name="UNIQUE_NAME" value="tHiveConfiguration_1" show="false"/>
+    <elementParameter xmi:id="_HPSTvfYkEe67ZZUKLnqNYw" field="HADOOP_LIBRARIES" name="SPARKBATCH" value="" show="false"/>
+    <elementParameter xmi:id="_HPSTvvYkEe67ZZUKLnqNYw" field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter xmi:id="_HPSTv_YkEe67ZZUKLnqNYw" field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_uIlJcPYiEe67ZZUKLnqNYw" show="false"/>
+    <elementParameter xmi:id="_HPSTwPYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DISTRIBUTION" value="CLOUDERA"/>
+    <elementParameter xmi:id="_HPSTwfYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DB_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <elementParameter xmi:id="_HPSTwvYkEe67ZZUKLnqNYw" field="HADOOP_DISTRIBUTION" name="HIVEONSPARK" value=""/>
+    <elementParameter xmi:id="_HPSTw_YkEe67ZZUKLnqNYw" field="HADOOP_JARS_DIALOG" name="HADOOP_CUSTOM_JARS" value="" show="false"/>
+    <elementParameter xmi:id="_HPSTxPYkEe67ZZUKLnqNYw" field="CHECK" name="ENABLE_HIVE_HA" value="false"/>
+    <elementParameter xmi:id="_HPSTxfYkEe67ZZUKLnqNYw" field="TEXT" name="HOST" value="&quot;pbcpnermasap001.prod.nerve.tm.com.my&quot;"/>
+    <elementParameter xmi:id="_HPSTxvYkEe67ZZUKLnqNYw" field="TEXT" name="PORT" value="&quot;9083&quot;"/>
+    <elementParameter xmi:id="_HPSTx_YkEe67ZZUKLnqNYw" field="TEXT" name="HIVE_METASTORE_URIS" value="&quot;thrift://host1:port1,thrift://host2:port2,...&quot;" show="false"/>
+    <elementParameter xmi:id="_HPSTyPYkEe67ZZUKLnqNYw" field="CHECK" name="USE_KRB" value="true"/>
+    <elementParameter xmi:id="_HPSTyfYkEe67ZZUKLnqNYw" field="TEXT" name="HIVE_PRINCIPAL" value="&quot;hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter xmi:id="_HPSTyvYkEe67ZZUKLnqNYw" field="CHECK" name="USE_MAPRTICKET" value="false" show="false"/>
+    <elementParameter xmi:id="_HPSTy_YkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SPARK_CATALOG" value="&quot;hive&quot;"/>
+    <elementParameter xmi:id="_HPSTzPYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_CONFIGURATION" value="tSparkConfiguration_1" show="false"/>
+    <elementParameter xmi:id="_HPSTzfYkEe67ZZUKLnqNYw" field="TEXT" name="LABEL" value="NERVE-PROD_HIVE_SPARK_TALEND_DEV"/>
+    <elementParameter xmi:id="_HPSTzvYkEe67ZZUKLnqNYw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_HPSTz_YkEe67ZZUKLnqNYw" componentName="tHDFSConfiguration" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="480" posY="96">
+    <elementParameter xmi:id="_HPST0PYkEe67ZZUKLnqNYw" field="TEXT" name="UNIQUE_NAME" value="tHDFSConfiguration_1" show="false"/>
+    <elementParameter xmi:id="_HPST0fYkEe67ZZUKLnqNYw" field="TECHNICAL" name="PROPERTY:PROPERTY_TYPE" value="REPOSITORY"/>
+    <elementParameter xmi:id="_HPST0vYkEe67ZZUKLnqNYw" field="TECHNICAL" name="PROPERTY:REPOSITORY_PROPERTY_TYPE" value="_iKdaMLfGEe2yuLJM_6UEIQ" show="false"/>
+    <elementParameter xmi:id="_HPST0_YkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_CONFIGURATION" value="tSparkConfiguration_1" show="false"/>
+    <elementParameter xmi:id="_HPST1PYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DISTRIBUTION" value="CLOUDERA"/>
+    <elementParameter xmi:id="_HPST1fYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="DB_VERSION" value="Cloudera_CDP7_1_1_0_565"/>
+    <elementParameter xmi:id="_HPST1vYkEe67ZZUKLnqNYw" field="HADOOP_DISTRIBUTION" name="HDFS" value=""/>
+    <elementParameter xmi:id="_HPST1_YkEe67ZZUKLnqNYw" field="HADOOP_JARS_DIALOG" name="HADOOP_CUSTOM_JARS" value="" show="false"/>
+    <elementParameter xmi:id="_HPST2PYkEe67ZZUKLnqNYw" field="CHECK" name="USE_KNOX" value="false" show="false"/>
+    <elementParameter xmi:id="_HPST2fYkEe67ZZUKLnqNYw" field="TEXT" name="FS_DEFAULT_NAME" value="&quot;hdfs://nerveprdha:8020&quot;"/>
+    <elementParameter xmi:id="_HPST2vYkEe67ZZUKLnqNYw" field="CHECK" name="USE_KRB" value="true"/>
+    <elementParameter xmi:id="_HPST2_YkEe67ZZUKLnqNYw" field="TEXT" name="NAMENODE_PRINCIPAL" value="&quot;hdfs/_HOST@PROD.NERVE.TM.COM.MY&quot;"/>
+    <elementParameter xmi:id="_HPST3PYkEe67ZZUKLnqNYw" field="CHECK" name="USE_KEYTAB" value="false"/>
+    <elementParameter xmi:id="_HPST3fYkEe67ZZUKLnqNYw" field="TEXT" name="PRINCIPAL" value="&quot;hive/pbcpnermasap001.prod.nerve.tm.com.my@PROD.NERVE.TM.COM.MY&quot;" show="false"/>
+    <elementParameter xmi:id="_HPST3vYkEe67ZZUKLnqNYw" field="FILE" name="KEYTAB_PATH" value="&quot;/etc/keytab/hiveprod.keytab&quot;" show="false"/>
+    <elementParameter xmi:id="_HPST3_YkEe67ZZUKLnqNYw" field="TEXT" name="USERNAME" value="&quot;anonymous&quot;" show="false"/>
+    <elementParameter xmi:id="_HPST4PYkEe67ZZUKLnqNYw" field="TEXT" name="GROUP" value="&quot;supergroup&quot;" show="false"/>
+    <elementParameter xmi:id="_HPST4fYkEe67ZZUKLnqNYw" field="CHECK" name="USE_DATANODE_HOSTNAME" value="true"/>
+    <elementParameter xmi:id="_HPST4vYkEe67ZZUKLnqNYw" field="TEXT" name="TEMP_FOLDER" value="&quot;/tmp&quot;"/>
+    <elementParameter xmi:id="_HPST4_YkEe67ZZUKLnqNYw" field="CHECK" name="USE_HDFS_ENCRYPTION" value="false"/>
+    <elementParameter xmi:id="_HPST5PYkEe67ZZUKLnqNYw" field="TEXT" name="HDFS_ENCRYPTION_KEY_PROVIDER" value="&quot;kms://http@localhost:16000/kms&quot;" show="false"/>
+    <elementParameter xmi:id="_HPST5fYkEe67ZZUKLnqNYw" field="TABLE" name="HADOOP_ADVANCED_PROPERTIES"/>
+    <elementParameter xmi:id="_HPST5vYkEe67ZZUKLnqNYw" field="TEXT" name="LABEL" value="NERVE-PROD_HDFS_SPARK"/>
+    <elementParameter xmi:id="_HPST5_YkEe67ZZUKLnqNYw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+  </node>
+  <node xmi:id="_HPST6PYkEe67ZZUKLnqNYw" componentName="tHiveOutput" componentVersion="0.101" offsetLabelX="0" offsetLabelY="0" posX="256" posY="224">
+    <elementParameter xmi:id="_HPST6fYkEe67ZZUKLnqNYw" field="TEXT" name="UNIQUE_NAME" value="tHiveOutput_1" show="false"/>
+    <elementParameter xmi:id="_HPST6vYkEe67ZZUKLnqNYw" field="HADOOP_LIBRARIES" name="SPARKBATCH" value="" show="false"/>
+    <elementParameter xmi:id="_HPST6_YkEe67ZZUKLnqNYw" field="COMPONENT_LIST" name="HIVE_STORAGE_CONFIGURATION" value="tHiveConfiguration_1"/>
+    <elementParameter xmi:id="_HPST7PYkEe67ZZUKLnqNYw" field="COMPONENT_LIST" name="HDFS_STORAGE_CONFIGURATION" value="tHDFSConfiguration_1"/>
+    <elementParameter xmi:id="_HPST7fYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="OUTPUT_SOURCE" value="HIVE_TABLE"/>
+    <elementParameter xmi:id="_HPST7vYkEe67ZZUKLnqNYw" field="TEXT" name="HIVE_DATABASE_NAME" value="&quot;default&quot;"/>
+    <elementParameter xmi:id="_HPST7_YkEe67ZZUKLnqNYw" field="DBTABLE" name="HIVE_TABLE_NAME" value="&quot;table&quot;"/>
+    <elementParameter xmi:id="_HPST8PYkEe67ZZUKLnqNYw" field="CHECK" name="RETRIEVE_HIVE_TABLE_SCHEMA" value="false" show="false"/>
+    <elementParameter xmi:id="_HPST8fYkEe67ZZUKLnqNYw" field="LABEL" name="HIVE_TABLE_SCHEMA_NOTE" value="NOTE: Table will be stored as hive's default format if not exist&#x9;&#xA;&#x9;&#x9;&#x9;" show="false"/>
+    <elementParameter xmi:id="_HPST8vYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="TABLEFORMAT" value="json"/>
+    <elementParameter xmi:id="_HPST8_YkEe67ZZUKLnqNYw" field="TEXT" name="OUTPUT_FOLDER" value="&quot;&quot;" show="false"/>
+    <elementParameter xmi:id="_HPST9PYkEe67ZZUKLnqNYw" field="CLOSED_LIST" name="SAVEMODE" value="ErrorIfExists"/>
+    <elementParameter xmi:id="_HPST9fYkEe67ZZUKLnqNYw" field="CHECK" name="HIVE_PARTITIONS_ENABLED" value="false"/>
+    <elementParameter xmi:id="_HPST9vYkEe67ZZUKLnqNYw" field="TABLE" name="HIVE_PARTITIONS_KEYS" show="false"/>
+    <elementParameter xmi:id="_HPST9_YkEe67ZZUKLnqNYw" field="TEXT" name="TYPE" value="Hive" show="false"/>
+    <elementParameter xmi:id="_HPST-PYkEe67ZZUKLnqNYw" field="TEXT" name="SPARK_CONFIGURATION" value="tSparkConfiguration_1" show="false"/>
+    <elementParameter xmi:id="_HPST-fYkEe67ZZUKLnqNYw" field="CHECK" name="SORT_COLUMNS_ALPHABETICALLY" value="false"/>
+    <elementParameter xmi:id="_HPST-vYkEe67ZZUKLnqNYw" field="TEXT" name="CONNECTION_FORMAT" value="row"/>
+    <elementParameter xmi:id="_X_TrIBPwEe-5aL6aHFSufw" field="CLOSED_LIST" name="DISTRIBUTION" value="SPARK"/>
+    <elementParameter xmi:id="_X_TrIRPwEe-5aL6aHFSufw" field="CLOSED_LIST" name="DB_VERSION" value="SPARK_2_4_x"/>
+    <metadata xmi:id="_HPST-_YkEe67ZZUKLnqNYw" connector="FLOW" name="tHiveOutput_1"/>
+  </node>
+  <subjob xmi:id="_HPST_PYkEe67ZZUKLnqNYw">
+    <elementParameter xmi:id="_HPST_fYkEe67ZZUKLnqNYw" field="TEXT" name="UNIQUE_NAME" value="tHiveConfiguration_1" show="false"/>
+    <elementParameter xmi:id="_HPST_vYkEe67ZZUKLnqNYw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_HPST__YkEe67ZZUKLnqNYw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_HPSUAPYkEe67ZZUKLnqNYw">
+    <elementParameter xmi:id="_HPSUAfYkEe67ZZUKLnqNYw" field="TEXT" name="UNIQUE_NAME" value="tHDFSConfiguration_1" show="false"/>
+    <elementParameter xmi:id="_HPSUAvYkEe67ZZUKLnqNYw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_HPSUA_YkEe67ZZUKLnqNYw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+  <subjob xmi:id="_HPSUBPYkEe67ZZUKLnqNYw">
+    <elementParameter xmi:id="_HPSUBfYkEe67ZZUKLnqNYw" field="TEXT" name="UNIQUE_NAME" value="tHiveOutput_1" show="false"/>
+    <elementParameter xmi:id="_HPSUBvYkEe67ZZUKLnqNYw" field="COLOR" name="SUBJOB_TITLE_COLOR" value="92;131;150" show="false"/>
+    <elementParameter xmi:id="_HPSUB_YkEe67ZZUKLnqNYw" field="COLOR" name="SUBJOB_COLOR" value="207;226;236"/>
+  </subjob>
+</talendfile:ProcessType>

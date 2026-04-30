@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:talendfile="platform:/resource/org.talend.model/model/TalendFile.xsd">
+  <talendfile:ContextType xmi:id="_CNpjMJllEe2PvMPJpTk9KQ" confirmationNeeded="false" name="Development">
+    <contextParameter xmi:id="_CNpjMZllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Server" prompt="MariaDb_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="172.21.132.60"/>
+    <contextParameter xmi:id="_CNpjMpllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Login" prompt="MariaDb_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu"/>
+    <contextParameter xmi:id="_CNpjM5llEe2PvMPJpTk9KQ" comment="" name="MariaDb_Database" prompt="MariaDb_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu_etl"/>
+    <contextParameter xmi:id="_CNpjNJllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Port" prompt="MariaDb_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3306"/>
+    <contextParameter xmi:id="_CNpjNZllEe2PvMPJpTk9KQ" comment="" name="MariaDb_AdditionalParams" prompt="MariaDb_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1"/>
+    <contextParameter xmi:id="_CNpjNpllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Password" prompt="MariaDb_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:36KkzyeY12Tmzf0m159QUGOZ5jjXeEYUMaKldxNuk6aggXZfJg=="/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_CNpjN5llEe2PvMPJpTk9KQ" confirmationNeeded="false" name="Production">
+    <contextParameter xmi:id="_CNpjOJllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Server" prompt="MariaDb_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="172.21.131.208"/>
+    <contextParameter xmi:id="_CNpjOZllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Login" prompt="MariaDb_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu_quandatics"/>
+    <contextParameter xmi:id="_CNpjOpllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Database" prompt="MariaDb_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu_etl"/>
+    <contextParameter xmi:id="_CNpjO5llEe2PvMPJpTk9KQ" comment="" name="MariaDb_Port" prompt="MariaDb_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3306"/>
+    <contextParameter xmi:id="_CNpjPJllEe2PvMPJpTk9KQ" comment="" name="MariaDb_AdditionalParams" prompt="MariaDb_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1&amp;keepAlive=true&amp;keepAliveInterval=2000"/>
+    <contextParameter xmi:id="_CNpjPZllEe2PvMPJpTk9KQ" comment="" name="MariaDb_Password" prompt="MariaDb_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:/QvFGr28B5nAJJ5ys3quwNpChgwluE3GxgxtubXLOiZ9jJ7IAGX1no87tE7u"/>
+  </talendfile:ContextType>
+  <talendfile:ContextType xmi:id="_b3BRYDZmEe6k7If8hTC12Q" confirmationNeeded="false" name="Testing">
+    <contextParameter xmi:id="_b3BRYTZmEe6k7If8hTC12Q" comment="" name="MariaDb_Server" prompt="MariaDb_Server?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="172.21.131.208"/>
+    <contextParameter xmi:id="_b3BRYjZmEe6k7If8hTC12Q" comment="" name="MariaDb_Login" prompt="MariaDb_Login?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu_rnd"/>
+    <contextParameter xmi:id="_b3BRYzZmEe6k7If8hTC12Q" comment="" name="MariaDb_Database" prompt="MariaDb_Database?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="sifu_etl_dev"/>
+    <contextParameter xmi:id="_b3BRZDZmEe6k7If8hTC12Q" comment="" name="MariaDb_Port" prompt="MariaDb_Port?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="3306"/>
+    <contextParameter xmi:id="_b3BRZTZmEe6k7If8hTC12Q" comment="" name="MariaDb_AdditionalParams" prompt="MariaDb_AdditionalParams?" promptNeeded="false" repositoryContextId="built-in" type="id_String" value="noDatetimeStringSync=true&amp;enabledTLSProtocols=TLSv1.2,TLSv1.1,TLSv1&amp;keepAlive=true&amp;keepAliveInterval=2000"/>
+    <contextParameter xmi:id="_b3BRZjZmEe6k7If8hTC12Q" comment="" name="MariaDb_Password" prompt="MariaDb_Password?" promptNeeded="false" repositoryContextId="built-in" type="id_Password" value="enc:system.encryption.key.v1:UpOxu3+tT5dM9+BXIcbVkjdSvWtndz1lJlA8D1RzGTjXL4tFkKZmXrPtAxCZ"/>
+  </talendfile:ContextType>
+</xmi:XMI>

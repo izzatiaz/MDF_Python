@@ -1,0 +1,6 @@
+temp/
+bin/
+.settings/
+*.log
+.p2/
+

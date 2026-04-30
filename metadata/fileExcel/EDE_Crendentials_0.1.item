@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendMetadata="http://www.talend.org/metadata/connection/2010" xmlns:orgomg.cwm.resource.record="http:///orgomg/cwm/resource/record.ecore" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmi:version="2.0">
+  <TalendMetadata:FileExcelConnection Encoding="UTF-8" FilePath="C:/Users/BehLiXuan/Desktop/EDE_Mapper_Control_Table_20250423_0904.xlsx" FirstLineCaption="true" HeaderValue="1" Server="Localhost 127.0.0.1" SheetName="EDE_Credentials" UseHeader="true" dataPackage="_yi7_YUfREfClRYP2QL4_QQ" decimalSeparator="'.'" firstColumn="1" name="EDE_Crendentials" sheetList="EDE_Credentials:w&#10;" thousandSeparator="','" xmi:id="_yi7_YEfREfClRYP2QL4_QQ">
+    <sheetColumns>A</sheetColumns>
+    <sheetColumns>B</sheetColumns>
+    <sheetColumns>C</sheetColumns>
+    <sheetColumns>D</sheetColumns>
+    <sheetColumns>E</sheetColumns>
+    <sheetColumns>F</sheetColumns>
+    <sheetColumns>G</sheetColumns>
+    <sheetColumns>H</sheetColumns>
+    <sheetColumns>I</sheetColumns>
+    <sheetColumns>J</sheetColumns>
+  </TalendMetadata:FileExcelConnection>
+  <orgomg.cwm.resource.record:RecordFile dataManager="_yi7_YEfREfClRYP2QL4_QQ" name="default" xmi:id="_yi7_YUfREfClRYP2QL4_QQ">
+    <ownedElement id="_rLwWcEfREfClRYP2QL4_QQ" label="metadata" xmi:id="_yi7_YkfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataTable">
+      <feature label="ID" length="-1" name="ID" precision="-1" sourceType="" talendType="id_Integer" xmi:id="__8VCYEfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCYUfREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Source" length="100" name="Source" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCYkfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCY0fREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Database" length="100" name="Database" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCZEfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCZUfREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Database_Type" length="100" name="Database_Type" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCZkfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCZ0fREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Host" length="100" name="Host" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCaEfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCaUfREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Port" length="100" name="Port" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCakfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCa0fREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="User" length="100" name="User" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCbEfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCbUfREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Password" length="100" name="Password" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCbkfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCb0fREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Table_Name" length="100" name="Table_Name" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCcEfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCcUfREfClRYP2QL4_QQ"/>
+      </feature>
+      <feature label="Category" length="100" name="Category" precision="-1" sourceType="" talendType="id_String" xmi:id="__8VCckfREfClRYP2QL4_QQ" xsi:type="TalendMetadata:MetadataColumn">
+        <initialValue xmi:id="__8VCc0fREfClRYP2QL4_QQ"/>
+      </feature>
+    </ownedElement>
+  </orgomg.cwm.resource.record:RecordFile>
+<Signature xmlns="http://www.w3.org/2000/09/xmldsig#" Id="_d47abbf4-e3f8-43ba-94f1-310cfa13c5b1"><SignedInfo><CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/><SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha512"/><Reference URI=""><Transforms><Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>AOjojSHi1NtkQiBMqWB/amvBe/vdnEkFmyfllrZedoOsxvdxZNMxEF4u44YKR20fALP5RmU79cSq&#13;
+g0ZZYBPu0A==</DigestValue></Reference><Reference Type="http://www.w3.org/2000/09/xmldsig#SignatureProperties" URI="#_8e318391-d073-4440-a655-3f037a83f513"><Transforms><Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/></Transforms><DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha512"/><DigestValue>wAvuiqfbQcgXE+YMZRUh4y91zBnzoA9sN1euEp4c0Z+MOislRfHLLdD+kQsXkbNjAdjXGNcL6mig&#13;
+fZtjZkuwfw==</DigestValue></Reference></SignedInfo><SignatureValue>CynUsuNI0FjpUIQSVH2hV+ibUg1i9503ojZwz3SJKREjW2JdFzagPR7tddDzR76Rv6eBF7B9Rvm1&#13;
+WPx/uXtepwx9+B3/hk/oukLnrBJYxdKrtYZfryJC9GbCJ4zvzMIGFYeMOUKOvQ9M3GUYgAcmzW6f&#13;
+ll9CXjzE0O9u6f7bVnFZETwNsMWtT7fOEgHjnRh1linelkzYjV6oWl7rthGoLHt3fW+eVZSNM7wd&#13;
+xoL74lD/K85kv58s8tOoz4qwgK3Ov6kJqxMSZquVCS2d6LhfStxvLgRfFKSfVwlfU+QDFWK4Y+fq&#13;
+dKPTi4nIRE76UZJxT4J/QYkHsPLY40fPabDwmQ==</SignatureValue><KeyInfo><X509Data><X509SubjectName>C=FR,ST=Paris,L=Paris,O=Talend Inc.,OU=R&amp;D,CN=Talend Code Signing certificate</X509SubjectName><X509Certificate>MIIFADCCAuigAwIBAgIIA2OsD6bRyj0wDQYJKoZIhvcNAQELBQAwgY0xCzAJBgNVBAYTAkZSMQ4w&#13;
+DAYDVQQIEwVQYXJpczEOMAwGA1UEBxMFUGFyaXMxFDASBgNVBAoTC1RhbGVuZCBJbmMuMQwwCgYD&#13;
+VQQLDANSJkQxFjAUBgNVBAMMDVRhbGVuZCBSJkQgQ0ExIjAgBgkqhkiG9w0BCQEWE3NlY3VyaXR5&#13;
+QHRhbGVuZC5jb20wHhcNMTkwNjAzMDgxODIwWhcNMjkwNjAzMDAwMDAwWjB7MSgwJgYDVQQDEx9U&#13;
+YWxlbmQgQ29kZSBTaWduaW5nIGNlcnRpZmljYXRlMQwwCgYDVQQLDANSJkQxFDASBgNVBAoTC1Rh&#13;
+bGVuZCBJbmMuMQ4wDAYDVQQHEwVQYXJpczEOMAwGA1UECBMFUGFyaXMxCzAJBgNVBAYTAkZSMIIB&#13;
+IjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAp5TMF8BmRt8dY51t9kIDdDkoOKVVytJN2gn2&#13;
+DhMGi8hzpUofNDykJDhe9SPqyJdGZ6o/h7laTA0/CivKyPT1OJQ9E2gMHKs8cTZM/cO2w0Atlqkl&#13;
+alIxepol0DNnUtmECVBqdnVsJesfmdoeptxgJAtxYbquFsTsrATNY2cscXpwmOca/Ewip48WQLFx&#13;
+e5s067jaIsAQGRIqpIup3bOtWBySrtImJ40lQCPeEcl96qzkv3utaVaNc3ukkhYkCDbMbK8NVd1B&#13;
+CVeeIBAe+n/SdpHH20o+6eIiZecsBGDLwlTYrFvuVqAa6xI7y8Vdz6irjPAVBEtG/iOc782aJ/lZ&#13;
+TwIDAQABo3UwczAMBgNVHRMBAf8EAjAAMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEF&#13;
+BQcDAzAdBgNVHQ4EFgQUGdfzQEbjQnANq28sfhEMTx+rsOcwHwYDVR0jBBgwFoAU530Lcvy1gZnG&#13;
+gCvZLOyCczK1qPcwDQYJKoZIhvcNAQELBQADggIBAEr22wnaQwZm2dhbUCqD+qZpTq2AF/tzxqAM&#13;
+eL/CiTjPbTblS4SNNwCKvTgMe9ucpUbenXmK7xE+DU9dN4om+t3VHbkOLQVyuLcd2WGsy7ZGwRvA&#13;
+f+TFwLbwjyTukOGm6Sd1qyZgvCPzBsKnft6vscvGy2yEpmFCeHJyBP8pvchg607zguRdNbkGYZXw&#13;
+G6jNipAbTtzdPTFKKr1bEf0sUGqMrlZIMPjflh2Vewu8ImNdX5IZdvBD6DdFVOC5wqV6u+W9ukE/&#13;
+mXZxDBYNl2AF7FTh04ucEVN3mHv7m2L0uFvUlhxchcagJhJsdQG+A0LVCemHbp6CSNQJx02KxqUG&#13;
+hakvpzhOyLo91h8YAQrEZJdNuKA8IYmBrFZQZDCz0uywKSyFfzPyJhvxylCLG/iDPPfE0VWcrMJ/&#13;
+WQJly/2XPg/NBCTF3pSKS0kCiA7PeaI3cWkMYYA3PMwYDvzqs1opBRglG7ikj0bQxSm3lcjMuuvW&#13;
+gBRksFKjP3K/nztsjSoYITOM9jR29ReIL3v0E8RbAFwA2RGq6Dxd0ixfbucMesy5Gnr8tfYy6rW+&#13;
+qSQqd3ah4+PSzBNVwIB4ytpdrG3SlhCI2i2Th8ek8Sjsaquh9qPAerWNd2+84HWOOGj1Xe1qc6vg&#13;
+qqu6JoK9EXKDiwBqDVkueIa+MhamE1VDnhn2pPui</X509Certificate></X509Data></KeyInfo><Object><SignatureProperties><SignatureProperty Id="_8e318391-d073-4440-a655-3f037a83f513" Target="#_d47abbf4-e3f8-43ba-94f1-310cfa13c5b1"><Timestamp>2025-06-14 10:07:02</Timestamp></SignatureProperty></SignatureProperties></Object></Signature></xmi:XMI>
